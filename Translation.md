@@ -7,9 +7,24 @@ CogStat strings are stored on [transifex](https://www.transifex.com/cogstat/cogs
 * You find a [short tutorial](http://docs.transifex.com/tutorials/txeditor/) how to use the web based editor of transifex.
 * That's it.
 
-When translating the strings you should carefully take care of these things:
+### Special characters in the strings
+There are some characters in the strings that shouldn’t be changed. Here’s a list of some of them.
 
-* TODO
+* Do not change the characters between the <> signs, copy them in the same form into the translated string.
+* Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
+* In the name of the menus and commands put the & character in front of the character that should be underlined, thus those will be the characters that will be used with keyboard navigation.
+* You might want to change the short-cuts according to the appropriate version in that language.
+* **Be careful!** The spaces at the beginning and end of the strings should be kept. Unfortunately, on transifex it is very hard to see if there are spaces at the beginning or at the end of a string. You can select the original text to see if there are opening or closing spaces.
+* If the string starts with capital, use capital in the translation. If the string ends with period, use period in the translation.
+
+### Statistical terminology
+It is not trivial to find the appropriate translation. Here are some ideas how to find the right solution if you are unsure about the possibilities.
+
+* Check it on Wikipedia. Find some English article that discusses the terms and check the same page on your target language (use the Languages options on the left side of the Wikipedia articles).
+* Check it in other localized software. Find a statistical software in your target language and see the terms in it.
+* Check it on textbooks. Find printed or online materials explaining the terms, and see what they uses.
+
+***
 
 ### Note for transifex administrator
 
