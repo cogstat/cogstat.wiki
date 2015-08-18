@@ -1,8 +1,15 @@
 # How to translate CogStat?
 
-CogStat strings are stored on [transifex](https://www.transifex.com/cogstat/cogstat/).
+CogStat strings are stored on [transifex](https://www.transifex.com/cogstat/cogstat/). You can edit the translated strings there, and they will be regularly uploaded to the project.
 
+* Head to the [CogStat transifex project page](https://www.transifex.com/cogstat/cogstat/).
+* Sing up for a free transifex account, if you don't have yet.
+* You find a [short tutorial](http://docs.transifex.com/tutorials/txeditor/) how to use the web based editor of transifex.
+* That's it.
 
+When translating the strings you should carefully take care of these things:
+
+* TODO
 
 ### Note for transifex administrator
 
