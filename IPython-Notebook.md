@@ -1,0 +1,11 @@
+You can use CogStat in IPython Notebook. It is a bit like an SPSS output file with the code you can rerun and with your comments.
+
+With [IPython Notebook](http://ipython.org/notebook.html) you can analyze your data in Python, while seeing your code, the results (tables, graphs or even animations) and your comments at the same time in a single document.
+
+When using CogStat with IPython Notebook you can enjoy the simple analysis provided by CogStat and repeat the same analysis or extend it with other custom Python analysis. It an ideal tool
+* if you want to repeat the same analysis for several data (e.g., you repeat the experiments several times), a bit similar to the SPSS syntax file,
+* if you have a complex analysis for which you need some more complex tool, e.g., Python code, and want to make some part of the statistical code more simple.
+
+It is easy to write the code if you only use CogStat. Then, if you want to extend your analysis with some other Python code, you can find many tutorials to learn Python for scientific computations.
+
+See a short tutorial on [how to use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20IPython%20Notebook%20tutorial.ipynb).
