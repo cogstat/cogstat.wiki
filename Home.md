@@ -2,7 +2,7 @@ CogStat is an easy to use statistical package. The main feature is that CogStat 
 
 Currently it mainly can run the following analysis:
 * Explore a variable
-* Explore variable pairs
+* Explore a variable pair
 * Compare variables
 * Compare groups
 
