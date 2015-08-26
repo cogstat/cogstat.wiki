@@ -8,4 +8,4 @@ When using CogStat with IPython Notebook you can enjoy the simple analysis provi
 
 It is easy to write the code if you only use CogStat. Then, if you want to extend your analysis with some other Python code, you can find many tutorials to learn Python for scientific computations.
 
-See a short tutorial on [how to use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20IPython%20Notebook%20tutorial.ipynb).
+See a short tutorial on [how to use CogStat in IPython Notebook](http://nbviewer.ipython.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20IPython%20Notebook%20tutorial.ipynb).
