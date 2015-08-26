@@ -1,5 +1,19 @@
 CogStat is an easy to use statistical package. The main feature is that CogStat automatically compiles the relevant items and statistics for a task.
 
+Currently it mainly can run the following analysis:
+* Explore a variable
+* Explore variable pairs
+* Compare variables
+* Compare groups
+
+In all analysis the following results will be displayed:
+* Display the raw data graphically
+* Show the main descriptive data
+* Calculate the confidence interval and the effect size (only some of them is implemented at the moment)
+* Run the appropriate hypothesis tests which are chosen automatically
+
+If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wiki/Installation).
+
 ### User documentation
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
