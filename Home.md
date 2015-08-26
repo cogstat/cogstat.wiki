@@ -9,8 +9,8 @@ Currently it mainly can run the following analysis:
 In all analysis the following results will be displayed:
 * Display the raw data graphically
 * Show the main descriptive data
-* Calculate the confidence interval and the effect size (only some of them is implemented at the moment)
-* Run the appropriate hypothesis tests which are chosen automatically
+* Calculate the confidence interval and the effect size (only some of them are implemented at the moment)
+* Run the appropriate hypothesis tests which are chosen automatically (a few of them are still missing)
 
 If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wiki/Installation).
 
