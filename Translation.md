@@ -1,11 +1,11 @@
 # How to translate CogStat?
 
-CogStat strings are stored on [transifex](https://www.transifex.com/cogstat/cogstat/). You can edit the translated strings there, and they will be regularly uploaded to the project.
+CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFkIh0FZ). You can edit the translated strings there, and they will be regularly uploaded to the project.
 
-* Head to the [CogStat transifex project page](https://www.transifex.com/cogstat/cogstat/).
-* Sing up for a free transifex account, if you don't have yet.
-* You find a [short tutorial](http://docs.transifex.com/tutorials/txeditor/) how to use the web based editor of transifex.
-* That's it.
+* Head to the [CogStat POEditor project page](https://poeditor.com/join/project/lgpFkIh0FZ).
+* Sing up for a free POEditor account, if you don't have yet.
+* Select the language and join the project.
+* After the approval you can start translating the strings.
 
 ### Special characters in the strings
 There are some characters in the strings that shouldn’t be changed. Here’s a list of some of them.
@@ -14,7 +14,7 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 * Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
 * In the name of the menus and commands put the & character in front of the character that should be underlined, thus those will be the characters that will be used with keyboard navigation.
 * You might want to change the short-cuts according to the appropriate version in that language.
-* **Be careful!** The spaces at the beginning and end of the strings should be kept. Unfortunately, on transifex it is very hard to see if there are spaces at the beginning or at the end of a string. You can select the original text to see if there are opening or closing spaces.
+* **Be careful!** The spaces at the beginning and end of the strings should be kept. POEditor highlights these spaces with the ␣ character.
 * If the string starts with capital, use capital in the translation. If the string ends with period, use period in the translation.
 
 ### Statistical terminology
