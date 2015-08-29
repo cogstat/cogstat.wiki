@@ -1,12 +1,31 @@
 ### Install CogStat on Windows
 
-[Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form), and run it. After installation CogStat is available from the Start menu.
+1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.exe file), and run it.
+1. After the installation, CogStat is available from the Start menu.
 
-_Note that CogStat uses R for a few functions that are not available in this version. To have access to all functions, you can either try CogStat on Linux (see below) or you can use the IPython Notebook version, although the installing the latter requires more technical knowledge._
+Note that CogStat uses R for a few functions that are not available in this version. To have access to all functions, you can either try CogStat on Linux (see below) or you can use the IPython Notebook version and install your R, although the latter way requires more technical knowledge.
 
 #### Install CogStat for IPython Notebook on Windows
 
 If you don't know what the [IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook) is, then install the version above.
 
+1. Download and install your Python distribution
+  * See the required Python modules below in the Linux installation part.
+1. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it (you can use pip, for example).
+1. Now you can use [CogStat in your IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook).
+
 ### Install CogStat on Linux
 
+1. Install the required packages
+  * On a Debian or on an Ubuntu based distributions you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk ipython-notebook`
+    * Or you can install the packages with any graphical package manager.
+    * Some of these packages might be already on your system.
+    * On other distributions the package names might differ.
+1. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
+  * On a Debian or an Ubuntu based distributions use the command line: `sudo pip install cogstat-version.tar.gz ` (use the version number of your downloaded file).
+1. If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
+1. If you want to use [CogStat in your IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook), it is already available.
+
+### Install CogStat on Mac
+
+We haven't tried to run CogStat on a Mac yet, though it should work. Let us know if you have any experiences with it.
