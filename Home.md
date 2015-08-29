@@ -22,6 +22,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 ### Statistical and methodological documentation
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
-### Developmental documentation
+### Developer documentation
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
+* [Dependencies](https://github.com/cogstat/cogstat/wiki/Dependencies)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
