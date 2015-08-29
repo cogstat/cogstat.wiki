@@ -26,6 +26,15 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 
 ***
 
+### Translators
+* Hungarian: Attila Krajcsi
+* Italian: Eszter Temesvári
+* Romanian: Orsolya Kiss
+* German: László Veller
+* Bulgarian: Petia Kojouharova
+
+***
+
 ### Note for transifex administrator
 
 **Problem.** When uploading already translated .po files, transifex checks if %something is the same both in the source and target languages. However, this is unnecessary, e.g., in '95% confidence interval'. '95%%' would print 95%%, so using it is not a solution.
