@@ -17,6 +17,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 ### User documentation
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
+* [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
 ### Statistical and methodological documentation
