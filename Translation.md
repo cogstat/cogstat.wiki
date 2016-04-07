@@ -24,6 +24,23 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 * Check it in other localized software. Find a statistical software in your target language and see the terms in it.
 * Check it on textbooks. Find printed or online materials explaining the terms, and see what they uses.
 
+### How to try your translation?
+One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
+
+If you want to try your translation before the next release here's what you can do:
+* Get the .mo file
+   * On the POEditor site go to the language you want to check.
+   * Click on Export (right side of the page).
+   * Select Gettext mo, and click on Export.
+* Copy your new .mo file to the appropriate location.
+   * In your installed CogStat version go to the locale directory. (On Windows it is something like C:/Program Files/CogStat/locale.)
+   * If you update an existing language choose the directory of your language (e.g., 'de' for German, 'bg' for Bulgarian, etc.) and copy your .mo file to the LC_MESSAGES directory (it requires admin access).
+   * If you created a new language create a new language code directory ([these codes](https://www.gnu.org/software/gettext/manual/html_node/Usual-Language-Codes.html) will be used), create an LC_MESSAGES subdirectory, and copy your .mo file there (it requires admin access).
+* Start CogStat and see the results.
+   * If your language was not set formerly (e.g., it is a new language), then choose your language (CogStat > Preferences), and restart CogStat.
+
+Note that some of the strings that are new in the next release might not be visible in the older released versions.
+
 ***
 
 ### Translators
