@@ -1,6 +1,6 @@
 # How to translate CogStat?
 
-CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFkIh0FZ). You can edit the translated strings there, and they will be regularly uploaded to the project.
+CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFkIh0FZ). You can edit the translated strings there, and they will be available in the next release of CogStat.
 
 * Head to the [CogStat POEditor project page](https://poeditor.com/join/project/lgpFkIh0FZ).
 * Sing up for a free POEditor account, if you don't have yet.
