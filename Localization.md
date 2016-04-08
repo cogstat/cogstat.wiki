@@ -3,6 +3,11 @@ Instruction for translators can be found [here](https://github.com/cogstat/cogst
 ***
 
 ### POEditor
+POEditor limitations
+* POEditor can import comments for the string from pot file, only if the string is new.
+* After importing terms from a .pot file linked from the GitHub page, POEditor will not delete unused terms. Still, this can be done
+   * with Webhooks (GitHub integration page > Generate Webhook > Operation: Synv terms and translations > access the link)
+   * or with manual import terms (after the import obsolete terms can be selected and deleted).
 
 ***
 
