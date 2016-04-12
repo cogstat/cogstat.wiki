@@ -51,3 +51,4 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * Romanian: Orsolya Kiss
 * German: László Veller
 * Bulgarian: Petia Kojouharova
+* Hebrew: Tizpi Buchman
