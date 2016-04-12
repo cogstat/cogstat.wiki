@@ -32,6 +32,7 @@ If you want to try your translation before the next release here's what you can 
    * On the POEditor site go to the language you want to check.
    * Click on Export (right side of the page).
    * Select Gettext mo, and click on Export.
+   * Rename it as cogstat.mo
 * Copy your new .mo file to the appropriate location.
    * In your installed CogStat version go to the locale directory. (On Windows it is something like C:/Program Files/CogStat/locale.)
    * If you update an existing language choose the directory of your language (e.g., 'de' for German, 'bg' for Bulgarian, etc.) and copy your .mo file to the LC_MESSAGES directory (it requires admin access).
