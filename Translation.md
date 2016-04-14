@@ -12,8 +12,8 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 
 * Do not change the characters between the <> signs, copy them in the same form into the translated string.
 * Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
-* In the name of the menus and commands put the & character in front of the character that should be underlined, thus those will be the characters that will be used with keyboard navigation.
-* You might want to change the short-cuts according to the appropriate version in that language.
+* In the name of the menu items, there could be a & sign. This will tell which key should be pressed after pressing left Alt key, to get to that menu item without using the mouse or the cursor movement keys. These letters are underlined in the menu. Put the & character in front of the character that should be used for that menu item. Take care that a letter should not be used for more than menu item within a level (e.g., within a submenu).
+* You might want to change the shortcuts (e.g., Ctrl+O, etc.) according to the appropriate alternative in that language. These shortcuts can be seen in the menu, next to the appropriate menu item.
 * **Be careful!** The spaces at the beginning and end of the strings should be kept. POEditor highlights these spaces with the ␣ character.
 * If the string starts with capital, use capital in the translation. If the string ends with period, use period in the translation.
 
@@ -21,8 +21,8 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 It is not trivial to find the appropriate translation. Here are some ideas how to find the right solution if you are unsure about the possibilities.
 
 * Check it on Wikipedia. Find some English article that discusses the terms and check the same page on your target language (use the Languages options on the left side of the Wikipedia articles).
-* Check it in other localized software. Find a statistical software in your target language and see the terms in it.
-* Check it on textbooks. Find printed or online materials explaining the terms, and see what they uses.
+* Check it in other localized software. Find a statistical software in your language and see the terms in it.
+* Check it on textbooks. Find printed or online materials explaining the terms, and see what they use.
 
 ### How to try your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
@@ -31,8 +31,7 @@ If you want to try your translation before the next release here's what you can 
 * Get the .mo file
    * On the POEditor site go to the language you want to check.
    * Click on Export (right side of the page).
-   * Select Gettext mo, and click on Export.
-   * Rename it as cogstat.mo
+   * Select Gettext mo, rename it as cogstat.mo (Advanced option), and click on Export.
 * Copy your new .mo file to the appropriate location.
    * In your installed CogStat version go to the locale directory. (On Windows it is something like C:/Program Files/CogStat/locale.)
    * If you update an existing language choose the directory of your language (e.g., 'de' for German, 'bg' for Bulgarian, etc.) and copy your .mo file to the LC_MESSAGES directory (it requires admin access).
