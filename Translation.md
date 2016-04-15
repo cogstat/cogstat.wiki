@@ -12,10 +12,12 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 
 * Do not change the characters between the <> signs, copy them in the same form into the translated string.
 * Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
+   * For right to left languages, either copy these parts, or type them in the order as you can see it in the English version. E.g., for %s type first %, then s. On the POEditor interface this will be reversed as s%, but that is how it should be look like there. For more complex structures, like [%0.*f, %0.*f] the order of some subparts also could change, but that is OK, too.
 * In the name of the menu items, there could be a & sign. This will tell that pressing the key with the letter after the & sign should be pressed with the left Alt key, to get to that menu item without using the mouse or the cursor movement keys. These letters are underlined in the menu. Put the & character in front of the character that should be used for that menu item. Take care that a letter should not be used for more than one menu item within a level (e.g., within a submenu).
+   * For right to left languages, in front of the character means right to the character. 
 * You might want to change the shortcuts (e.g., Ctrl+O, etc.) according to the appropriate alternative in that language. These shortcuts can be seen in the menu, next to the appropriate menu item. All shortcuts should be used only for a single command.
 * **Be careful!** The spaces at the beginning and end of the strings should be kept. POEditor highlights these spaces with the ␣ character.
-* If the string starts with capital, use capital in the translation. If the string ends with period, use period in the translation.
+* If the string starts with capital, use capital in the translation (at least if you have capital in your writing system). If the string ends with period, use period in the translation.
 
 ### Statistical terminology
 It is not trivial to find the appropriate translation. Here are some ideas how to find the right solution if you are unsure about the possibilities.
