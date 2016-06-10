@@ -15,6 +15,8 @@ In all analyses the following results will be displayed:
 If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wiki/Installation).
 
 ### User documentation
+More documentation is coming soon...
+
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
