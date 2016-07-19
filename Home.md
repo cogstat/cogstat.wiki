@@ -20,13 +20,18 @@ More documentation is coming soon...
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+* [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
 ### Statistical and methodological documentation
+* [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
+* [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ### Developer documentation
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
-* [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
+    * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
+* [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
+* [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * [Dependencies](https://github.com/cogstat/cogstat/wiki/Dependencies)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
