@@ -1,5 +1,7 @@
 Instruction for translators can be found [here](https://github.com/cogstat/cogstat/wiki/Translation).
 
+Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Alocalization%20).
+
 ***
 
 ### POEditor
