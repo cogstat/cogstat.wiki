@@ -21,6 +21,7 @@ More documentation is coming soon...
 * [Short presentation about the main features](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+* [Request a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
@@ -34,5 +35,6 @@ More documentation is coming soon...
     * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
 * [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
+* [Suggest a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
 * [Dependencies](https://github.com/cogstat/cogstat/wiki/Dependencies)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
