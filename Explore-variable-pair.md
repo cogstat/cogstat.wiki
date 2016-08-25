@@ -1,0 +1,9 @@
+The following values and graphs will be displayed:
+
+For interval data|For ordinal data|For nominal data
+-----|------|-----
+[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
+p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
+Equation of the linear regression line|
+ | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
+Scatter plot with regression line|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
