@@ -7,3 +7,5 @@ p values for correlation coefficients|p value for correlation coefficient|[Chi-s
 Equation of the linear regression line|
  | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 Scatter plot with regression line|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+
+If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
