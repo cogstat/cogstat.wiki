@@ -17,9 +17,11 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 ### User documentation
 More documentation is coming soon...
 
-* [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Short presentation about the main features](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
-* [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
+* Using CogStat
+    * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
+    * [Explore variables](https://github.com/cogstat/cogstat/wiki/Explore-variables)
+    * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Request a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
