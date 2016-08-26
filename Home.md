@@ -29,7 +29,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 * [Settings](https://github.com/cogstat/cogstat/wiki/CogStat-settings)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
 * [Request a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
-    * Or use [another software](https://github.com/cogstat/cogstat/wiki/Other-useful-statistical-programs)
+    * [Or use another software](https://github.com/cogstat/cogstat/wiki/Other-useful-statistical-programs)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
