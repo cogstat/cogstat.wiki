@@ -19,10 +19,12 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 * [Short presentation about the main features](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * Using CogStat
     * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
-    * [Explore variables](https://github.com/cogstat/cogstat/wiki/Explore-variables)
-    * [Explore variable pair](https://github.com/cogstat/cogstat/wiki/Explore-variable-pair)
-    * [Compare variables](https://github.com/cogstat/cogstat/wiki/Compare-variables)
-    * [Compare groups](https://github.com/cogstat/cogstat/wiki/Compare-groups)
+    * Analysis
+        * [Explore variables](https://github.com/cogstat/cogstat/wiki/Explore-variables)
+        * [Explore variable pair](https://github.com/cogstat/cogstat/wiki/Explore-variable-pair)
+        * [Pivot table](https://github.com/cogstat/cogstat/wiki/Pivot-table)
+        * [Compare variables](https://github.com/cogstat/cogstat/wiki/Compare-variables)
+        * [Compare groups](https://github.com/cogstat/cogstat/wiki/Compare-groups)
     * [Handling output](https://github.com/cogstat/cogstat/wiki/Handling-output)
     * [Settings](https://github.com/cogstat/cogstat/wiki/CogStat-settings)
     * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
