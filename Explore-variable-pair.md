@@ -1,3 +1,5 @@
+If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
+
 The following values and graphs will be displayed:
 
 For interval data|For ordinal data|For nominal data
@@ -6,6 +8,6 @@ For interval data|For ordinal data|For nominal data
 p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
 Equation of the linear regression line|
  | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
-Scatter plot with regression line|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
-If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
+On scatter plots the size of a dot is proportional with the number of cases with that value pair.
