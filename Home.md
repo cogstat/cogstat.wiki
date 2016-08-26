@@ -25,6 +25,7 @@ More documentation is coming soon...
     * [Compare variables](https://github.com/cogstat/cogstat/wiki/Compare-variables)
     * [Compare groups](https://github.com/cogstat/cogstat/wiki/Compare-groups)
     * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
+    * [Settings](https://github.com/cogstat/cogstat/wiki/CogStat-settings)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Request a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
