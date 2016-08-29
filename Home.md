@@ -17,6 +17,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 ### User documentation
 
 * [Short presentation about the main features](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+    * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Handling data](https://github.com/cogstat/cogstat/wiki/Handling-data)
 * Analysis
@@ -35,11 +36,13 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
 ### Statistical and methodological documentation
+* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ### Developer documentation
+* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
     * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
 * [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
