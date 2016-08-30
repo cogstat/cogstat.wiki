@@ -16,8 +16,6 @@ Want to know more?
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 
-[Download CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
-
 ## User documentation
 
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
