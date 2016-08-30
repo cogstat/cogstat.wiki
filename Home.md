@@ -44,6 +44,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 
 ### Developer documentation
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
+* [Technical background](https://github.com/cogstat/cogstat/wiki/Technical-background)
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
     * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
 * [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
