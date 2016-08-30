@@ -43,12 +43,11 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ### Developer documentation
-* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
-* [Technical background](https://github.com/cogstat/cogstat/wiki/Technical-background)
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
     * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
+* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
+* [Technical background](https://github.com/cogstat/cogstat/wiki/Technical-background)
 * [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * [Suggest a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
-* [Dependencies](https://github.com/cogstat/cogstat/wiki/Dependencies)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
