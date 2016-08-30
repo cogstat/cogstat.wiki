@@ -4,8 +4,8 @@ For most analysis preferably the following components should be compiled:
     * Graph with individual data
 * Properties of the sample
     * Descriptives numerically
+        * Standardized effect size
     * Graph displaying the descriptives
-    * Effect size
 * Properties of the population
     * Confidence interval
     * Graphs displaying the population estimations
@@ -20,6 +20,7 @@ For most analysis preferably the following components should be compiled:
 * Titles
     * All figures should have a title
     * All axes should have titles
+    * For categorical/nominal axes preferably all values should be shown
 * Individual values
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
     * With repeated measure data the neighboring values should be connected
