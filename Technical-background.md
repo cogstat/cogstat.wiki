@@ -1,14 +1,15 @@
 * CogStat is written in Python
     * Because it is a free, high level general language, that is becoming more popular among scientist and also its statistical modules are improving
+    * Currently Python 2 is used
     * When appropriate function is not available in Python, R is used occasionally
 
-## Main Python modules used by CogStat
+## Python packages used by CogStat
 * pandas - handling the data
 * statsmodels - for most of the statistical calculations
-* scipy.stats - for some other statistical calculations
+* numpy, scipy.stats - for some other statistical calculations
 * rpy - for R-Python connection
 * matplotlib - for most of the graphs
-* PyQT - for the GUI
+* PyQT (qt4) - for the GUI
 
 ## Main modules of CogStat
 
