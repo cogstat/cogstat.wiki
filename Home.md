@@ -37,6 +37,7 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 
 ### Statistical and methodological documentation
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
+* [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
 * [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
