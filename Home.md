@@ -1,23 +1,25 @@
-CogStat is an easy to use statistical package. The main feature is that CogStat automatically compiles the relevant items and statistics for a task.
+CogStat is an easy to use, efficient statistical program.
 
-Currently it mainly can run the following analyses:
-* Explore a variable
-* Explore a variable pair
-* Compare variables
-* Compare groups
+## Main features of CogStat
+* CogStat automatically compiles the relevant items and statistics for a task
+    * In most cases it displays raw data, descriptives and hypothesis test in numerical and graphical forms
+    * CogStat chooses the appropriate hypothesis tests automatically
+    * Calculates standardized effect sizes and confidence intervals (work in progress)
+* Efficient output
+    * CogStat displays the results in APA format
+* Supports most of the simple tasks
+    * Explore a variable, explore a variable pair, compare variables, compare groups, create pivot tables
+* It is free to use
+* It is localized to several languages
 
-In all analyses the following results will be displayed:
-* The raw data graphically
-* The main descriptive data
-* The confidence interval and the effect size (only some of them are implemented at the moment)
-* The appropriate hypothesis tests which are chosen automatically (a few of them are still missing)
+Want to know more?
+* [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 
-If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wiki/Installation).
+[Download CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 
-### User documentation
+## User documentation
 
-* [Short presentation about the main features](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
-    * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Handling data](https://github.com/cogstat/cogstat/wiki/Handling-data)
 * Analysis
@@ -35,14 +37,14 @@ If you want to try it, [download CogStat](https://github.com/cogstat/cogstat/wik
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-### Statistical and methodological documentation
+## Statistical and methodological documentation
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
 * [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
-### Developer documentation
+## Developer documentation
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
     * [Localization notes](https://github.com/cogstat/cogstat/wiki/Localization)
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
