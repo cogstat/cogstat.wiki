@@ -1,16 +1,18 @@
 CogStat is an easy to use, efficient statistical program.
 
+[Download CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
+
 ## Main features of CogStat
 * CogStat automatically compiles the relevant items and statistics for a task
     * In most cases it displays raw data, descriptives and hypothesis test in numerical and graphical forms
     * CogStat chooses the appropriate hypothesis tests automatically
-    * Calculates standardized effect sizes and confidence intervals (work in progress)
+    * It calculates standardized effect sizes and confidence intervals (work in progress)
 * Efficient output
     * CogStat displays the results in APA format
 * Supports most of the simple tasks
     * Explore a variable, explore a variable pair, compare variables, compare groups, create pivot tables
 * It is free to use
-* It is localized to several languages
+* It is localized to [several languages](https://poeditor.com/projects/view?id=38161)
 
 Want to know more?
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
