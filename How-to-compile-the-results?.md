@@ -1,13 +1,13 @@
 ## Results to compile
-For most analysis preferably the following components should be compiled:
-* Raw data
-    * Graph with individual data
+For most analysis preferably the following components should be compiled (https://github.com/cogstat/cogstat/issues/27):
 * Properties of the sample
+    * Valid and missing cases
+    * Raw data - Graph with individual data
     * Descriptives numerically
         * Standardized effect size
     * Graph displaying the descriptives
 * Properties of the population
-    * Confidence interval
+    * Point and interval estimations (confidence interval or credible interval https://github.com/cogstat/cogstat/issues/28)
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
