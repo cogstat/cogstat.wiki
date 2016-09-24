@@ -22,6 +22,7 @@ If you don't know what the [IPython Notebook](https://github.com/cogstat/cogstat
     * Or you can install the packages with any graphical package manager.
     * Some of these packages might be already on your system.
     * On other distributions the package names might differ.
+  * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
 1. If you update CogStat, remove the previous version first.
   * On a Debian or an Ubuntu based distribution use the command line: `sudo pip uninstall cogstat`
 1. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
