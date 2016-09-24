@@ -10,6 +10,7 @@
 * rpy - for R-Python connection
 * matplotlib - for most of the graphs
 * PyQT (qt4) - for the GUI
+* python-bidi - for RTL languages displaying matplotlib labels
 
 ## Main modules of CogStat
 
