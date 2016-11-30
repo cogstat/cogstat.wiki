@@ -23,13 +23,13 @@ If you don't know what the [IPython Notebook](https://github.com/cogstat/cogstat
     * Some of these packages might be already on your system.
     * On other distributions the package names might differ.
   * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
-    * You may need to install the 'python-setuptools' package to use easy_install.
+    * You may need to install the `python-setuptools` package to use `easy_install`.
 1. If you update CogStat, remove the previous version first.
   * On a Debian or an Ubuntu based distribution use the command line: `sudo pip uninstall cogstat`
-    * You may need to install the 'python-pip' package to use pip.
+    * You may need to install the `python-pip` package to use `pip`.
 1. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
   * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz ` (use the version number of your downloaded file).
-    * You may need to install the 'python-pip' package to use pip.
+    * You may need to install the `python-pip` package to use `pip`.
 1. If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
 1. If you want to use [CogStat in your IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook), it is already available.
 
