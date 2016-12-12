@@ -37,6 +37,8 @@ Want to know more?
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
+[(How to search this documentation?)](https://github.com/cogstat/cogstat/wiki/How-to-search-this-documentation%3F)
+
 ## Statistical and methodological documentation
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
