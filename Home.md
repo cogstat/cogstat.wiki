@@ -31,6 +31,7 @@ Want to know more?
 * [Handling output](https://github.com/cogstat/cogstat/wiki/Handling-output)
 * [Settings](https://github.com/cogstat/cogstat/wiki/CogStat-settings)
 * [Use CogStat in IPython Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
+* [Differences in calculations between CogStat and other programs](https://github.com/cogstat/cogstat/wiki/Differences-in-calculations-between-CogStat-and-other-programs)
 * [Request a new feature](https://github.com/cogstat/cogstat/wiki/Suggest-a-new-feature)
     * [Or you can choose another software for other tasks](https://github.com/cogstat/cogstat/wiki/Other-useful-statistical-programs)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
@@ -42,6 +43,7 @@ Want to know more?
 ## Statistical and methodological documentation
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 * [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
+* [Differences in calculations between CogStat and other programs](https://github.com/cogstat/cogstat/wiki/Differences-in-calculations-between-CogStat-and-other-programs)
 * [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
