@@ -40,6 +40,6 @@ Only for interval and ordinal variables.
 
 For interval data|For ordinal data
 -----|------
-[One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|Wilcoxon signed rank test (only in Linux)
+[One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|[Wilcoxon signed rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test)
 Mean and confidence interval|Median
 Graph with mean and confidence interval|Graph with median
