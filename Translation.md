@@ -8,7 +8,7 @@ CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFk
 * After the approval you can start translating the strings.
 
 ### Special characters in the strings
-There are some characters in the strings that shouldn’t be changed. Here’s a list of some of them.
+There are some characters in the strings that shouldn’t be changed. Here’s a list of them.
 
 * Do not change the characters between the <> signs, copy them in the same form into the translated string.
 * Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
@@ -25,7 +25,7 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 
 * Check it on Wikipedia. Find some English article that discusses the terms and check the same page on your target language (use the Languages options on the left side of the Wikipedia articles).
 * Check it in other localized software. Find a statistical software in your language and see the terms in it.
-* Check it on textbooks. Find printed or online materials explaining the terms, and see what they use.
+* Check it in textbooks. Find printed or online materials explaining the terms, and see what they use.
 
 ### How to try your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
@@ -59,3 +59,4 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * German: László Veller
 * Bulgarian: Petia Kojouharova
 * Hebrew: Tzipi Buchman
+* Persian: Sara Hosseini-Nezhad
