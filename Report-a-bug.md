@@ -3,7 +3,7 @@ To report a bug, go to the [Issues page](https://github.com/cogstat/cogstat/issu
 You need a github account (it's free to register) to do some of the following steps.
 
 ## Check if the bug was already reported
-You can search some key terms to find whether your bug was already issued. If you found your bug, you might 'like' the first comment, denoting that the bug also affects you. More votes for the bug means faster fix.
+You can search some key terms to find whether your bug was already issued. If you found your bug, you might 'like' the first comment, denoting that the bug also affects you. More votes for the bug mean faster fix.
 
 ## Report the bug
 If the bug was not reported yet, then click on the New issue button in the upper right corner.
