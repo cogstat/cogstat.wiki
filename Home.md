@@ -19,7 +19,6 @@ Want to know more?
 * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
 
 ## User documentation
-
 * [Download and install CogStat](https://github.com/cogstat/cogstat/wiki/Installation)
 * [Handling data](https://github.com/cogstat/cogstat/wiki/Handling-data)
 * Analysis
@@ -41,14 +40,13 @@ Want to know more?
 [(How to search this documentation?)](https://github.com/cogstat/cogstat/wiki/How-to-search-this-documentation%3F)
 
 ## Statistical and methodological documentation
-* [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
-* [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
-* [Differences in calculations between CogStat and other programs](https://github.com/cogstat/cogstat/wiki/Differences-in-calculations-between-CogStat-and-other-programs)
-* [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
-* [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
+* General topics
+  * [How is CogStat different?](https://github.com/cogstat/cogstat/wiki/How-is-CogStat-different%3F)
+  * [How to compile the results?](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F)
+  * [Differences in calculations between CogStat and other programs](https://github.com/cogstat/cogstat/wiki/Differences-in-calculations-between-CogStat-and-other-programs)
 * Specific topics
   * [Testing normality](https://github.com/cogstat/cogstat/wiki/Testing-normality)
-* You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
+* [How to contribute?](https://github.com/cogstat/cogstat/wiki/Contribute-to-the-Statistical-documentation)
 
 ## Developer documentation
 * [Translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation)
