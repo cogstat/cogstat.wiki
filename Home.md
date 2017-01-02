@@ -46,6 +46,8 @@ Want to know more?
 * [Differences in calculations between CogStat and other programs](https://github.com/cogstat/cogstat/wiki/Differences-in-calculations-between-CogStat-and-other-programs)
 * [Suggest statistical enhancements and contribute to the discussion](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20)
 * [Report a bug](https://github.com/cogstat/cogstat/wiki/Report-a-bug)
+* Specific topics
+  * [Testing normality](https://github.com/cogstat/cogstat/wiki/Testing-normality)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ## Developer documentation
