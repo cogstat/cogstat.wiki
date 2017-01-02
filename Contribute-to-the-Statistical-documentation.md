@@ -10,6 +10,6 @@ There are several ways how you could improve CogStat suggesting new statistical 
   * Give a specific recommendation what would be the best solution in CogStat.
   * Refer to the appropriate literature, and list the references at the end of the appropriate page.
     * Use APA format.
-    * If possible, include DOI, and use the http at the beginning.
+    * If possible, include DOI, and use the https:// at the beginning.
     * For example: Yap, B. W., & Sim, C. H. (2011). Comparisons of various types of normality tests. Journal of Statistical Computation and Simulation, 81(12), 2141–2155. https://doi.org/10.1080/00949655.2010.520163
 
