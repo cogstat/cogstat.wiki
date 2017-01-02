@@ -3,7 +3,7 @@ There are several possible methods to test normality of a variable.
 
 * Graphical methods
   * Cons
-    * This is subjective.
+    * The decision based on it is subjective.
     * Cannot be automatic, which is important in a CogStat-like software.
 * Numerical methods
   * E.g., skewness and kurtosis
