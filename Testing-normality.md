@@ -1,0 +1,39 @@
+## Methods to choose from
+There are several possible methods to test normality of a variable.
+
+* Graphical methods
+  * Cons
+    * This is subjective.
+    * Cannot be automatic, which is important in a CogStat-like software.
+* Numerical methods
+  * E.g., skewness and kurtosis
+  * Cons
+    * It cannot consider the sampling error.
+* Hypothesis tests
+  * See [a few of them](https://en.wikipedia.org/wiki/Normality_test#Frequentist_tests)
+  * A few studies are investigating the power of normality tests, e.g., Razali & Wah, 2011; Noughabi & Arghami, 2011; Farrell & Rogers-Stewart, 2006; Romão, Delgado & Costa, 2010; Yap & Sim, 2011
+    * [Shapiro-Wilk](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) is the most recommended test.
+    * [Jarque-Bera](https://en.wikipedia.org/wiki/Jarque%E2%80%93Bera_test), [Anderson-Darling](https://en.wikipedia.org/wiki/Anderson%E2%80%93Darling_test) and [D'Agostino](https://en.wikipedia.org/wiki/D%27Agostino%27s_K-squared_test) also perform well.
+    * Use of [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test) is mostly discouraged.
+    * Power of the specific tests depends on the distribution, therefore in some cases it is impossible to tell which test is the best.
+    * (Thanks Ákos Laczkó for the summary.)
+  * Cons
+    * Lack of power for small samples. E.g., see the referred simulation studies how the specific tests perform for specific sample sizes and specific distributions.
+
+## Choice for CogStat
+* Graphical methods are subjective, which is not in line with the idea of use of consensual methods in CogStat.
+* It is hard to tell whether numerical methods or hypothesis tests would cause more problems. Because hypothesis tests seem to be more accepted, CogStat uses hypothesis tests.
+* Simulations demonstrate that Shapiro-Wilk test shows the highest power in most cases.
+
+Therefore, CogStat uses [Shapiro-Wilk](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) test.
+
+## References
+Farrell, P. J., & Rogers-Stewart, K. (2006). Comprehensive study of tests for normality and symmetry: extending the Spiegelhalter test. Journal of Statistical Computation and Simulation, 76(9), 803–816. https://doi.org/10.1080/10629360500109023
+
+Noughabi, H. A., & Arghami, N. R. (2011). Monte Carlo comparison of seven normality tests. Journal of Statistical Computation and Simulation, 81(8), 965–972. https://doi.org/10.1080/00949650903580047
+
+Razali, N. M. & Wah, Y. B. (2011) Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests, Journal of Statistical Modeling and Analytics, Vol. 2, pp. 21-33.
+
+Romão, X., Delgado, R., & Costa, A. (2010). An empirical power comparison of univariate goodness-of-fit tests for normality. Journal of Statistical Computation and Simulation, 80(5), 545–591. https://doi.org/10.1080/00949650902740824
+
+Yap, B. W., & Sim, C. H. (2011). Comparisons of various types of normality tests. Journal of Statistical Computation and Simulation, 81(12), 2141–2155. https://doi.org/10.1080/00949655.2010.520163
