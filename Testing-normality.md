@@ -20,8 +20,8 @@ There are several possible methods to test normality of a variable.
   * Cons
     * Lack of power for small samples. E.g., see the referred simulation studies how the specific tests perform for specific sample sizes and specific distributions.
 
-## Choice for CogStat
-* Graphical methods are subjective, which is not in line with the idea of use of consensual methods in CogStat.
+## Chosen method for CogStat
+* Graphical methods are subjective, which is not in line with the idea of use of consensual methods in CogStat. Although histograms with normal distribution and Q-Q plots are displayed, the decision is not based on them.
 * It is hard to tell whether numerical methods or hypothesis tests would cause more problems. Because hypothesis tests seem to be more accepted, CogStat uses hypothesis tests.
 * Simulations demonstrate that Shapiro-Wilk test shows the highest power in most cases.
 
