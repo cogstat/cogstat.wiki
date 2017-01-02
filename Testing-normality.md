@@ -2,10 +2,10 @@
 There are several possible methods to [test normality](https://en.wikipedia.org/wiki/Normality_test) of a variable.
 
 * Graphical methods
-  * See e.g., Schucany & Tony Ng, 2006 arguing for its use.
+  * See, for example, Schucany & Tony Ng (2006) arguing for its use.
   * Cons
     * The decision based on it is subjective.
-    * Cannot be automatic, which is important in a CogStat-like software.
+    * Cannot be automatic, which is important in a software with automatic decisions.
 * Numerical methods with descriptives
   * E.g., skewness and kurtosis
   * Cons
