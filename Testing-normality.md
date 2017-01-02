@@ -10,12 +10,12 @@ There are several possible methods to test normality of a variable.
   * Cons
     * It cannot consider the sampling error.
 * Hypothesis tests
-  * See [a few of them](https://en.wikipedia.org/wiki/Normality_test#Frequentist_tests)
+  * See [a few of them here.](https://en.wikipedia.org/wiki/Normality_test#Frequentist_tests) There are more than 40 hypothesis tests for normality test.
   * A few studies are investigating the power of normality tests, e.g., Razali & Wah, 2011; Noughabi & Arghami, 2011; Farrell & Rogers-Stewart, 2006; Romão, Delgado & Costa, 2010; Yap & Sim, 2011
-    * [Shapiro-Wilk](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) is the most recommended test.
-    * [Jarque-Bera](https://en.wikipedia.org/wiki/Jarque%E2%80%93Bera_test), [Anderson-Darling](https://en.wikipedia.org/wiki/Anderson%E2%80%93Darling_test) and [D'Agostino](https://en.wikipedia.org/wiki/D%27Agostino%27s_K-squared_test) also perform well.
-    * Use of [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test) is mostly discouraged.
-    * Power of the specific tests depends on the distribution, therefore in some cases it is impossible to tell which test is the best.
+    * [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) is the most recommended test.
+    * [Jarque-Bera test](https://en.wikipedia.org/wiki/Jarque%E2%80%93Bera_test), [Anderson-Darling test](https://en.wikipedia.org/wiki/Anderson%E2%80%93Darling_test) and [D'Agostino test](https://en.wikipedia.org/wiki/D%27Agostino%27s_K-squared_test) also perform well.
+    * Use of [Kolmogorov-Smirnov test](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test) is mostly discouraged.
+    * Power of the specific tests depends on the distribution, therefore in some cases it is impossible to tell which test is the best choice.
     * (Thanks Ákos Laczkó for the summary.)
   * Cons
     * Lack of power for small samples. E.g., see the referred simulation studies how the specific tests perform for specific sample sizes and specific distributions.
@@ -25,7 +25,7 @@ There are several possible methods to test normality of a variable.
 * It is hard to tell whether numerical methods or hypothesis tests would cause more problems. Because hypothesis tests seem to be more accepted, CogStat uses hypothesis tests.
 * Simulations demonstrate that Shapiro-Wilk test shows the highest power in most cases.
 
-Therefore, CogStat uses [Shapiro-Wilk](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) test.
+Therefore, CogStat uses [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test) test.
 
 ## References
 Farrell, P. J., & Rogers-Stewart, K. (2006). Comprehensive study of tests for normality and symmetry: extending the Spiegelhalter test. Journal of Statistical Computation and Simulation, 76(9), 803–816. https://doi.org/10.1080/10629360500109023
