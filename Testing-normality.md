@@ -1,4 +1,4 @@
-## Methods to choose from
+## Available methods
 There are several possible methods to test normality of a variable.
 
 * Graphical methods
