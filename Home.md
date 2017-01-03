@@ -16,44 +16,44 @@ CogStat is an easy to use, efficient statistical program.
 
 Want to know more?
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
-* [How is CogStat different?](../How-is-CogStat-different%3F)
+* [How is CogStat different?](How-is-CogStat-different%3F)
 
 ## User documentation
-* [Download and install CogStat](../Installation)
-* [Handling data](../Handling-data)
+* [Download and install CogStat](Installation)
+* [Handling data](Handling-data)
 * Analysis
-    * [Explore variables](../Explore-variables)
-    * [Explore variable pair](../Explore-variable-pair)
-    * [Pivot table](../Pivot-table)
-    * [Compare variables](../Compare-variables)
-    * [Compare groups](../Compare-groups)
-* [Handling output](../Handling-output)
-* [Settings](../CogStat-settings)
-* [Use CogStat in IPython Notebook](../IPython-Notebook)
-* [Differences in calculations between CogStat and other programs](../Differences-in-calculations-between-CogStat-and-other-programs)
-* [Request a new feature](../Suggest-a-new-feature)
-    * [Or you can choose another software for other tasks](../Other-useful-statistical-programs)
-* [Report a bug](../Report-a-bug)
+    * [Explore variables](Explore-variables)
+    * [Explore variable pair](Explore-variable-pair)
+    * [Pivot table](Pivot-table)
+    * [Compare variables](Compare-variables)
+    * [Compare groups](Compare-groups)
+* [Handling output](Handling-output)
+* [Settings](CogStat-settings)
+* [Use CogStat in IPython Notebook](IPython-Notebook)
+* [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* [Request a new feature](Suggest-a-new-feature)
+    * [Or you can choose another software for other tasks](Other-useful-statistical-programs)
+* [Report a bug](Report-a-bug)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-[(How to search this documentation?)](../How-to-search-this-documentation%3F)
+[(How to search this documentation?)](How-to-search-this-documentation%3F)
 
 ## Statistical and methodological documentation
 * General topics
-  * [How is CogStat different?](../How-is-CogStat-different%3F)
-  * [How to compile the results?](../How-to-compile-the-results%3F)
-  * [Differences in calculations between CogStat and other programs](../Differences-in-calculations-between-CogStat-and-other-programs)
+  * [How is CogStat different?](How-is-CogStat-different%3F)
+  * [How to compile the results?](How-to-compile-the-results%3F)
+  * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * Specific topics
-  * [Testing normality](../Testing-normality)
-* [How to contribute?](../Contribute-to-the-Statistical-documentation)
+  * [Testing normality](Testing-normality)
+* [How to contribute?](Contribute-to-the-Statistical-documentation)
 
 ## Developer documentation
-* [Translate CogStat](../Translation)
-    * [Localization notes](../Localization)
-* [How is CogStat different?](../How-is-CogStat-different%3F)
-* [Technical background](../Technical-background)
+* [Translate CogStat](Translation)
+    * [Localization notes](Localization)
+* [How is CogStat different?](How-is-CogStat-different%3F)
+* [Technical background](Technical-background)
 * [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
-* [Report a bug](../Report-a-bug)
-* [Suggest a new feature](../Suggest-a-new-feature)
+* [Report a bug](Report-a-bug)
+* [Suggest a new feature](Suggest-a-new-feature)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
