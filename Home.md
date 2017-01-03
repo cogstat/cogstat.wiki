@@ -1,6 +1,6 @@
 CogStat is an easy to use, efficient statistical program.
 
-[Download CogStat](../Installation)
+[Download CogStat](Installation)
 
 ## Main features of CogStat
 * CogStat automatically compiles the relevant items and statistics for a task
