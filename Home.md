@@ -18,7 +18,7 @@ Want to know more?
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 
-## User documentation
+## Documentation for users
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
 * Analysis
@@ -48,7 +48,7 @@ Want to know more?
   * [Testing normality](Testing-normality)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
-## Developer documentation
+## Documentation for developers
 * [Translate CogStat](Translation)
     * [Localization notes](Localization)
 * [How is CogStat different?](How-is-CogStat-different%3F)
