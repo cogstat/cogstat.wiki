@@ -3,6 +3,7 @@ CogStat is great, we know, but it is not designed for some tasks, or some planne
 General purpose statistical programs
 * [PSPP](https://www.gnu.org/software/pspp/) is an SPSS clone, meaning that intends to be compatible with SPSS, and uses the same command, and a similar user interface as SPSS. Although it is far from as comprehensive as SPSS, still PSPP could be appropriate for some simple tasks.
 * [JASP](https://jasp-stats.org/) uses Bayesian statistical analysis beyond the frequentist approach.
+* [jamovi](https://www.jamovi.org/) is a fresh and free stat software.
 * Spreadsheet programs, like Microsoft Excel, are not considered to be main tools for data and statistical analyses, but in fact they are quite powerful, and very useful for large part of the data analysis. [LibreOffice Calc](http://www.libreoffice.org/) is a freely available and efficient spreadsheet software.
 * If you don't mind some code writing (e.g., modifying SPSS syntax files), [Python](https://www.python.org/) may be a useful language to run powerful analyses. Plus, [CogStat can be added to your tools](https://github.com/cogstat/cogstat/wiki/IPython-Notebook), too.
     * Or you could try [R](https://www.r-project.org/) with a huge amount of available tools.
