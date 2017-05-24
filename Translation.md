@@ -28,7 +28,7 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 * Check it in other localized software. Find a statistical software in your language and see the terms in it.
 * Check it in textbooks. Find printed or online materials explaining the terms, and see what they use.
 
-### How to try your translation?
+### How to test your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
 
 If you want to try your translation before the next release here's what you can do:
