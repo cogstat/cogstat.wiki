@@ -7,7 +7,7 @@ CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFk
 * Select the language and join the project.
 * After the approval you can start translating the strings.
 
-If you want to be informed about new to be localized version, subscribe our [localization mail list](https://groups.google.com/forum/#!forum/cogstat-localization).
+If you want to be informed when new strings are available to be localized or some localization related news, subscribe to our [localization mailing list](https://groups.google.com/forum/#!forum/cogstat-localization).
 
 ### Special characters in the strings
 There are some characters in the strings that shouldn’t be changed. Here’s a list of them.
