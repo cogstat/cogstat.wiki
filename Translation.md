@@ -60,7 +60,8 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári
 * Romanian: Orsolya Kiss
-* German: László Veller
+* German: László Veller, Roman Ricardo Pota
 * Bulgarian: Petia Kojouharova
 * Hebrew: Tzipi Buchman
 * Persian: Sara Hosseini-Nezhad
+* Croatian: Sandra Stojić
