@@ -7,6 +7,8 @@ CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFk
 * Select the language and join the project.
 * After the approval you can start translating the strings.
 
+If you want to be informed about new to be localized version, subscribe our [localization mail list](https://groups.google.com/forum/#!forum/cogstat-localization).
+
 ### Special characters in the strings
 There are some characters in the strings that shouldn’t be changed. Here’s a list of them.
 
@@ -46,8 +48,9 @@ If you want to try your translation before the next release here's what you can 
 Note that some of the strings that are new in the next release might not be visible in the older released versions.
 
 ### Localization related bugs
-* If some of the strings are translated incorrectly, simply fix it on POEditor.
+* If some of the strings are translated incorrectly, simply fix it on [POEditor](https://poeditor.com/join/project/lgpFkIh0FZ).
 * If there is some other issue related to localization ([see some examples here](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Alocalization%20)), report the problem on the [Issues page](https://github.com/cogstat/cogstat/issues). Also add the 'localization' label to the issue.
+* If you think that the issue should be discussed first, send a mail to the [localization mail list](https://groups.google.com/forum/#!forum/cogstat-localization).
 
 ***
 
