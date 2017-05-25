@@ -57,11 +57,11 @@ Note that some of the strings that are new in the next release might not be visi
 ### Translators
 See the current contributors [here](https://poeditor.com/projects/view?id=38161).
 
+* Bulgarian: Petia Kojouharova
+* Croatian: Sandra Stojić
+* German: László Veller, Roman Ricardo Pota
+* Hebrew: Tzipi Buchman
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári
-* Romanian: Orsolya Kiss
-* German: László Veller, Roman Ricardo Pota
-* Bulgarian: Petia Kojouharova
-* Hebrew: Tzipi Buchman
 * Persian: Sara Hosseini-Nezhad
-* Croatian: Sandra Stojić
+* Romanian: Orsolya Kiss
