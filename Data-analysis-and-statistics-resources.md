@@ -6,5 +6,14 @@ Statistics teaching
 - [Teaching Statistics](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-9639)
 - [Technology Innovations in Statistics Education](https://escholarship.org/uc/uclastat_cts_tise)
 
-Data analysis
+Data analysis and statistics
+- [The American Statistician](http://www.tandfonline.com/toc/utas20/current)
 - [Journal of Mathematical Psychology](https://www.journals.elsevier.com/journal-of-mathematical-psychology)
+- [British Journal of Mathematical and Statistical Psychology](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2044-8317)
+- [Journal of Educational and Behavioral Statistics](http://journals.sagepub.com/home/jebb)
+- [Psychological Methods](http://www.apa.org/pubs/journals/met/index.aspx)
+- [List of statistical journals at Wikipedia](https://en.wikipedia.org/wiki/List_of_statistics_journals)
+
+Software
+- [Our selection](Other-useful-statistical-programs)
+- Collection at Wikipedia: [list](https://en.wikipedia.org/wiki/List_of_statistical_packages) and [comparison](https://en.wikipedia.org/wiki/Comparison_of_statistical_packages)
