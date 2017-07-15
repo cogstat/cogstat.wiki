@@ -38,7 +38,9 @@ Only for interval variables.
 ## Testing central tendency
 Only for interval and ordinal variables.
 
-For interval data|For ordinal data
+(Normality check is available from version 1.5)
+
+For normal interval data|For ordinal data and for non-normal interval data
 -----|------
 [One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|[Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test)
 Mean and confidence interval|Median
