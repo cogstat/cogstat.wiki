@@ -13,6 +13,8 @@ Data analysis and statistics
 - [Journal of Educational and Behavioral Statistics](http://journals.sagepub.com/home/jebb)
 - [Psychological Methods](http://www.apa.org/pubs/journals/met/index.aspx)
 - [List of statistical journals at Wikipedia](https://en.wikipedia.org/wiki/List_of_statistics_journals)
+- [Frontiers in Psychology: Quantitative Psychology and Measurement](http://journal.frontiersin.org/journal/psychology/section/quantitative-psychology-and-measurement)
+- [Frontiers in Applied Mathematics and Statistics: Quantitative Psychology and Measurement](http://journal.frontiersin.org/journal/applied-mathematics-and-statistics/section/quantitative-psychology-and-measurement)
 
 Software
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
