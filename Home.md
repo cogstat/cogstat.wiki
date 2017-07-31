@@ -58,3 +58,8 @@ Want to know more?
 * [Report a bug](Report-a-bug)
 * [Suggest a new feature](Suggest-a-new-feature)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
+
+***
+CogStat is supported by
+* Social Renewal Operational Programme (TÁMOP) 4.1.2.A/1-11/1-2011-0018
+* Content Pedagogy Research Program of the Hungarian Academy of Sciences: Extended Didactical Grant, 2016-2020; ID 471028
