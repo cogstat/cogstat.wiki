@@ -55,9 +55,7 @@ Want to know more?
     * [Localization notes](Localization)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [Technical background](Technical-background)
-* [Find some issues to solve](https://github.com/cogstat/cogstat/issues)
-* [Report a bug](Report-a-bug)
-* [Suggest a new feature](Suggest-a-new-feature)
+* [How to contribute?](Contribute-as-developer)
 * You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ***
