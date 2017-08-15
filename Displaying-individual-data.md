@@ -1,0 +1,23 @@
+## Displaying individual data
+
+It is important to look at the graphs of the individual data.
+
+There could be cases where two different data show two different patterns, but the numerical descriptives are the same, as demonstrated in the following spectacular animation taken from [this website](https://www.autodeskresearch.com/publications/samestats).
+
+![](https://d2f99xq7vri1nk.cloudfront.net/DinoSequentialSmaller.gif)
+
+While probably one never will see these extreme examples, there could be some more realistic cases, like bimodal data. See a similar simulation when the distribution of the data are changed, while the boxplot of the data remains the same ([taken from the same website](https://www.autodeskresearch.com/publications/samestats)).
+
+![](https://d2f99xq7vri1nk.cloudfront.net/boxplots.gif)
+
+This phenomena was described by Anscombe (1973). See a summary of the problem on [Wikipedia](https://en.wikipedia.org/wiki/Anscombe%27s_quartet). More examples with an algorithm generating demonstration data are presented in Matejka & Fitzmaurice (2017). (More information about their project and downloadable code on their [website](https://www.autodeskresearch.com/publications/samestats).) (The famous dino data is coming from [here](http://www.thefunctionalart.com/2016/08/download-datasaurus-never-trust-summary.html))
+
+## Chosen methods for CogStat
+
+For this reason, CogStat displays individual data on several graphs.
+
+## References
+
+Anscombe, F. J. (1973). Graphs in Statistical Analysis. The American Statistician, 27(1), 17–21. https://doi.org/10.1080/00031305.1973.10478966
+
+Matejka, J., & Fitzmaurice, G. (2017). Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing. Presented at the ACM SIGCHI Conference on Human Factors in Computing Systems. https://doi.org/http://dx.doi.org/10.1145/3025453.3025912
