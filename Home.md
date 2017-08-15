@@ -31,9 +31,7 @@ Want to know more?
 * [Settings](CogStat-settings)
 * [Use CogStat in IPython Notebook](IPython-Notebook)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
-* [Request a new feature](Suggest-a-new-feature)
-    * [Or you can choose another software for other tasks](Other-useful-statistical-programs)
-* [Report a bug](Report-a-bug)
+* [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
