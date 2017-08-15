@@ -10,7 +10,7 @@ While probably one never will see these extreme examples, there could be some mo
 
 ![](https://d2f99xq7vri1nk.cloudfront.net/boxplots.gif)
 
-This phenomena was described by Anscombe (1973). See a summary of the problem on [Wikipedia](https://en.wikipedia.org/wiki/Anscombe%27s_quartet). More examples with an algorithm generating demonstration data are presented in Matejka & Fitzmaurice (2017). (More information about their project and downloadable code on their [website](https://www.autodeskresearch.com/publications/samestats).) (The famous dino data is coming from [here](http://www.thefunctionalart.com/2016/08/download-datasaurus-never-trust-summary.html))
+This problem was described by Anscombe (1973). See a summary of the problem on [Wikipedia](https://en.wikipedia.org/wiki/Anscombe%27s_quartet). More examples with an algorithm generating demonstration data are presented in Matejka & Fitzmaurice (2017). (More information about their project with downloadable code on their [website](https://www.autodeskresearch.com/publications/samestats).) (The famous dino data is coming from [here](http://www.thefunctionalart.com/2016/08/download-datasaurus-never-trust-summary.html))
 
 ## Chosen methods for CogStat
 
