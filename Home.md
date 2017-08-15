@@ -46,6 +46,7 @@ Want to know more?
   * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * Specific topics
   * [Testing normality](Testing-normality)
+  * [Displaying individual data](Displaying-individual-data)
 * [Data analisys and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
