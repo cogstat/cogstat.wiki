@@ -13,3 +13,4 @@ There are several ways how you could improve CogStat suggesting new statistical 
     * If possible, include DOI, and use the https:// at the beginning.
     * For example: Yap, B. W., & Sim, C. H. (2011). Comparisons of various types of normality tests. Journal of Statistical Computation and Simulation, 81(12), 2141–2155. https://doi.org/10.1080/00949655.2010.520163
 
+* Also, you can give support to the users on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
