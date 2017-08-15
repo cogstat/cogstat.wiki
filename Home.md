@@ -54,7 +54,6 @@ Want to know more?
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [Technical background](Technical-background)
 * [How to contribute?](Contribute-as-developer)
-* You can edit this wiki. Sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
 ***
 CogStat is supported by
