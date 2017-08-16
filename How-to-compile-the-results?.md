@@ -9,7 +9,7 @@ For most analysis preferably the following components should be compiled ([issue
         * Standardized effect size
     * Graph displaying the descriptives
 * Properties of the population
-    * Point and interval estimations (confidence interval or credible interval,  [issue #28]( https://github.com/cogstat/cogstat/issues/28))
+    * Point and interval estimations (confidence interval or credible interval,  [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
