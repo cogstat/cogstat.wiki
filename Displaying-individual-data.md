@@ -4,7 +4,7 @@ There could be cases where two different data show two different patterns, but t
 
 ![](https://d2f99xq7vri1nk.cloudfront.net/DinoSequentialSmaller.gif)
 
-While probably one will never see these extreme examples, there could be some more realistic cases, like bimodal data. See a similar simulation when the distribution of the data are changed, while the boxplot of the data remains the same ([taken from the same website](https://www.autodeskresearch.com/publications/samestats)).
+While probably one will never see these extreme examples, there could be some more realistic cases, like bimodal data. See a similar simulation when the distribution of the data are changed, while the box plot of the data remains the same ([taken from the same website](https://www.autodeskresearch.com/publications/samestats)).
 
 ![](https://d2f99xq7vri1nk.cloudfront.net/boxplots.gif)
 
