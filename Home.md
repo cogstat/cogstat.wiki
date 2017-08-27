@@ -48,12 +48,8 @@ Want to know more?
 * [Data analisys and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
-## Documentation for developers
-* [Translate CogStat](Translation)
-    * [Localization notes](Localization)
-* [How is CogStat different?](How-is-CogStat-different%3F)
-* [Technical background](Technical-background)
-* [How to contribute?](Contribute-as-developer)
+[Documentation for developers](Documentation-for-developers)
+
 
 ***
 CogStat is supported by
