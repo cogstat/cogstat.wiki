@@ -1,0 +1,17 @@
+* [Download and install CogStat](Installation)
+* [Handling data](Handling-data)
+* Analysis
+    * [Explore variables](Explore-variables)
+    * [Explore variable pair](Explore-variable-pair)
+    * [Pivot table](Pivot-table)
+    * [Compare variables](Compare-variables)
+    * [Compare groups](Compare-groups)
+* [Handling output](Handling-output)
+* [Settings](CogStat-settings)
+* [Use CogStat in IPython Notebook](IPython-Notebook)
+* [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
+* [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+* [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
+
+[(How to search this documentation?)](How-to-search-this-documentation%3F)
