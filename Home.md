@@ -22,9 +22,7 @@ Want to know more?
 
 [Documentation for users](Documentation-for-users)
 
-[Statistical and methodological documentation](Statistical-and-methodological-documentation)
-
-[Documentation for developers](Documentation-for-developers)
+[Documentation for contributors](Documentation-for-contributors)
 
 
 ***
