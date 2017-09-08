@@ -8,7 +8,7 @@
     * [Compare groups](Compare-groups)
 * [Handling output](Handling-output)
 * [Settings](CogStat-settings)
-* [Use CogStat in IPython Notebook](IPython-Notebook)
+* [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
