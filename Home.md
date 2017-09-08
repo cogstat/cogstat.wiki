@@ -1,8 +1,11 @@
 CogStat is an easy to use, efficient statistical program.
 
+[CogStat website](http://www.cogstat.org/)
+
 [Download CogStat](Installation)
 
 ## Main features of CogStat
+See main features of CogStat at [http://www.cogstat.org/]
 * CogStat automatically compiles the relevant items and statistics for a task
     * In most cases it displays raw data, descriptives and hypothesis tests in numerical and graphical forms
     * CogStat chooses the appropriate hypothesis tests automatically
