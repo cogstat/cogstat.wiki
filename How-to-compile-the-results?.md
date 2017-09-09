@@ -1,14 +1,15 @@
 ## Results to compile
 For most analysis preferably the following components should be compiled ([issue #27](https://github.com/cogstat/cogstat/issues/27)):
+
 * Raw data (from version 1.5) ([issue #62](https://github.com/cogstat/cogstat/issues/62))
-    * Valid and missing cases (from version 1.5 it is moved here from sample properties)
-* Properties of the sample
-    * Raw data - Graph with individual data
-        * (For all ordinal data display the rank of the values, [issue #24](https://github.com/cogstat/cogstat/issues/24))
+    * Number of valid and missing cases (from version 1.5 it is moved here from sample properties)
+    * Display raw data without any additional information
+* Sample properties
     * Descriptives numerically
         * Standardized effect size
     * Graph displaying the descriptives
-* Properties of the population
+        * Add raw data - Graph with individual data
+* Population properties
     * Point and interval estimations (confidence interval or credible interval,  [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
@@ -19,6 +20,8 @@ For most analysis preferably the following components should be compiled ([issue
 * When possible, and when gives denser presentation, tables should be used
 
 ## Figures
+For all ordinal data display the rank of the values, [issue #24](https://github.com/cogstat/cogstat/issues/24).
+
 * Titles
     * All figures should have a title
     * All axes should have titles
