@@ -1,5 +1,10 @@
 The following values and graphs will be displayed:
 
+## Raw data
+(From version 1.5)
+* Number of valid and missing cases
+* Raw data on a graph
+
 ## Frequencies
 
 Table of all values in the variable with the following details:
@@ -20,8 +25,8 @@ In current box plots whiskers show the whole range. If whiskers are larger than 
 
 For interval data|For ordinal data|For nominal data
 -----|------|-----
-Number of valid cases|Number of valid cases|Number of valid cases|
-Number of invalid cases|Number of invalid cases|Number of invalid cases|
+Number of valid cases (up to v1.4)|Number of valid cases|Number of valid cases|
+Number of invalid cases (up to v1.4)|Number of invalid cases|Number of invalid cases|
 Mean|
 Standard deviation|
 Skewness|
