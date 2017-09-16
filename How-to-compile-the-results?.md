@@ -16,6 +16,7 @@ For most analysis preferably the following components should be compiled ([issue
         * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
         * Explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
         * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
+            * Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75))
 
 ## Numerical results
 * When relevant, results should be in APA format
