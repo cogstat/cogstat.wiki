@@ -13,6 +13,7 @@ For most analysis preferably the following components should be compiled ([issue
     * Point and interval estimations (confidence interval or credible interval,  [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
+        * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
         * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
 
 ## Numerical results
