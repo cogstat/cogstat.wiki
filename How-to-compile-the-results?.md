@@ -14,6 +14,7 @@ For most analysis preferably the following components should be compiled ([issue
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
+        * Explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms
         * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
 
 ## Numerical results
