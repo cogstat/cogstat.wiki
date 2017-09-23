@@ -14,9 +14,15 @@ For Linux installation see [this description](Installation#install-cogstat-on-li
 
 **Bring your data to CogStat.** The simplest way to bring your data to CogStat is to copy and paste it: select your data in the spreadsheet software, copy it, and paste it to CogStat. Another way is to save your data in csv format from your spreadsheet software, and open it in CogStat.
 
+![Data in CogStat](images/cogstat_data.png)
+
 # Analyze your data
 
 **Run an analysis.** In the Analysis menu you find all the available analysis possibilities. Choose the task from the menu (note that you’ll not see specific test names, chart names and the like in the menu, but only some tasks), choose the appropriate variables, and in some rare cases some options, and you’re good to go. All other work will be done by CogStat.
+
+![Choosing analysis in CogStat](images/cogstat_analysis.png)
+
+![Results in CogStat](images/cogstat_result.png)
 
 **Changing the analyses to run.** CogStat will choose the appropriate analyses, charts, parameters, etc. automatically. What to do if you’d want to change it? Well, most of the time you just can’t. CogStat is built up to include the best data analysis practices. More flexibility is one of the reasons why many results in the literature are unreliable (even if the researchers do not realize that flexibility in the data analysis will lead to lower quality results). So most of the choices cannot be changed. If you think that you need another hypothesis test, statistics, etc., (a) you might be wrong, and it is worth to think about whether your wanted solution is really an appropriate one, or (b) we might be wrong, or CogStat might be incomplete for that task, and you can [ask for a new feature](Suggest-a-new-feature) or [report a bug](Report-a-bug).
 
