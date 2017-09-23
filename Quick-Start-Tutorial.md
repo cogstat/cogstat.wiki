@@ -10,6 +10,8 @@ For Linux installation see [this description](Installation#install-cogstat-on-li
 
 **Add names and data types to your data.** In your data the first row should include the variable names (preferably use only the English alphabet). The second row should include the data types of those variables: `int`, `ord` or `nom` for interval-continuous, ordinal and nominal variables. The rest of the lines should include the values of the variables.
 
+![Data in a spreadsheet](spreadsheet_data.png)
+
 **Bring your data to CogStat.** The simplest way to bring your data to CogStat is to copy and paste it: select your data in the spreadsheet software, copy it, and paste it to CogStat. Another way is to save your data in csv format from your spreadsheet software, and open it in CogStat.
 
 # Analyze your data
