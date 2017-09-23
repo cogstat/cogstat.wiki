@@ -17,6 +17,7 @@ CogStat is an easy to use, efficient statistical program.
 * It is localized to [several languages](https://poeditor.com/projects/view?id=38161)
 
 Want to know more?
+* [Quick Start Tutorial](Quick-Start-Tutorial)
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 
