@@ -1,0 +1,21 @@
+# Install CogStat
+
+For Windows installation is the usual simple procedure: [download the installation file](Installation#install-cogstat-on-windows), install CogStat, and you can start it from the Start menu.
+
+For Linux installation see [this description](Installation#install-cogstat-on-linux).
+
+# Prepare your data
+
+**Use your spreadsheet editor for handling your data.** CogStat will not handle your data editing tasks, because there are more efficient solutions for that: spreadsheet software. So use your MS Excel, Google Spreadsheet, [LibreOffice Calc](https://www.libreoffice.org/) or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
+
+**Add names and data types to your data.** In your data the first row should include the variable names (preferably use only the English alphabet). The second row should include the data types of those variables: `int`, `ord` or `nom` for interval-continuous, ordinal and nominal variables. The rest of the lines should include the values of the variables.
+
+**Bring your data to CogStat.** The simplest way to bring your data to CogStat is to copy and paste it: select your data in the spreadsheet software, copy it, and paste it to CogStat. Another way is to save your data in csv format from your spreadsheet software, and open it in CogStat.
+
+# Analyze your data
+
+**Run an analysis.** In the Analysis menu you find all the available analysis possibilities. Choose the task from the menu (note that you’ll not see specific test names, chart names and the like in the menu, but only some tasks), choose the appropriate variables, and in some rare cases some options, and you’re good to go. All other work will be done by CogStat.
+
+**Changing the analyses to run.** CogStat will choose the appropriate analyses, charts, parameters, etc. automatically. What to do if you’d want to change it? Well, most of the time you just can’t. CogStat is built up to include the best data analysis practices. More flexibility is one of the reasons why many results in the literature are unreliable (even if the researchers do not realize that flexibility in the data analysis will lead to lower quality results). So most of the choices cannot be changed. If you think that you need another hypothesis test, statistics, etc., (a) you might be wrong, and it is worth to think about whether your wanted solution is really an appropriate one, or (b) we might be wrong, or CogStat might be incomplete for that task, and you can [ask for a new feature](Suggest-a-new-feature) or [report a bug](Report-a-bug).
+
+**Storing the result.** You can save the output from the Result menu in pdf format. Many times it is possible that you don’t even need to save your result, but you might just copy the relevant parts to your report or spreadsheet. Also, many times it is possible that it is easier to copy your data and run the analysis again, than to look for the saved pdf file and to look for the relevant part in the output (note again, that in CogStat most analyses need only a few clicks).
