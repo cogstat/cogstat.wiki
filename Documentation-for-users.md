@@ -1,4 +1,4 @@
-* [Quick Start Tutorial](Quick_Start_Tutorial)
+* [Quick Start Tutorial](Quick-Start-Tutorial)
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
 * Analysis
