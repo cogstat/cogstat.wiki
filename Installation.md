@@ -11,24 +11,24 @@ Note that CogStat uses R for a few functions that are not available in this vers
 If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the version above.
 
 1. Download and install your Python distribution
-  * See the required Python modules below in the Linux installation part.
-1. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it (you can use pip, for example).
-1. Now you can use [CogStat in your Jupyter Notebook](Jupyter-Notebook).
+    * See the required Python modules below in the Linux installation part.
+2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it (you can use pip, for example).
+3. Now you can use [CogStat in your Jupyter Notebook](Jupyter-Notebook).
 
 ### Install CogStat on Linux
 
 1. Install the required packages
-  * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk ipython-notebook`
+    * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk ipython-notebook`
     * Or you can install the packages with any graphical package manager.
     * Some of these packages might be already on your system.
     * On other distributions the package names might differ.
-  * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
+    * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
     * You may need to install the `python-setuptools` package to use `easy_install`.
-1. If you update CogStat, remove the previous version first.
-  * On a Debian or an Ubuntu based distribution use the command line: `sudo pip uninstall cogstat`
+2. If you update CogStat, remove the previous version first.
+    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip uninstall cogstat`
     * You may need to install the `python-pip` package to use `pip`.
-1. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
-  * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz ` (use the version number of your downloaded file).
+3. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
+    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz ` (use the version number of your downloaded file).
     * You may need to install the `python-pip` package to use `pip`.
 1. If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
 1. If you want to use [CogStat in your Jupyter Notebook](Jupyter-Notebook), it is already available.
