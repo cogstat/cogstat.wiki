@@ -28,7 +28,7 @@ For interval data|For ordinal data|For nominal data
 Number of valid cases (up to v1.4)|Number of valid cases|Number of valid cases|
 Number of invalid cases (up to v1.4)|Number of invalid cases|Number of invalid cases|
 Mean|
-Standard deviation|
+[Standard deviation](Differences-in-calculations-between-CogStat-and-other-programs#standard-deviation-of-the-sample)|
 Skewness|
 Kurtosis|
 Median|Median|
