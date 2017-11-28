@@ -6,7 +6,7 @@ For most analysis preferably the following components should be compiled ([issue
     * Display raw data without any additional information
 * Sample properties
     * Descriptives numerically
-        * Standardized effect size
+        * Add standardized effect sizes here
     * Graph displaying the descriptives
         * Add raw data - Graph with individual data
 * Population properties
@@ -15,21 +15,24 @@ For most analysis preferably the following components should be compiled ([issue
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
-        * Explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
-        * Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
-            * Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75))
+        * Use the following steps:
+            * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
+            * Second, specify what test will be used, or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
+            * Third, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
+            * Fourth, if assumption check was applied, summarize the assumptions and print the test name. Then print the test result.
+            * Fifth, if post-hoc test is needed/available, print the post-hoc test name and the results.
 
 ## Numerical results
 * When relevant, results should be in APA format
-* When possible, and when gives denser presentation, tables should be used
+* When possible, and when it gives denser presentation, tables should be used
 
 ## Figures
 For all ordinal data display the rank of the values, [issue #24](https://github.com/cogstat/cogstat/issues/24).
 
 * Titles
     * All figures should have a title
-    * All axes should have titles
+    * All axes should have titles/labels
     * For categorical/nominal axes preferably all values should be shown
 * [Individual values](Displaying-individual-data)
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
-    * With repeated measure data the neighboring values should be connected
+    * With repeated measure data the neighboring condition values should be connected
