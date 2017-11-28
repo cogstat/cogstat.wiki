@@ -40,4 +40,5 @@ Graphs should help us to understand the data and understand statistics. Several 
 
 Cool? [Download and install CogStat.](https://github.com/cogstat/cogstat/wiki/Installation)
 
-You have some ideas to make it even cooler? Join the [methodological](https://github.com/cogstat/cogstat/wiki#statistical-and-methodological-documentation) or [technical](https://github.com/cogstat/cogstat/wiki#documentation-for-developers) developers to improve CogStat.
+You have some ideas to make it even cooler? Join the [methodological](Documentation-for-contributors#statistical-and-methodological-documentation
+) or [technical](Documentation-for-contributors#documentation-for-developers) developers to improve CogStat.
