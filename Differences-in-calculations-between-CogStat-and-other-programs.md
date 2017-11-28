@@ -3,7 +3,7 @@ Sometimes different programs use different solutions (e.g., different hypothesis
 Here we list some of the differences in the calculations between CogStat and other statistical programs.
 
 ## Standard deviation of the sample and the population
-From version 1.6
+New in v1.6.
 
 For the standard deviation of the sample the [Bessel's correction](https://en.wikipedia.org/wiki/Bessel%27s_correction) shouldn't be used, so CogStat doesn't use it for sample properties. Find more information about the methods [here](https://en.wikipedia.org/wiki/Standard_deviation#Estimation).
 
