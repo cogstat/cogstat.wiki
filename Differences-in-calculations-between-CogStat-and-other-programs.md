@@ -10,7 +10,7 @@ For the standard deviation of the sample the [Bessel's correction](https://en.wi
 Software packages (e.g., SPSS Descriptives, or spreadsheet software [STDEV](https://support.office.com/en-us/article/STDEV-function-51fecaaa-231e-4bbb-9230-33650a72c9b0) or [STDEV.S](https://support.office.com/en-us/article/STDEV-S-function-7d69cf97-0c1f-4acf-be27-f3e83904cc23?ui=en-US&rs=en-US&ad=US) function) often suppose that you're interested in the population estimation, and the Bessel's correction should be used (e.g., even if in SPSS the menu Descriptives refers to the sample). For an uncorrected sample standard deviation in spreadsheet software, use the [STDEV.P](https://support.microsoft.com/en-us/help/826406/excel-statistical-functions-stdevp) function.
 
 ## Wilcoxon signed-rank test
-Many times statistical programs report W or Z as the test statistic. On the other hand, CogStat reports T (because the supporting function from [scipy calculates T](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html)).
+Many times statistical programs report W or Z as the test statistic. On the other hand, CogStat reports T (because the supporting function from [scipy calculates T](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html)). Independent of those statistics, the p value should be the same.
 
 See for example, the Wikipedia about the differences between [W or Z](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test#Test_procedure) and [T](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test#Original_test).
 
