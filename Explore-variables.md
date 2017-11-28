@@ -32,7 +32,7 @@ Mean|
 Skewness|
 Kurtosis|
 Median|Median|
-Range|Range|
+Range|Range (up to v1.5)<br>[Minimum and maximum](Differences-in-calculations-between-CogStat-and-other-programs#range-for-ordinal-variables) (from v1.6)|
 
 ## Normality
 Only for interval variables.
