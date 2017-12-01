@@ -35,4 +35,8 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 ### Install CogStat on Mac
 
-We haven't tried to run CogStat on a Mac yet, though it should work. Let us know if you have any experiences with it.
+From version v1.6 CogStat runs on Mac.
+
+At the moment we don't have a simple installer for OS X. You can install Python and Python components, then download the CogStat python package, install it and run it from source. See the similar procedure in the Linux section.
+
+Contact us, if you have a more detailed step-by-step working instruction.
