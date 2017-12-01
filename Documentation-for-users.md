@@ -1,4 +1,8 @@
+
+### Introduction
 * [Quick Start Tutorial](Quick-Start-Tutorial)
+* [How to search this documentation?](How-to-search-this-documentation%3F)
+### Using CogStat
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
 * Analysis
@@ -9,10 +13,12 @@
     * [Compare groups](Compare-groups)
 * [Handling output](Handling-output)
 * [Settings](CogStat-settings)
-* [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
-* [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
-* [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
-* [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-[(How to search this documentation?)](How-to-search-this-documentation%3F)
+### Advanced topics
+* [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
+
+### Get help
+* [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
+* [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
