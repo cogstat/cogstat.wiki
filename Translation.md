@@ -21,6 +21,7 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
    * For right to left languages, in front of the character means right to the character. 
 * You might want to change the shortcuts (e.g., Ctrl+O, etc.) according to the appropriate alternative in that language. These shortcuts can be seen in the menu, next to the appropriate menu item. All shortcuts should be used only for a single command.
 * **Be careful!** The spaces at the beginning and end of the strings should be kept. POEditor highlights these spaces with the ␣ character.
+    * In those cases, in the translated string, use the space character, not the ␣ character. POEditor will display the space in the translated string as a ␣ character, but while editing the string, it is displayed as a space character.
 * If the string starts with capital, use capital in the translation (at least if you have capital in your writing system). If the string ends with period, use period in the translation.
 
 ### Statistical terminology
