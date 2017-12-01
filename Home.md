@@ -31,4 +31,4 @@ Want to know more?
 ***
 CogStat is supported by
 * Social Renewal Operational Programme (TÁMOP) 4.1.2.A/1-11/1-2011-0018
-* Content Pedagogy Research Program of the Hungarian Academy of Sciences: Extended Didactical Grant, 2016-2020; ID 471028
+* Content Pedagogy Research Program of the Hungarian Academy of Sciences: Extended Didactical Grant, 2016-2020; ID 471028 (supported releases: v1.5 and v1.6)
