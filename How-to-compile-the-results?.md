@@ -19,8 +19,9 @@ For most analysis preferably the following components should be compiled ([issue
             * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
             * Second, specify what test will be used, or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
             * Third, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
-            * Fourth, if assumption check was applied, summarize the assumptions and print the test name. Then print the test result.
-            * Fifth, if post-hoc test is needed/available, print the post-hoc test name and the results.
+            * Fourth, if assumption check was applied, summarize the assumptions and print the test name.
+            * Fifth, print the test result.
+            * Sixth, if post-hoc test is needed/available, print the post-hoc test name and the results.
 
 ## Numerical results
 * When relevant, results should be in APA format
