@@ -45,7 +45,7 @@ If you want to try your translation before the next release here's what you can 
    * If you created a new language create a new language code directory ([these codes](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) will be used), create an LC_MESSAGES subdirectory, and copy your .mo file there (it requires admin access).
 * Start CogStat and see the results.
    * If your language was not set formerly (e.g., it is a new language), then choose your language (CogStat > Preferences), and restart CogStat.
-   * If you knpow how to run any python script in the CogStat code, you can run the `cogstat/test/test_ouput.py` script and find the newly generated language test pdf files in the `cogstat/test/test_output/` directory.
+   * If you know how to run any python script from the CogStat code, you can run the `cogstat/test/test_ouput.py` script and find the newly generated language test pdf files in the `cogstat/test/test_output/` directory.
 
 Note that some of the strings that are new in the next release might not be visible in the older released versions.
 
