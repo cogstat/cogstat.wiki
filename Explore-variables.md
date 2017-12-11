@@ -1,11 +1,10 @@
 The following values and graphs will be displayed:
 
 ## Raw data
-(From version 1.5)
 * Number of valid and missing cases
 * Raw data on a graph
 
-## Frequencies
+### Frequencies
 
 Table of all values in the variable with the following details:
 * Value
@@ -14,14 +13,15 @@ Table of all values in the variable with the following details:
 * Cumulative frequency
 * Cumulative relative frequency
 
-## Distribution
+## Sample properties
+### Distribution
 For ordinal and interval data| For nominal data
 -----|------
 Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot)|Histogram
 
 In current box plots whiskers show the whole range. If whiskers are larger than 1.5 times the [interquartile range](https://en.wikipedia.org/wiki/Interquartile_range), then outliers will be displayed, and whiskers will be shortened.
 
-## Descriptives
+### Descriptives
 
 For interval data|For ordinal data|For nominal data
 -----|------|-----
@@ -34,13 +34,14 @@ Kurtosis|
 Median|Median|
 Range|Range (up to v1.5)<br>[Minimum and maximum](Differences-in-calculations-between-CogStat-and-other-programs#range-for-ordinal-variables) (from v1.6)|
 
-## Normality
+## Population properties
+### Normality
 Only for interval variables.
 * [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)
 * Histogram with normal distribution (normal distribution has the same average and standard deviation as the data)
 * [Q-Q plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot)
 
-## Testing central tendency
+### Testing central tendency
 Only for interval and ordinal variables.
 
 (Normality check is available from version 1.5)
