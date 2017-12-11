@@ -2,7 +2,7 @@ When the data of an ordinal scale is displayed, usually the values are depicted.
 
 # Chosen method in CogStat
 #### Dashed axis
-In an ordinal scale the distance between two neighboring values (or between any two values) are not defined. This is similar to the charts when the scale is broken.
+In an ordinal scale the distance between two neighboring values (or between any two values) are not defined. This is similar to the charts when the scale is broken:
 
 ![Broken axis](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Y-axis_break.svg/203px-Y-axis_break.svg.png)
 
