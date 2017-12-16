@@ -7,8 +7,8 @@
 * Specific topics
   * [Testing normality](Testing-normality)
   * [Displaying individual data](Displaying-individual-data)
-  * [Displaying ordinal scales](Displaying-ordinal-scales)
   * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
+  * [Displaying ordinal scales](Displaying-ordinal-scales)
 * [Data analisys and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
