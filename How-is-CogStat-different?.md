@@ -31,14 +31,14 @@ Graphs should help us to understand the data and understand statistics. Several 
 * Repeated measures data are connected between neighboring variables to stress that the data are related.
 
 ## Other features
-* CogStat can be used in [Jupyter Notebook](https://github.com/cogstat/cogstat/wiki/IPython-Notebook)
+* CogStat can be used in [Jupyter Notebook](Jupyter-Notebook)
 * Localized to [several languages](https://poeditor.com/join/project/lgpFkIh0FZ)
 * Free, so you don't have to pay for it to use
 * Open source, therefore you can look at the [code](https://github.com/cogstat/cogstat) (if you understand code) and also you can modify it
 * Cross platform, so you can use it on Windows, Linux and Mac
 
 
-Cool? [Download and install CogStat.](https://github.com/cogstat/cogstat/wiki/Installation)
+Cool? [Download and install CogStat.](Installation)
 
 You have some ideas to make it even cooler? Join the [methodological](Documentation-for-contributors#statistical-and-methodological-documentation
 ) or [technical](Documentation-for-contributors#documentation-for-developers) developers to improve CogStat.
