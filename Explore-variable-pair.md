@@ -5,6 +5,7 @@ The following values and graphs will be displayed:
 ## Raw data
 For interval data|For ordinal data|For nominal data
 -----|------|-----
+Number of valid cases | Number of valid cases | Number of valid cases
 (From v1.5) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw data|(From v1.5) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw data|(From v1.5) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
