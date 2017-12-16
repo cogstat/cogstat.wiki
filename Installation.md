@@ -8,7 +8,7 @@ Note that CogStat uses R for a few functions that are not available in this vers
 
 #### Install CogStat for Jupyter Notebook on Windows
 
-If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the version above (or learn the [Python computer programming language](https://www.python.org/) and get back then).
+If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the version above. (Or learn the basics of [Python computer programming language](https://www.python.org/) and [Jupyter Notebook](https://jupyter.org/) and get back then.)
 
 1. Download and install your Python distribution
     * See the required Python modules below in the Linux installation part.
