@@ -24,7 +24,7 @@ rs|	2|	99
    * Variables with missing names will be named as Unnamed: 0, Unnamed: 1, etc.
    * If the entire name row is missing, the first row will be understood as names.
    * Different variables cannot have the same names. If variables with the same names are found, then variables with a name already in use will be renamed.
-* Second row optionally includes the measurement level of the variables.
+* Second row optionally includes the [measurement level of the variables](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology).
     * Although technically this is optional, this information is essential in your data, as CogStat uses it for the automatic selection of calculations.
     * Use `nom`, `ord` and `int` for nominal, ordinal and interval variables. If any other word is in that row, then CogStat considers the row as values, and measurement levels will not be recognized.
     * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
