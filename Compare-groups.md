@@ -1,6 +1,7 @@
 ## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
+Sample size | Number of valid cases | Number of valid cases | Number of valid cases
 Graphs of the raw data (From v1.5)|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 ## Sample properties
