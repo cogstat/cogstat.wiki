@@ -8,7 +8,7 @@ Result|For interval variables|For ordinal variables|For nominal variables
 Sample size | Number of valid cases | Number of valid cases | Number of valid cases
 Raw data (from v1.5)|Plot with individual data|Plot with individual data ([order of the values](order[Displaying-ordinal-scales]))|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
-In repeated measures graphs, related data between [the neighboring variables are connected](Displaying-individual-data-in-repeated-measures-variables).
+For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
 ## Sample properties
 
@@ -17,7 +17,7 @@ Result|For interval variables|For ordinal variables|For nominal variables
 Descriptive data|Means|Medians|Contingency table
 Graphs of the data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data ([order of the values](order[Displaying-ordinal-scales]))|(up to v1.4) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
-In repeated measures graphs, related data between [the neighboring variables are connected](Displaying-individual-data-in-repeated-measures-variables).
+For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
 ## Population properties
 
