@@ -20,6 +20,7 @@ Want to know more?
 * [Quick Start Tutorial](Quick-Start-Tutorial)
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [How is CogStat different?](How-is-CogStat-different%3F)
+* [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 
 ## Documentations
 
