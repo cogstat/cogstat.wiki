@@ -14,7 +14,7 @@ CogStat is an easy to use, efficient statistical program.
 * Supports most of the simple tasks
     * Explore a variable, explore a variable pair, compare variables, compare groups, create pivot tables
 * It is free to use
-* It is localized to [several languages](https://poeditor.com/projects/view?id=38161)
+* It is localized to several languages ([see available languages](https://poeditor.com/projects/view?id=38161))
 
 Want to know more?
 * [Quick Start Tutorial](Quick-Start-Tutorial)
