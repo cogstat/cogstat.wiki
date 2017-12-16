@@ -8,7 +8,7 @@ For Linux and Mac installation see [this description](Installation#install-cogst
 
 **Use your spreadsheet editor for handling your data.** CogStat will not handle your data editing tasks, because there are more efficient solutions for that: spreadsheet software. So use your MS Excel, Google Spreadsheet, [LibreOffice Calc](https://www.libreoffice.org/) or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
 
-**Add names and data types to your data.** In your data the first row should include the variable names (preferably use only the English alphabet). The second row should include the data types of those variables: `int`, `ord` or `nom` for interval-continuous, ordinal and nominal variables. The rest of the lines should include the values of the variables.
+**Add names and data types to your data.** In your data, the first row should include the variable names (preferably use only the English alphabet). The second row should include the data types of those variables: `int`, `ord` or `nom` for interval-continuous, ordinal and nominal variables. The rest of the lines should include the values of the variables.
 
 ![Data in a spreadsheet](images/spreadsheet_data.png)
 
