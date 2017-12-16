@@ -2,13 +2,28 @@ If the two variables in a pair have different measurement level, then lower meas
 
 The following values and graphs will be displayed:
 
+## Raw data
 For interval data|For ordinal data|For nominal data
 -----|------|-----
 (From v1.5) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw data|(From v1.5) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw data|(From v1.5) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
-[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
-p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
+
+On scatter plots the size of a dot is proportional with the number of cases with that value pair.
+
+## Sample properties
+For interval data|For ordinal data|For nominal data
+-----|------|-----
+[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|
 Equation of the linear regression line|
- | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
+ | | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line|(Up to v1.4) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|(Up to v1.4) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
+
+## Population properties
+
+For interval data|For ordinal data|For nominal data
+-----|------|-----
+[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
+p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
+
+
