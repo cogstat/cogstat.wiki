@@ -15,9 +15,9 @@ Table of all values in the variable with the following details:
 
 ## Sample properties
 ### Distribution
-For ordinal and interval data| For nominal data
------|------
-Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot)|Histogram
+For interval data |For ordinal data |For nominal data
+-----|------|------
+Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot)|Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot) of [the order of the values](Displaying-ordinal-scales)|Histogram
 
 In current box plots whiskers show the whole range. If whiskers are larger than 1.5 times the [interquartile range](https://en.wikipedia.org/wiki/Interquartile_range), then outliers will be displayed, and whiskers will be shortened.
 
