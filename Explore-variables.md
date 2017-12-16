@@ -39,7 +39,7 @@ Only for interval variables.
 * Histogram with normal distribution (normal distribution has the same average and standard deviation as the data)
 * [Q-Q plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot)
 
-### Testing central tendency
+### Testing [central tendency](https://en.wikipedia.org/wiki/Central_tendency)
 Only for interval and ordinal variables.
 
 (Normality check is available from version 1.5)
