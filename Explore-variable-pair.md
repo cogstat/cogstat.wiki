@@ -16,7 +16,7 @@ For interval data|For ordinal data|For nominal data
 [Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|
 Equation of the linear regression line|
  | | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
-[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line|(Up to v1.4) [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)|(Up to v1.4) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line| |
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
 
