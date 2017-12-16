@@ -3,7 +3,7 @@ CogStat is different from other statistical packages in many ways. The main aim 
 ## Compiling the components of an analysis
 While analyzing the data, for a specific task, usually a quite well defined set of analyses are used. For example when comparing two groups, one might want to look at the raw data, look for outliers, check normality, compute some descriptive statistics, calculate the effect size, estimate the population parameters, run hypothesis tests, etc. In most statistical packages these functions can be found behind different menus, and takes quite some time to run all these analyses.
 
-**In CogStat, most relevant analyses are compiled, and menus reflect complete tasks rather than single analysis.** For example, in group comparison function after setting the grouping and dependent variables, CogStat automatically presents the data graphically, computes the descriptives, runs the hypothesis tests, etc.
+**In CogStat, most relevant analyses are compiled, and the menus reflect complete tasks rather than single analysis.** For example, in group comparison function after setting the grouping and dependent variables, CogStat automatically presents the data graphically, computes the descriptives, runs the hypothesis tests, etc.
 
 This solution most importantly saves time. You'll notice how easy it is to run an analysis in CogStat. Second, it decreases the chances, that something important aspect of your data is missed. “Blind” analysis is less likely, because you can see your data more completely, without additional efforts.
 
@@ -22,7 +22,7 @@ Again, this feature saves time, partly because results can be directly copied to
 ## Less known or insufficiently used analysis are more accessible
 There are many known problems with the current statistical analysis practice. And there are several remedies proposed in the recent decades. in line with those solutions, CogStat, for example,
 * computes effect size and confidence intervals (work in progress, these results are available only for some of the analyses)
-* uses specific statistics for single case studies
+* uses specific [hypothesis tests for single case studies](Compare-groups#population-properties)
 * is prepared to run EZ diffusion analysis (work in progress, see this function in an upcoming release)
 
 ## Informative graphs
