@@ -1,13 +1,23 @@
-
+## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
 Graphs of the raw data (From v1.5)|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+
+## Sample properties
+
+Result|For interval variables|For ordinal variables|For nominal variables
+---|---|---|---|
 Descriptive data|Means|Medians|Contingency table
 Graphs of the data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|(Up to v1.4) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+
+## Population properties
+
+Result|For interval variables|For ordinal variables|For nominal variables
+---|---|---|---|
+Graphs of the population parameters|Graph with mean and 95% CI| | 
 Hypothesis test for two groups|When one of the groups includes a singe case, if control group is normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) then modified t-test, otherwise [Mann-Whitney test](https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test)<br><br>For comparing two groups if the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) and [homoscedastic](https://en.wikipedia.org/wiki/Homoscedasticity) (measured with [Levene's test](https://en.wikipedia.org/wiki/Levene%27s_test)) [two-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test)<br>For non-normal groups [Mann-Whitney test](https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test)<br>For normal but heteroscedastic groups [Welch's t-test](https://en.wikipedia.org/wiki/Welch%27s_t-test)<br>Confidence interval of the difference of the groups|[Mann-Whitney test](https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test)|Chi-squared test
 Hypothesis test for more than two groups|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) and [homoscedastic](https://en.wikipedia.org/wiki/Homoscedasticity) (measured with [Levene's test](https://en.wikipedia.org/wiki/Levene%27s_test)) [one-way ANOVA](https://en.wikipedia.org/wiki/One-way_analysis_of_variance), and omega square effect size<br>If ANOVA is significant, post-hoc [Tukey's HSD tests](https://en.wikipedia.org/wiki/Tukey%27s_range_test)<br><br>Otherwise [Kruskal-Wallis test](https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_one-way_analysis_of_variance)|[Kruskal-Wallis test](https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_one-way_analysis_of_variance)|Chi-squared test
 
-
-Limitations
+## Limitations
 * CogStat only supports one-way comparisons at the moment.
 * No post-hoc tests for Kruskall-Wallis test yet.
