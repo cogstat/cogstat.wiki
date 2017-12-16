@@ -35,7 +35,7 @@ Graphs should help us to understand the data and understand statistics. Several 
 * Localized to [several languages](https://poeditor.com/join/project/lgpFkIh0FZ)
 * Free, so you don't have to pay for it to use
 * Open source, therefore you can look at the [code](https://github.com/cogstat/cogstat) (if you understand code) and also you can modify it
-* Cross platform, so you can use it on Windows or Linux (and probably on Mac)
+* Cross platform, so you can use it on Windows, Linux and Mac
 
 
 Cool? [Download and install CogStat.](https://github.com/cogstat/cogstat/wiki/Installation)
