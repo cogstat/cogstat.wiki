@@ -36,4 +36,4 @@ For all ordinal data display the rank of the values, [issue #24](https://github.
     * For categorical/nominal axes preferably all values should be shown
 * [Individual values](Displaying-individual-data)
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
-    * With repeated measure data the neighboring condition values should be connected
+    * With repeated measure data [the neighboring condition values should be connected](Displaying-individual-data-in-repeated-measures-variables)
