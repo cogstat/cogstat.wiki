@@ -1,8 +1,8 @@
 ## Results to compile
 For most analysis preferably the following components should be compiled ([issue #27](https://github.com/cogstat/cogstat/issues/27)):
 
-* Raw data (from version 1.5) ([issue #62](https://github.com/cogstat/cogstat/issues/62))
-    * Number of valid and missing cases (from version 1.5 it is moved here from sample properties)
+* Raw data ([issue #62](https://github.com/cogstat/cogstat/issues/62))
+    * Number of valid and missing cases
     * Display raw data without any additional information
 * Sample properties
     * Descriptives numerically
