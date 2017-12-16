@@ -20,5 +20,8 @@
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 
 ### Get help
-* [Support](User-support) (ask any questions, ask for a new feature, report a bug, etc.)
+* Ask any questions about CogStat on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
+* [Request a new feature](Suggest-a-new-feature)
+* [Report a bug](Report-a-bug)
+* [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
