@@ -13,7 +13,7 @@ Software packages (e.g., SPSS Descriptives, or spreadsheet software [STDEV](http
 
 New in v1.6.
 
-As a dispersion measure, range is the difference of the smallest and the largest value. Sometimes it is recommended as a dispersion measure for ordinal variables. However, in ordinal variables the difference of two values is not known, and subtraction is meaningless. In Explore variable, CogStat displays only the minimum and maximum values, but not the range.
+Range is the difference of the smallest and the largest value. Sometimes it is recommended as a dispersion measure for ordinal variables. However, in ordinal variables the difference of two values is not known, and subtraction is meaningless. In Explore variable, CogStat displays only the minimum and maximum values, but not the range.
 
 ## Wilcoxon signed-rank test
 Many times statistical programs report W or Z as the test statistic. On the other hand, CogStat reports T (because the supporting function from [scipy calculates T](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html)). Independent of those statistics, the p value should be the same.
