@@ -28,7 +28,7 @@ For most analysis preferably the following components should be compiled ([issue
 * When possible, and when it gives denser presentation, tables should be used
 
 ## Figures
-For all ordinal data display the rank of the values, [issue #24](https://github.com/cogstat/cogstat/issues/24).
+For all ordinal data [display the rank of the values](Displaying-ordinal-scales), [issue #24](https://github.com/cogstat/cogstat/issues/24).
 
 * Titles
     * All figures should have a title
