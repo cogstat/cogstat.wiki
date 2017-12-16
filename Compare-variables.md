@@ -15,7 +15,7 @@ For individual data plots [values of a single case are connected](Displaying-ind
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
 Descriptive data|Means|Medians|Contingency table
-Graphs of the data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data |(up to v1.4) [Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+Graphs of the data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data |
 
 For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
