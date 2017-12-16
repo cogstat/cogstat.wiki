@@ -2,7 +2,7 @@
 
 For Windows installation is the usual simple procedure: [download the installation file](Installation#install-cogstat-on-windows), install CogStat, and you can start it from the Start menu.
 
-For Linux installation see [this description](Installation#install-cogstat-on-linux).
+For Linux and Mac installation see [this description](Installation#install-cogstat-on-linux).
 
 # Prepare your data
 
