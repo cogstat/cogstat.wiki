@@ -46,6 +46,6 @@ Only for interval and ordinal variables.
 
 For normal interval data|For ordinal data and for non-normal interval data
 -----|------
-[One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|[Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test)
+[One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|[Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)
 Mean and confidence interval|Median
 Graph with mean and confidence interval|Graph with median
