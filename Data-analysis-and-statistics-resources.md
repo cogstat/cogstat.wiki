@@ -16,7 +16,7 @@ Data analysis and statistics
 - [Frontiers in Psychology: Quantitative Psychology and Measurement](http://journal.frontiersin.org/journal/psychology/section/quantitative-psychology-and-measurement)
 - [Frontiers in Applied Mathematics and Statistics: Quantitative Psychology and Measurement](http://journal.frontiersin.org/journal/applied-mathematics-and-statistics/section/quantitative-psychology-and-measurement)
 - [Advances in Methods and Practices in Psychological Science](https://www.psychologicalscience.org/publications/ampps)
-- [List of statistical journals at Wikipedia](https://en.wikipedia.org/wiki/List_of_statistics_journals)
+- [List of](https://en.wikipedia.org/wiki/List_of_statistics_journals) and [comparison of](https://en.wikipedia.org/wiki/Comparison_of_statistics_journals) statistical journals at Wikipedia
 
 Software
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
