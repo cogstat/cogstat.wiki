@@ -42,7 +42,7 @@ If you want to try your translation before the next release here's what you can 
 * Copy your new .mo file to the appropriate location.
    * In your installed CogStat version go to the locale directory. (On Windows it is C:/Program Files/CogStat/locale/.)
    * If you update an existing language choose the directory of your language (e.g., 'de' for German, 'bg' for Bulgarian, etc.) and copy your .mo file to the LC_MESSAGES directory (it requires admin access).
-   * If you created a new language create a new language code directory ([these codes](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) will be used), create an LC_MESSAGES subdirectory, and copy your .mo file there (it requires admin access).
+   * If you created a new language, create a new language code directory ([these codes](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) will be used), create an LC_MESSAGES subdirectory, and copy your .mo file there (it requires admin access).
 * Start CogStat and see the results.
    * If your language was not set formerly (e.g., it is a new language), then choose your language (CogStat > Preferences), and restart CogStat.
    * If you know how to run any python script from the CogStat code, you can run the `cogstat/test/test_ouput.py` script and find the newly generated language test pdf files in the `cogstat/test/test_output/` directory.
