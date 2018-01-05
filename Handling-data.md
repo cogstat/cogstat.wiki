@@ -4,6 +4,7 @@ CogStat is designed not to edit data, but only to run the statistical analysis. 
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
 * Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
     * CogStat can open files with `.txt`, `.log`, `.csv` or `.tsv` extensions.
+    * It is also possible to use any software that can export the data in those formats, such as statistical software packages, but with those software packages the measurement levels cannot be set (see more details below), so it is not recommended to use statistical software for this purpose.
 
 Unicode characters (i.e., approximately, non-English letters) are not supported at the moment (https://github.com/cogstat/cogstat/issues/10). They may work in some cases, but it is better to avoid unicode characters in your data.
 
