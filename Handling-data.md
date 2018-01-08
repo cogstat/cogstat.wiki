@@ -30,7 +30,7 @@ rs|	2|	99
 * Second row includes the [measurement level of the variables](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology).
     * Use `nom`, `ord` and `int` for nominal, ordinal and interval variables. If any other word is in that row, then CogStat considers the row as values, and measurement levels will not be recognized.
     * Although technically this is optional, this information is essential in your data, as CogStat uses it for the automatic selection of calculations.
-    * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
+        * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
     * String variables will be set to nominal, no matter what measurement level was given formerly.
 * All other rows include values of the data.
     * For missing value leave the cell empty, or write `nan`.
