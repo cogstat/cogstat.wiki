@@ -1,5 +1,6 @@
 CogStat is designed not to edit data, but only to run the statistical analysis. We suggest to use a spreadsheet program (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
 
+There are two possibilities to import your data to CogStat:
 * Data can be imported with clipboard: copy the data in the spreadsheet program and paste it in CogStat.
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
 * Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
@@ -23,12 +24,12 @@ rs|	2|	99
 
 * Like in any statistical software, rows should be the cases, and columns should be the variables.
 * First row should include the names.
-   * Variables with missing names will be named as Unnamed: 0, Unnamed: 1, etc.
-   * If the entire name row is missing, the first row will be understood as names.
-   * Different variables cannot have the same names. If variables with the same names are found, then variables with a name already in use will be renamed.
-* Second row optionally includes the [measurement level of the variables](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology).
-    * Although technically this is optional, this information is essential in your data, as CogStat uses it for the automatic selection of calculations.
+   * Variables with missing names will be named by CogStat as Unnamed: 0, Unnamed: 1, etc.
+   * If you forget to include the whole variable names row, the entire first row (first case in your data) will be handled by CogStat (erroneously) as names.
+   * Different variables cannot have the same names. If variables with the same names are found, then variables with a name already in use will be renamed by CogStat.
+* Second row includes the [measurement level of the variables](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology).
     * Use `nom`, `ord` and `int` for nominal, ordinal and interval variables. If any other word is in that row, then CogStat considers the row as values, and measurement levels will not be recognized.
+    * Although technically this is optional, this information is essential in your data, as CogStat uses it for the automatic selection of calculations.
     * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
     * String variables will be set to nominal, no matter what measurement level was given formerly.
 * All other rows include values of the data.
