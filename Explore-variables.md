@@ -2,7 +2,7 @@ The following values and graphs will be displayed:
 
 ## Raw data
 * Number of valid and missing cases
-* Raw data on a graph
+* Raw data on a [dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics))
 
 ### Frequencies
 
