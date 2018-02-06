@@ -12,7 +12,7 @@ This problem was described by Anscombe (1973). See a [summary of the problem](ht
 
 ## Chosen methods for CogStat
 
-For this reason, CogStat displays individual data on several graphs.
+For this reason, CogStat usually displays the raw data at the beginning of the analyses, and it displays individual data on several graphs.
 
 ## References
 
