@@ -1,6 +1,8 @@
 ## Results to compile
 For most analysis preferably the following components should be compiled ([issue #27](https://github.com/cogstat/cogstat/issues/27)):
 
+* Name of the analysis
+    * The variables involved in the analysis
 * Raw data ([issue #62](https://github.com/cogstat/cogstat/issues/62))
     * Number of valid and missing cases
     * Display raw data without any additional information
