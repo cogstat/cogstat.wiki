@@ -3,6 +3,8 @@ From the `Analysis` menu choose `Compare variables`, and choose the variables yo
 * Only the cases where all variables are available are used.
 * Variables to be compared have to have the same measurement levels.
 
+The following results will be calculated:
+
 ## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
