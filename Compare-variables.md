@@ -1,6 +1,7 @@
-Only cases where all variables are available are used.
+From the `Analysis` menu choose `Compare variables`, and choose the variables you want to compare, then hit OK.
 
-Variables to be compared have to have the same measurement levels.
+* Only the cases where all variables are available are used.
+* Variables to be compared have to have the same measurement levels.
 
 ## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
