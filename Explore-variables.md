@@ -1,3 +1,5 @@
+From the `Analysis` menu choose `Explore variable`, and choose the variable(s) you want to analyze, then hit OK. optionally, uncheck the Frequencies, if you want to skip that analysis, and change the central tendency value, if your hypothesis is a different value.
+
 The following values and graphs will be displayed:
 
 ## Raw data
