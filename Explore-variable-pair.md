@@ -1,4 +1,7 @@
-If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
+From the `Analysis` menu choose `Explore variable pair`, and choose the variables you want to analyze, then hit OK.
+
+* If you choose more than two variables, all possible pairs will be explored.
+* If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
 
 The following values and graphs will be displayed:
 
