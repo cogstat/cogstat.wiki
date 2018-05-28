@@ -16,6 +16,8 @@
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
 
 ### Advanced topics
+* [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [How is CogStat different?](How-is-CogStat-different%3F)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 
