@@ -9,7 +9,7 @@
   * [Displaying individual data](Displaying-individual-data)
   * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
   * [Displaying ordinal scales](Displaying-ordinal-scales)
-* [Data analisys and statistics resources](Data-analysis-and-statistics-resources)
+* [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
 ## Documentation for developers
