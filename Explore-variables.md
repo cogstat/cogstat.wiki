@@ -22,7 +22,7 @@ Table of all values in the variable with the following details:
 ### Distribution
 For interval data |For ordinal data |For nominal data
 -----|------|------
-Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot)|Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot) of [the order of the values](Displaying-ordinal-scales)|Histogram
+Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot)|Combined graph of histogram, individual data on x axes and [box plot](https://en.wikipedia.org/wiki/Box_plot) of [the order of the values](Displaying-ordinal-scales)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
 
 In current box plots whiskers show the whole range. If whiskers are larger than 1.5 times the [interquartile range](https://en.wikipedia.org/wiki/Interquartile_range), then outliers will be displayed, and whiskers will be shortened.
 
@@ -32,10 +32,10 @@ For interval data|For ordinal data|For nominal data
 -----|------|-----
 Mean|
 [Standard deviation](Differences-in-calculations-between-CogStat-and-other-programs#standard-deviation-of-the-sample)|
-Skewness|
-Kurtosis|
-Median|Median|
-Range|Range (up to v1.5)<br>[Minimum and maximum](Differences-in-calculations-between-CogStat-and-other-programs#range-for-ordinal-variables) (from v1.6)|
+[Skewness](https://en.wikipedia.org/wiki/Skewness)|
+[Kurtosis](https://en.wikipedia.org/wiki/Kurtosis)|
+[Median](https://en.wikipedia.org/wiki/Median)|Median|
+[Range](https://en.wikipedia.org/wiki/Range_(statistics))|[Minimum and maximum](Differences-in-calculations-between-CogStat-and-other-programs#range-for-ordinal-variables)|
 
 ## Population properties
 ### Normality
