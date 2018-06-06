@@ -9,7 +9,7 @@ The following results will be calculated:
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
 Sample size | Number of valid cases | Number of valid cases | Number of valid cases
-Raw data (from v1.5)|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+Raw data|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
@@ -17,7 +17,7 @@ For individual data plots [values of a single case are connected](Displaying-ind
 
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
-Descriptive data|Means|Medians|Contingency table
+Descriptive data|Means|[Medians](https://en.wikipedia.org/wiki/Median)|[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 Graphs of the data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data|[Box plot](https://en.wikipedia.org/wiki/Box_plot) with individual data |
 
 For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
@@ -28,7 +28,7 @@ Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
 Graphs of the population parameters|Graph with mean and 95% CI| | 
 Hypothesis test for two variables|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [paired t-test](https://en.wikipedia.org/wiki/Student%27s_t-test)<br><br>Otherwise [paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|[Paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|If the variables are dichotomous, then [McNemar's test](https://en.wikipedia.org/wiki/McNemar%27s_test)<br><br>Otherwise no test is provided by CogStat
-Hypothesis test for more than two variables|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)<br>For ANOVA, sphericity is checked with [Mauchly's sphericity test](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test). If sphericity is violated, Greenhouse-Geisser correction is applied.<br>If ANOVA is significant, Holm-Bonferroni corrected post-hoc tests are run.<br><br>For non-normal variables [Friedman test](https://en.wikipedia.org/wiki/Friedman_test)|[Friedman test](https://en.wikipedia.org/wiki/Friedman_test)|If the variables are dichotomous, then [Cochran Q-test](https://en.wikipedia.org/wiki/Cochran%27s_Q_test)<br><br>Otherwise no test is provided by CogStat
+Hypothesis test for more than two variables|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)<br>For ANOVA, sphericity is checked with [Mauchly's sphericity test](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test). If sphericity is violated, [Greenhouse-Geisser correction](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test#Violations_of_sphericity) is applied.<br>If ANOVA is significant, [Holm-Bonferroni corrected](https://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method) post-hoc tests are run.<br><br>For non-normal variables [Friedman test](https://en.wikipedia.org/wiki/Friedman_test)|[Friedman test](https://en.wikipedia.org/wiki/Friedman_test)|If the variables are dichotomous, then [Cochran Q-test](https://en.wikipedia.org/wiki/Cochran%27s_Q_test)<br><br>Otherwise no test is provided by CogStat
 
 ## Limitations
 * CogStat only supports one-way comparisons at the moment.
