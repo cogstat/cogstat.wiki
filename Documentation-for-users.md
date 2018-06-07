@@ -7,7 +7,7 @@
 * [Handling data](Handling-data)
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
-    * [Explore relation of variables](Explore-relation-of-variables)
+    * [Explore relation of variables](Explore-relation-of-variable-pair)
     * [Explore variable pair](Explore-variable-pair)
     * [Pivot table](Pivot-table)
     * [Compare repeated measures variables](Compare-repeated-measures-variables)
