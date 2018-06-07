@@ -3,7 +3,7 @@ From the `Analysis` menu choose `Explore variable`, and choose the variable(s) y
 * Optionally, uncheck the Frequencies, if you want to skip that analysis.
 * Optionally, change the central tendency value, if your hypothesis is a different value.
 
-The following values and graphs will be displayed:
+The following values and graphs will be displayed (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
 * Number of valid and missing cases
