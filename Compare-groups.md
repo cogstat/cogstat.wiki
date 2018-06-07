@@ -12,7 +12,7 @@ Graphs of the raw data|Plot with individual data|Plot with individual data ([ord
 
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
-Descriptive data|Means|[Medians](https://en.wikipedia.org/wiki/Median)|[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
+Descriptive data|(Most of them new in v1.7) Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|(Most of them new in v1.7) Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 Graphs of the data|[Box plot](Box-plots) with individual data|[Box plot](Box-plots) with individual data ([order of the values](order[Displaying-ordinal-and-nominal-data]))|
 
 ## Population properties
