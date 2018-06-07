@@ -17,7 +17,7 @@ For individual data plots [values of a single case are connected](Displaying-ind
 
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
-Descriptive data|Means|[Medians](https://en.wikipedia.org/wiki/Median)|[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
+Descriptive data|(Most of them new in v1.7) Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|(Most of them new in v1.7) Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 Graphs of the data|[Box plot](Box-plots) with individual data|[Box plot](Box-plots) with individual data |
 
 For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
