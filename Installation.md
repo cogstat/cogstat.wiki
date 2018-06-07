@@ -19,11 +19,13 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 1. Install the required packages
     * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk ipython-notebook`
-    * Or you can install the packages with any graphical package manager.
-    * Some of these packages might be already on your system.
-    * On other distributions the package names might differ.
+        * Or you can install the packages with any graphical package manager.
+        * Some of these packages might be already on your system.
+        * On other distributions the package names might differ.
+    * (new from v1.7) For SPSS import, install savReaderWriter: `pip install savReaderWriter`.
+        * You may need to install the `python-pip` package to use `pip`.
     * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
-    * You may need to install the `python-setuptools` package to use `easy_install`.
+        * You may need to install the `python-setuptools` package to use `easy_install`.
 2. If you update CogStat, remove the previous version first.
     * On a Debian or an Ubuntu based distribution use the command line: `sudo pip uninstall cogstat`
     * You may need to install the `python-pip` package to use `pip`.
@@ -39,4 +41,4 @@ From version v1.6 CogStat runs on Mac.
 
 At the moment we don't have a simple installer for OS X.
 
-Unfortunately, at the moment we don't even have a simple step-by-step instruction for installing CogStat for OS X. All we can say now is that you can install Python and Python components, then download the CogStat python package, install it and run it from source. See the similar procedure in the Linux section. (Contact us, if you have a more detailed step-by-step working instruction.)
+Unfortunately, at the moment we don't even have a simple step-by-step instruction for installing CogStat for OS X. All we can say now is that you can install Python and Python components, then download the CogStat python package, install it and run it from source. See the similar procedure in the Linux section. (Contact us, if you need a more detailed step-by-step working instruction.)
