@@ -9,6 +9,7 @@
   * [Displaying individual data](Displaying-individual-data)
   * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
   * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
+  * [Box plots](box-plots)
   * [Other specific considerations](Other-specific-considerations)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
