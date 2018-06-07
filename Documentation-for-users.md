@@ -6,6 +6,7 @@
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
 * Analysis
+    * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
     * [Explore variables](Explore-variables)
     * [Explore variable pair](Explore-variable-pair)
     * [Pivot table](Pivot-table)
