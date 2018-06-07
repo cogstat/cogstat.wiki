@@ -1,5 +1,17 @@
-CogStat is designed not to edit data, but only to run the statistical analysis. We suggest to use a spreadsheet program (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
+CogStat is designed not to edit data, but only to run the statistical analysis.
 
+* We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
+* Also, you can use **SPSS** to store and manipulate your data.
+
+# Store your data in SPSS
+(New in v1.7)
+Simply open your SPSS .sav file in CogStat (e.g., drag and drop your file to the CogStat window) and start to analyze it.
+
+Because CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them in SPSS before loading the data to CogStat.
+
+This data format could be ideal if you mainly use SPSS, but want to use the analyses available in CogStat to make your work more efficient and precise.
+
+# Store your data in a spreadsheet software
 There are two possibilities to import your data to CogStat:
 * Data can be imported with clipboard: copy the data in the spreadsheet program and paste it in CogStat.
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
@@ -9,7 +21,7 @@ There are two possibilities to import your data to CogStat:
 
 Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
 
-## How the data should look like in your spreadsheet software?
+### How the data should look like in your spreadsheet software?
 
 For example, 
 
@@ -35,7 +47,7 @@ rs|	2|	99
 * All other rows include values of the data.
     * For missing value leave the cell empty, or write `nan`.
 
-## How to save spreadsheets as csv files?
+### How to save spreadsheets as csv files?
 
 In the csv file the cells should be separated by tabs, and the decimal sign is dot.
 
