@@ -3,7 +3,7 @@ From the `Analysis` menu choose `Compare variables`, and choose the variables yo
 * Only the cases where all variables are available are used.
 * Variables to be compared have to have the same measurement levels.
 
-The following results will be calculated:
+The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
