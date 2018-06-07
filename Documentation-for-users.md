@@ -7,10 +7,10 @@
 * [Handling data](Handling-data)
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
-    * [Explore variables](Explore-variables)
+    * [Explore relation of variables](Explore-relation-of-variables)
     * [Explore variable pair](Explore-variable-pair)
     * [Pivot table](Pivot-table)
-    * [Compare variables](Compare-variables)
+    * [Compare repeated measures variables](Compare-repeated-measures-variables)
     * [Compare groups](Compare-groups)
 * [Handling output](Handling-output)
 * [Settings](CogStat-settings)
