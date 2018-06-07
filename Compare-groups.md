@@ -1,6 +1,6 @@
 From the `Analysis` menu choose `Compare groups`, and choose the dependent variable(s) you want to analyze, choose the Grouping variable, then hit OK.
 
-The following results will be calculated:
+The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
 Result|For interval variables|For ordinal variables|For nominal variables
