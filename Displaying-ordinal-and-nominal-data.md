@@ -10,7 +10,7 @@ In an ordinal scale the distance between two neighboring values (or between any 
 In a similar way, one can imagine an ordinal scale when the axis is broken between all neighboring values. To follow this idea, in CogStat a dashed axes is used for ordinal scales, indicating that the distance between the values are not defined, instead, it is the order that is utilized in the analysis.
 
 #### Axis values
-Additionally, the axis values denote the order, where the original values are displayed in parenthesis.
+Additionally, the axis values denote the order, and the original values are displayed in parenthesis.
 
 # Displaying nominal data
 #### Dotted axis
