@@ -9,3 +9,11 @@ In most analyses the results are divided into three sections:
 * **Population properties.** Be aware that these results are always speculations, because no one really knows what population your sample comes from. These are just some reasonable guesses. You'll find the population parameters here both numerically and graphically, and the hypothesis tests.
 
 Find some more (technical) information about these parts in the [development documentation](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F#results-to-compile).
+
+# Axes of the charts
+
+In CogStat in most cases the axes style reflects the measurement level of that variable:
+
+* For interval variables the axes are solid.
+* For ordinal variables the axes are dashed.
+* For nominal variables the axes are dotted.
