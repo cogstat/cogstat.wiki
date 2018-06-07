@@ -1,4 +1,4 @@
-From the `Analysis` menu choose `Compare variables`, and choose the variables you want to compare, then hit OK.
+From the `Analysis` menu choose `Compare repeated measures variables`, and choose the variables you want to compare, then hit OK.
 
 * Only the cases where all variables are available are used.
 * Variables to be compared have to have the same measurement levels.
