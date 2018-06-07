@@ -22,7 +22,7 @@ Table of all values in the variable with the following details:
 ### Distribution
 For interval data |For ordinal data |For nominal data
 -----|------|------
-Combined graph of histogram, individual data on x axes and [box plot](Box_plots)|Combined graph of histogram, individual data on x axes and [box plot](Box_plots) of [the order of the values](Displaying-ordinal-and-nominal-data)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
+Combined graph of histogram, individual data on x axes and [box plot](Box-plots)|Combined graph of histogram, individual data on x axes and [box plot](Box-plots) of [the order of the values](Displaying-ordinal-and-nominal-data)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
 
 ### Descriptives
 
