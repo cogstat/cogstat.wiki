@@ -39,3 +39,5 @@ For all ordinal data [display the rank of the values](Displaying-ordinal-scales)
 * [Individual values](Displaying-individual-data)
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
     * With repeated measure data [the neighboring condition values should be connected](Displaying-individual-data-in-repeated-measures-variables)
+* Axes
+    * The axis [styles should reflect the measurement level](Displaying-ordinal-and-nominal-data) of the variable.
