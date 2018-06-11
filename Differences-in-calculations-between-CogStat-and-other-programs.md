@@ -7,7 +7,7 @@ New in v1.6.
 
 For the standard deviation of the sample the [Bessel's correction](https://en.wikipedia.org/wiki/Bessel%27s_correction) shouldn't be used, so CogStat doesn't use it for sample properties. Find more information about the methods [here](https://en.wikipedia.org/wiki/Standard_deviation#Estimation).
 
-Software packages (e.g., SPSS Descriptives, or spreadsheet software [STDEV](https://support.office.com/en-us/article/STDEV-function-51fecaaa-231e-4bbb-9230-33650a72c9b0) or [STDEV.S](https://support.office.com/en-us/article/STDEV-S-function-7d69cf97-0c1f-4acf-be27-f3e83904cc23?ui=en-US&rs=en-US&ad=US) function) often suppose that you're interested in the population estimation, and the Bessel's correction should be used (e.g., even if in SPSS the menu Descriptives refers to the sample). For an uncorrected sample standard deviation in spreadsheet software, use the [STDEV.P](https://support.microsoft.com/en-us/help/826406/excel-statistical-functions-stdevp) function.
+Software packages (e.g., SPSS Descriptives, or spreadsheet software [STDEV](https://support.office.com/en-us/article/STDEV-function-51fecaaa-231e-4bbb-9230-33650a72c9b0) or [STDEV.S](https://support.office.com/en-us/article/STDEV-S-function-7d69cf97-0c1f-4acf-be27-f3e83904cc23?ui=en-US&rs=en-US&ad=US) function) often suppose that you're interested in the population estimation, and the Bessel's correction should be used (e.g., even if in SPSS the menu Descriptives ambiguously may refer to the sample). For an uncorrected sample standard deviation in spreadsheet software, use the [STDEV.P](https://support.microsoft.com/en-us/help/826406/excel-statistical-functions-stdevp) function.
 
 ## Range for ordinal variables
 
