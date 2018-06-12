@@ -20,5 +20,8 @@ Many times statistical programs report W or Z as the test statistic. On the othe
 
 See for example, the Wikipedia about the differences between [W or Z](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test#Test_procedure) and [T](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test#Original_test).
 
+## Chi-square test
+CogStat uses the [Yates's correction for continuity](https://en.wikipedia.org/wiki/Yates%27s_correction_for_continuity), which is the default version in Python scipy.stats, similar to R. In SPSS you'll find this version in the Continuity Correction line. See also [this description](https://www.pharmasug.org/proceedings/2017/QT/PharmaSUG-2017-QT12.pdf). 
+
 ## Additional differences
 There could be other differences between some implementations of the same tests, because different versions of the same tests could be used. See some background about [Wilcoxon signed-rank test](https://github.com/cogstat/cogstat/issues/31), [McNemar test](https://github.com/cogstat/cogstat/issues/55) or [Levene test](https://github.com/cogstat/cogstat/issues/56).
