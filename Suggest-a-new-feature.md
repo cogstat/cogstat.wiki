@@ -16,4 +16,5 @@ If the feature was not suggested yet, then click on the New issue button in the 
 Specify the following pieces of information:
 * Please try to specify how a function could work: e.g., what should be given in the user interface, what parameters it should have to set, what output is should show, etc.
 * If it is a specific statistic, please preferably refer to a paper that describes it, or to a software that implements it. If you know that some Python module already implements it, insert a URL to that module.
+* If you'd want to modify some procedure, please add relevant references (methodological paper, online tutorial, etc.) that discuss the issue, and describe the advantages of the new procedure.
 * If it is not trivial how the feature could be used, describe some use cases when the proposed feature could be useful.
