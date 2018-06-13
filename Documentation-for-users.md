@@ -15,6 +15,7 @@
 * [Handling output](Handling-output)
 * [Settings](CogStat-settings)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+    * **[Follow us on Facebook](https://www.facebook.com/cogstat/)**
 
 ### Advanced topics
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
