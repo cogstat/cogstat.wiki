@@ -5,7 +5,8 @@ General purpose statistical programs
 * [JASP](https://jasp-stats.org/) uses Bayesian statistical analysis beyond the frequentist approach.
 * [jamovi](https://www.jamovi.org/) is a free stat software with JASP-like user interface, but concentrating more on classic analyses.
 * Spreadsheet programs, like Microsoft Excel, are not considered to be main tools for data and statistical analyses, but in fact they are quite powerful, and very useful for large part of the data analysis. [LibreOffice Calc](http://www.libreoffice.org/) is a freely available and efficient spreadsheet software.
-* If you don't mind some code writing (e.g., modifying SPSS syntax files), [Python](https://www.python.org/) may be a useful language to run powerful analyses. Plus, [CogStat can be added to your tools](Jupyter-Notebook), too.
+* If you don't mind some code writing (e.g., modifying SPSS syntax files),
+    * [Python](https://www.python.org/) may be a useful language to run powerful analyses. Plus, [CogStat can be added to your tools](Jupyter-Notebook), too.
     * Or you could try [R](https://www.r-project.org/) with a huge amount of available tools.
     * Also [Octave](https://www.gnu.org/software/octave/), a (mostly) Matlab compatible language can be used.
 
