@@ -6,6 +6,7 @@ Statistics teaching
 - [Teaching Statistics](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-9639)
 - [Technology Innovations in Statistics Education](https://escholarship.org/uc/uclastat_cts_tise)
 - [Consortium for the Advancement of Undergraduate Statistics Education (CAUSE)](https://www.causeweb.org/cause/)
+- [Statkat](https://statkat.com/)
 
 Data analysis and statistics
 - [The American Statistician](http://www.tandfonline.com/toc/utas20/current)
