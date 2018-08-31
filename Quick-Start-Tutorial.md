@@ -5,14 +5,17 @@ For Windows installation is the usual simple procedure: [download the installati
 For Linux and Mac installation see [this description](Installation#install-cogstat-on-linux).
 
 # [Prepare your data](Handling-data)
+**Prepare your data** Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. YOu can use either SPSS (or the free PSPP clone) or spreadsheet software (see below) to store your data. 
 
-**Use your spreadsheet editor for handling your data.** Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that: spreadsheet software. So use your [LibreOffice Calc](https://www.libreoffice.org/), MS Excel, Google Spreadsheet or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
+**Option 1: use SPSS to store your data** It is important that you should set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorectly. To open the data, simply use the `Data > Open data file...` menu or drop the file to the CogStat window.
 
-**Add names and measurement levels to your data.** (1) In your data, the first row should include the variable names (preferably use only the English alphabet). (2) Unlike in most statistical software packages, in CogStat you should set the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of your variables. This is essential, because CogStat will choose automatically the most appropriate analyses partly based on this information. If you set the measurement level incorrectly, CogStat might give you inaccurate or improper results. So, the second row should include the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of those variables: `int`, `ord` or `nom` for interval (or ratio), ordinal and nominal variables. (3) The rest of the lines should include the values of the variables.
+**Option 2: Use your spreadsheet editor for handling your data.** So use your [LibreOffice Calc](https://www.libreoffice.org/), MS Excel, Google Spreadsheet or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
+
+Add names and measurement levels to your data: (1) In your data, the first row should include the variable names (preferably use only the English alphabet). (2) Unlike in most statistical software packages, in CogStat you should set the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of your variables. This is essential, because CogStat will choose automatically the most appropriate analyses partly based on this information. If you set the measurement level incorrectly, CogStat might give you inaccurate or improper results. So, the second row should include the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of those variables: `int`, `ord` or `nom` for interval (or ratio), ordinal and nominal variables. (3) The rest of the lines should include the values of the variables.
 
 ![Data in a spreadsheet](images/spreadsheet_data.png)
 
-**Bring your data to CogStat.** The simplest way to bring your data to CogStat is to copy and paste it: select your data in the spreadsheet software, copy it, and paste it to CogStat. Another way is to save your data in csv format from your spreadsheet software, and open it in CogStat.
+Finally, import your data. The simplest way to bring your data to CogStat is to copy and paste it: select your data in the spreadsheet software, copy it, and paste it to CogStat. Another way is to save your data in csv format from your spreadsheet software, and open it in CogStat.
 
 ![Data in CogStat](images/cogstat_data.png)
 
