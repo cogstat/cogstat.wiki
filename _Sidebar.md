@@ -1,9 +1,7 @@
 ## Documentation for users
 **Introduction**
-
 * [Quick Start Tutorial](Quick-Start-Tutorial)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
-
 **Using CogStat**
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
