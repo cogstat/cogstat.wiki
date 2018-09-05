@@ -22,7 +22,7 @@
 * [Settings](CogStat-settings)
 * [Cite us](Cite-us)
 * [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
-    * **[Follow CogStat on Facebook](https://www.facebook.com/cogstat/)** to see what's new
+    * [Follow CogStat on Facebook](https://www.facebook.com/cogstat/) to see what's new
 
 **Advanced topics**
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
@@ -34,7 +34,7 @@
 * Ask any questions about CogStat on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
-* **[Discuss CogStat on Facebook](https://www.facebook.com/cogstat/)**
+* [Discuss CogStat on Facebook](https://www.facebook.com/cogstat/)
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
