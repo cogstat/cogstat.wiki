@@ -1,4 +1,4 @@
-
+# Documentation for users
 ### Introduction
 * [Quick Start Tutorial](Quick-Start-Tutorial)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
@@ -31,3 +31,29 @@
 * **[Discuss CogStat on Facebook](https://www.facebook.com/cogstat/)**
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
+
+# Documentatoin for contributors
+
+## Statistical and methodological documentation
+
+* General topics
+  * [How is CogStat different?](How-is-CogStat-different%3F)
+  * [How to compile the results?](How-to-compile-the-results%3F)
+  * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* Specific topics
+  * [Testing normality](Testing-normality)
+  * [Displaying individual data](Displaying-individual-data)
+  * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
+  * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
+  * [Box plots](Box-plots)
+  * [Other specific considerations](Other-specific-considerations)
+* [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
+* [How to contribute?](Contribute-to-the-Statistical-documentation)
+
+## Documentation for developers
+
+* [Translate CogStat](Translation)
+    * [Localization notes](Localization)
+* [How is CogStat different?](How-is-CogStat-different%3F)
+* [Technical background](Technical-background)
+* [How to contribute?](Contribute-as-developer)
