@@ -1,4 +1,5 @@
 ## Documentation for users
+
 **Introduction**
 * [Quick Start Tutorial](Quick-Start-Tutorial)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
@@ -25,7 +26,7 @@
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 
-### Get help
+**Get help**
 * Ask any questions about CogStat on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
@@ -33,9 +34,9 @@
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-# Documentation for contributors
+## Documentation for contributors
 
-# Statistical and methodological documentation
+**Statistical and methodological documentation**
 
 * General topics
   * [How is CogStat different?](How-is-CogStat-different%3F)
@@ -51,7 +52,7 @@
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
-# Documentation for developers
+**Documentation for developers**
 
 * [Translate CogStat](Translation)
     * [Localization notes](Localization)
