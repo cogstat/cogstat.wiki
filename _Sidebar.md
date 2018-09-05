@@ -1,4 +1,4 @@
-## Documentation for users
+## [Documentation for users](Documentation-for-users)
 
 **Introduction**
 * [Quick Start Tutorial](Quick-Start-Tutorial)
