@@ -1,5 +1,5 @@
 # Documentation for users
-### Introduction
+**Introduction**
 * [Quick Start Tutorial](Quick-Start-Tutorial)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
 ### Using CogStat
@@ -32,9 +32,9 @@
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-# Documentatoin for contributors
+# Documentation for contributors
 
-## Statistical and methodological documentation
+# Statistical and methodological documentation
 
 * General topics
   * [How is CogStat different?](How-is-CogStat-different%3F)
@@ -50,7 +50,7 @@
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 * [How to contribute?](Contribute-to-the-Statistical-documentation)
 
-## Documentation for developers
+# Documentation for developers
 
 * [Translate CogStat](Translation)
     * [Localization notes](Localization)
