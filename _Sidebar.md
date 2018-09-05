@@ -1,3 +1,6 @@
+[CogStat website](https://www.cogstat.org/)
+[Documentation main page]()
+
 ## [Documentation for users](Documentation-for-users)
 
 **Introduction**
