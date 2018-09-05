@@ -1,6 +1,6 @@
 CogStat is an easy to use, efficient statistical program.
 
-[CogStat website](http://www.cogstat.org/)
+[CogStat website](https://www.cogstat.org/)
 
 [Download CogStat](Installation)
 
