@@ -1,0 +1,33 @@
+
+### Introduction
+* [Quick Start Tutorial](Quick-Start-Tutorial)
+* [How to search this documentation?](How-to-search-this-documentation%3F)
+### Using CogStat
+* [Download and install CogStat](Installation)
+* [Handling data](Handling-data)
+* Analysis
+    * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
+    * [Explore variable](Explore-variable)
+    * [Explore relation of variable pair](Explore-relation-of-variable-pair)
+    * [Pivot table](Pivot-table)
+    * [Compare repeated measures variables](Compare-repeated-measures-variables)
+    * [Compare groups](Compare-groups)
+* [Handling output](Handling-output)
+* [Settings](CogStat-settings)
+* [Cite us](Cite-us)
+* [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+    * **[Follow CogStat on Facebook](https://www.facebook.com/cogstat/)** to see what's new
+
+### Advanced topics
+* [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [How is CogStat different?](How-is-CogStat-different%3F)
+* [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
+
+### Get help
+* Ask any questions about CogStat on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
+* [Request a new feature](Suggest-a-new-feature)
+* [Report a bug](Report-a-bug)
+* **[Discuss CogStat on Facebook](https://www.facebook.com/cogstat/)**
+* [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
+* [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
