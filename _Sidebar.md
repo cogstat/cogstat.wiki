@@ -34,7 +34,7 @@
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 
-## Documentation for contributors
+## [Documentation for contributors](Documentation-for-contributors)
 
 **Statistical and methodological documentation**
 
