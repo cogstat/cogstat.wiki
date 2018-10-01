@@ -7,7 +7,7 @@ For Linux and Mac installation see [this description](Installation#install-cogst
 # [Prepare your data](Handling-data)
 **Prepare your data.** Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either SPSS (or the free SPSS clone, [PSPP](https://www.gnu.org/software/pspp/)) or spreadsheet software (such as Excel, Google Spreadsheet or [LibreOffice Calc](https://www.libreoffice.org/)) to store your data. 
 
-**Option 1: Use SPSS to store your data.** It is important that you should set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorrectly. After saving your data in SPSS, to open the data, simply use the `Data > Open data file...` menu or drop the file to the CogStat window.
+**Option 1: Use SPSS to store your data.** It is important that you should set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorrectly. After saving your data in SPSS, to open the data, simply use the `Data > Open data file...` menu or drag and drop the file to the CogStat window.
 
 **Option 2: Use your spreadsheet editor for handling your data.** So use your [LibreOffice Calc](https://www.libreoffice.org/), MS Excel, Google Spreadsheet or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
 
