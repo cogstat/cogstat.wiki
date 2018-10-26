@@ -40,8 +40,6 @@ At the moment we don't have a simple installer for Linux.
  
 ### Install CogStat on Mac
 
-From version v1.6 CogStat runs on Mac.
-
 At the moment we don't have a simple installer for OS X.
 
 Unfortunately, at the moment we don't even have a simple step-by-step instruction for installing CogStat for OS X. All we can say now is that you can install Python (or use the preinstalled version), then download the CogStat python package, and install it, install other packages that are reported to be missing (e.g., pyqt which could be a bit complicated) and run CogStat from source (as seen in the Linux version). See the similar procedure in the Linux section. (Contact us, if you need a more detailed step-by-step working instruction.)
