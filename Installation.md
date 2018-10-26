@@ -17,12 +17,14 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 ### Install CogStat on Linux
 
+At the moment we don't have a simple installer for Linux.
+
 1. Install the required packages
     * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk ipython-notebook`
         * Or you can install the packages with any graphical package manager.
         * Some of these packages might be already on your system.
         * On other distributions the package names might differ.
-    * (new from v1.7) For SPSS import, install savReaderWriter: `pip install savReaderWriter`.
+    * For SPSS import, install savReaderWriter: `pip install savReaderWriter`.
         * You may need to install the `python-pip` package to use `pip`.
     * If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `easy_install python-bidi`
         * You may need to install the `python-setuptools` package to use `easy_install`.
@@ -32,13 +34,16 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 3. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
     * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz ` (use the version number of your downloaded file).
     * You may need to install the `python-pip` package to use `pip`.
-1. If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
-1. If you want to use [CogStat in your Jupyter Notebook](Jupyter-Notebook), it is already available.
-
+4. Run CogStat
+    * If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
+    * If you want to use [CogStat in your Jupyter Notebook](Jupyter-Notebook), it is already available.
+ 
 ### Install CogStat on Mac
 
 From version v1.6 CogStat runs on Mac.
 
 At the moment we don't have a simple installer for OS X.
 
-Unfortunately, at the moment we don't even have a simple step-by-step instruction for installing CogStat for OS X. All we can say now is that you can install Python and Python components, then download the CogStat python package, install it and run it from source. See the similar procedure in the Linux section. (Contact us, if you need a more detailed step-by-step working instruction.)
+Unfortunately, at the moment we don't even have a simple step-by-step instruction for installing CogStat for OS X. All we can say now is that you can install Python (or use the preinstalled version), then download the CogStat python package, and install it, install other packages that are reported to be missing (e.g., pyqt which could be a bit complicated) and run CogStat from source (as seen in the Linux version). See the similar procedure in the Linux section. (Contact us, if you need a more detailed step-by-step working instruction.)
+
+After installation, [Jupyter Notebook](Jupyter-Notebook) version of CogStat is already available on Mac.
