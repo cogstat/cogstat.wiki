@@ -32,7 +32,7 @@ Follow these steps to install CogStat on Linux:
     * If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
     * If you want to use [CogStat in your Jupyter Notebook](Jupyter-Notebook), it is already available.
  
-### Install CogStat on Mac
+### Install and use CogStat on Mac
 
 At the moment we don't have a simple installer for OS X.
 
