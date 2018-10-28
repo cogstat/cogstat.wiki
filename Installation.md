@@ -13,7 +13,7 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 1. Download and install your Python distribution
     * See the required Python modules below in the Linux installation part.
 2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it: `sudo pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
-3. Now you can use [CogStat in your Jupyter Notebook](Jupyter-Notebook).
+3. Now you can use [CogStat in Jupyter Notebook](Jupyter-Notebook).
 
 ### Install and use CogStat on Linux
 
@@ -30,7 +30,7 @@ Follow these steps to install CogStat on Linux:
     * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
 3. Run CogStat
     * If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
-    * If you want to use [CogStat in your Jupyter Notebook](Jupyter-Notebook), it is already available.
+    * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
  
 ### Install and use CogStat on Mac
 
