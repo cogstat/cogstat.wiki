@@ -3,6 +3,8 @@ CogStat is designed not to edit data, but only to run the statistical analysis.
 * We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
 * Also, you can use **SPSS** to store and manipulate your data.
 
+Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
+
 # Store your data in SPSS
 (New in v1.7)
 Simply open your SPSS .sav file in CogStat (e.g., drag and drop your file to the CogStat window) and start to analyze it.
@@ -18,8 +20,6 @@ There are two possibilities to import your data to CogStat:
 * Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
     * CogStat can open files with `.txt`, `.log`, `.csv` or `.tsv` extensions.
     * It is also possible to use any software that can export the data in those formats, such as statistical software packages, but with those software packages the measurement levels cannot be set (see more details below), so it is not recommended to use statistical software for this purpose.
-
-Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
 
 ### How the data should look like in your spreadsheet software?
 
