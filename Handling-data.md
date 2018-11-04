@@ -5,6 +5,8 @@ CogStat is designed not to edit data, but only to run the statistical analysis.
 
 Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
 
+CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
+
 # Store your data in SPSS
 (New in v1.7)
 Simply open your SPSS .sav file in CogStat (e.g., drag and drop your file to the CogStat window) and start to analyze it.
@@ -43,7 +45,6 @@ rs|	2|	99
     * Use `nom`, `ord` and `int` for nominal, ordinal and interval variables. If any other word is in that row, then CogStat considers the row as values, and measurement levels will not be recognized.
     * Although technically this is optional, this information is essential in your data, as CogStat uses it for the automatic selection of calculations.
         * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
-    * String variables will be set to nominal, no matter what measurement level was given formerly.
 * All other rows include values of the data.
     * For missing value leave the cell empty, or write `nan`.
 
