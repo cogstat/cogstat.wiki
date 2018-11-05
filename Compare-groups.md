@@ -6,7 +6,7 @@ The following results will be calculated (see also the [common elements of the r
 Result|For interval variables|For ordinal variables|For nominal variables
 ---|---|---|---|
 Sample size | Number of valid cases | Number of valid cases | Number of valid cases
-Graphs of the raw data|Plot with individual data|Plot with individual data ([order of the values](order[Displaying-ordinal-and-nominal-data]))|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+Graphs of the raw data|Plot with individual data|Plot with individual data ([order of the values](Displaying-ordinal-and-nominal-data))|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 ## Sample properties
 
