@@ -59,7 +59,7 @@ Note that some of the strings that are new in the next release might not be visi
 ### Translators
 See the current contributors [here](https://poeditor.com/projects/view?id=38161).
 
-* Bulgarian: Petia Kojouharova
+* Bulgarian: Petia Kojouharova (Петя Кожухарова)
 * Croatian: Sandra Stojić
 * German: László Veller, Roman Ricardo Pota
 * Hebrew: Tzipi Buchman
