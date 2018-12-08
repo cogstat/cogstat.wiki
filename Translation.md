@@ -67,3 +67,5 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * Italian: Eszter Temesvári
 * Persian: Sara Hosseini-Nezhad
 * Romanian: Orsolya Kiss
+* Slovakian: Katarína Sümegiová
+* Thai: Jinshana Praemcheun
