@@ -27,6 +27,7 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 ### Statistical terminology
 It is not trivial to find the appropriate translation. Here are some ideas how to find the right solution if you are unsure about the possibilities.
 
+* Check the [glossary of the International Statistical Institute](http://isi.cbs.nl/glossary/)
 * Check it on Wikipedia. Find some English article that discusses the terms and check the same page on your target language (use the Languages options on the left side of the Wikipedia articles).
 * Check it in other localized software. Find a statistical software in your language and see the terms in it.
 * Check it in textbooks. Find printed or online materials explaining the terms, and see what they use.
