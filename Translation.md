@@ -66,7 +66,7 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * Hebrew: Tzipi Buchman
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári
-* Persian: Sara Hosseini-Nezhad
+* Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss
 * Slovakian: Katarína Sümegiová
 * Thai: Jinshana Praemcheun
