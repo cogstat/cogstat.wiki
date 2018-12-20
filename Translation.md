@@ -69,4 +69,4 @@ See the current contributors [here](https://poeditor.com/projects/view?id=38161)
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss
 * Slovakian: Katarína Sümegiová
-* Thai: Jinshana Praemcheun
+* Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
