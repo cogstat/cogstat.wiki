@@ -16,8 +16,8 @@ On scatter plots the size of a dot is proportional with the number of cases with
 ## Sample properties
 For interval data|For ordinal data|For nominal data
 -----|------|-----
-[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|
 Equation of the linear regression line|
+Standardized effect sizes:<br>[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|Standardized effect size:<br>[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|
  | | |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
 [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line| |
 
@@ -27,7 +27,7 @@ On scatter plots the size of a dot is proportional with the number of cases with
 
 For interval data|For ordinal data|For nominal data
 -----|------|-----
-[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
+Standardized effect sizes:<br>[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|Standardized effect size:<br>[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
 p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
 
 
