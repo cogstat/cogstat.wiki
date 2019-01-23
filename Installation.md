@@ -21,7 +21,7 @@ At the moment we don't have a simple installer for Linux.
 
 Follow these steps to install CogStat on Linux:
 1. Install the required packages
-    * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk python-pip ipython-notebook python-setuptools`
+    * On a Debian or on an Ubuntu based distribution you can use the command line: `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 python-pyqt5 r-base python-rpy2 r-cran-car python-tk python-pip ipython-notebook python-setuptools`
         * You can also install the packages with any graphical package manager.
         * Some of these packages might be already on your system.
         * On other distributions the package names might differ.
