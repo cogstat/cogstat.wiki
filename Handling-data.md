@@ -1,14 +1,16 @@
 CogStat is designed not to edit data, but only to run the statistical analysis.
 
 * We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
-* Also, you can use **SPSS** to store and manipulate your data.
+* Also, you can use a **statistical package** to manipulate your data and store it in **SPSS .sav** file format.
 
 Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
 
 CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
 
-# Store your data in SPSS
+# Store your data in SPSS .sav file
 (New in v1.7)
+Note that any statistical package can be used that can export the data (together with the measurement level information) to the SPSS .sav file format.
+
 Simply open your SPSS .sav file in CogStat (e.g., drag and drop your file to the CogStat window) and start to analyze it.
 
 Because CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them in SPSS before loading the data to CogStat.
@@ -16,14 +18,8 @@ Because CogStat relies on the measurement level of the variables to decide which
 This data format could be ideal if you mainly use SPSS, but want to use the analyses available in CogStat to make your work more efficient and precise.
 
 # Store your data in a spreadsheet software
-There are two possibilities to import your data to CogStat:
-* Data can be imported with clipboard: copy the data in the spreadsheet program and paste it in CogStat.
-    * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
-* Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
-    * CogStat can open files with `.txt`, `.log`, `.csv` or `.tsv` extensions.
-    * It is also possible to use any software that can export the data in those formats, such as statistical software packages, but with those software packages the measurement levels cannot be set (see more details below), so it is not recommended to use statistical software for this purpose.
 
-### How the data should look like in your spreadsheet software?
+### How should the data look like in your spreadsheet software?
 
 For example, 
 
@@ -47,6 +43,15 @@ rs|	2|	99
         * If measurement level row is not given, then CogStat sets the variables as unk (unknown). Mostly these variables will be handled as interval variables. Thus, if you have ordinal or nominal numerical variable, set the measurement levels, otherwise incorrect results will be calculated.
 * All other rows include values of the data.
     * For missing value leave the cell empty, or write `nan`.
+
+### How to import your data from a spreadsheet software?
+
+There are two possibilities to import your data to CogStat:
+* Data can be imported with clipboard: copy the data in the spreadsheet program and paste it in CogStat.
+    * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
+* Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
+    * CogStat can open files with `.txt`, `.log`, `.csv` or `.tsv` extensions.
+    * Note that this is not a usual csv file that other statistical software packages use for export. Usual csv files include the variable names and the data, while the CogStat csv file also includes the measurement levels. So although a statistical package can export the data to csv files, the software also can store the measurement level, but it cannot export the measurement level information to the csv file. So it is not recommended to use statistical software for this purpose (unless SPSS .sav format can be used).
 
 ### How to save spreadsheets as csv files?
 
