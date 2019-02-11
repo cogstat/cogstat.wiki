@@ -1,10 +1,8 @@
 **Időpont** 2019 február 22., 15 órától
 
-**Helyszín** ELTE PPK Pszichológiai Intézet, Budapest, Izabella utca 46.
+**Helyszín** ELTE PPK Pszichológiai Intézet, Budapest, Izabella utca 46. 402-es terem
 
-**A workshopról**
-
-A workshop bemutatja a CogStat szoftvert, a mögötte lévő megfontolásokat, és speciális javaslatokat tesz az oktatásban való használatával kapcsolatban. A workshop során többek közt kipróbáljuk a szoftvert, megbeszéljük a használattal kapcsolatos specifikus megoldásokat, bemutatjuk a CogStat megkülönböztető tulajdonságait, áttekintjük az oktatással kapcsolatos sajátos megoldásokat. 
+**A workshopról** A workshop bemutatja a CogStat szoftvert, a mögötte lévő megfontolásokat, és speciális javaslatokat tesz az oktatásban való használatával kapcsolatban. A workshop során többek közt kipróbáljuk a szoftvert, megbeszéljük a használattal kapcsolatos specifikus megoldásokat, bemutatjuk a CogStat megkülönböztető tulajdonságait, áttekintjük az oktatással kapcsolatos sajátos megoldásokat. 
 
 A workshopot elsősorban a statisztikát és adatelemzést is tanító kollégáknak, illetve az elemzések iránt érdeklődőknek szánjuk (alapvető statisztikai tudás ismeretét feltételezzük a résztvevőktől).
 
@@ -21,6 +19,4 @@ A workshopot elsősorban a statisztikát és adatelemzést is tanító kollégá
 * [A felhasználóknak szánt dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [A hozzájárulóknak szánt dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
-**Jelentkezés**
-
-Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Jelentkezni a krajcsi@gmail.com címre küldött emaillel lehet.
+**Jelentkezés** Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Jelentkezni a krajcsi@gmail.com címre küldött emaillel lehet.
