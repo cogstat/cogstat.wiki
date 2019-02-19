@@ -7,7 +7,7 @@
 A workshopot elsősorban a statisztikát és adatelemzést is tanító kollégáknak, illetve az elemzések iránt érdeklődőknek szánjuk (alapvető statisztikai tudás ismeretét feltételezzük a résztvevőktől).
 
 **A workshop tervezett menete**
-* A szoftver használatának technikai részletei (telepíts, adatkezelés, elemzések indítása, kimenet kezelése, stb.)
+* A szoftver használatának technikai részletei (telepítés, adatkezelés, elemzések indítása, kimenet kezelése, stb.)
 * A szoftver megkülönböztető tulajdonságai
     * Automatikus elemzés
     * Kimenet finomhangolása az értelmezés megkönnyítésére
