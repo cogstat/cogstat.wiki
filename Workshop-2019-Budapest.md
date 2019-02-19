@@ -18,5 +18,6 @@ A workshopot elsősorban a statisztikát és adatelemzést is tanító kollégá
 * [Bevezető diasor](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [A felhasználóknak szánt dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [A hozzájárulóknak szánt dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
+* A CogStat-ot használó bevezető statisztika diasor kérésre megosztható 
 
 **Jelentkezés** Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Jelentkezni a krajcsi@gmail.com címre küldött emaillel lehet.
