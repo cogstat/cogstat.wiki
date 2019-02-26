@@ -53,3 +53,5 @@ For most analysis preferably the following components should be compiled ([issue
         * Dashed and dotted line styles are overwritten, because in some styles they are hard to recognize
         * Axes colors to make sure that they are visible
         * Font size to avoid too large fonts
+
+See also the [chart related issues](https://github.com/cogstat/cogstat/labels/chart).
