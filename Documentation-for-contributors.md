@@ -3,6 +3,7 @@
 * General topics
   * [How is CogStat different?](How-is-CogStat-different%3F)
   * [How to compile the results?](How-to-compile-the-results%3F)
+    * [How to create figures?](How-to-create-figures%3F)
   * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * Specific topics
   * [Testing normality](Testing-normality)
