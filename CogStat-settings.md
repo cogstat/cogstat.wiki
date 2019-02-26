@@ -1,4 +1,4 @@
-In the `CogStat > Preferences` menu.
+In the `CogStat > Preferences...` menu.
 
 ## Language
 Set the preferred language, press OK, then restart CogStat to use the new language.
