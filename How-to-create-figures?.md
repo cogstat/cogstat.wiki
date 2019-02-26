@@ -10,7 +10,7 @@ See more generally [how to compile the results](How-to-compile-the-results%3F).
         * The value the largest sign represent should be displayed (unless it is 1)
     * With repeated measure data [the neighboring condition values should be connected](Displaying-individual-data-in-repeated-measures-variables)
 * Axes
-    * The axis [styles should reflect the measurement level](Displaying-ordinal-and-nominal-data) of the variable.
+    * The axis [styles should reflect the measurement level](Displaying-ordinal-and-nominal-data) of the variable
     * Left and bottom axis are displayed, right and top axes are not displayed
 * Ordinal variables
     * For all ordinal data [display the rank of the values](Displaying-ordinal-scales), [see issue #24](https://github.com/cogstat/cogstat/issues/24)
