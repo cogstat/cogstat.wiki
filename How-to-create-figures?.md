@@ -1,3 +1,5 @@
+See more generally [how to compile the results](How-to-compile-the-results%3F).
+
 * Titles
     * All figures should have a title
     * All axes should have titles/labels
