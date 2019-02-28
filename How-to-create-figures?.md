@@ -1,7 +1,7 @@
 See more generally [how to compile the results](How-to-compile-the-results%3F).
 
 * [Styles](https://github.com/cogstat/cogstat/wiki/CogStat-settings#chart-theme)
-    * All charts should follow the appropriate matplotlib style
+    * All charts should follow the chosen matplotlib style
     * A few exceptions and their justifications:
         * Dashed and dotted line styles are overwritten, because in some styles they are hard to recognize
         * Axes colors to make sure that they are visible
