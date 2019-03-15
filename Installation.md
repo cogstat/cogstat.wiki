@@ -23,7 +23,7 @@ Follow these steps to install and run CogStat on Linux:
 1. Install some required packages (you may skip this part, if you update your CogStat, and have already run this before)
     * On a Debian or on an Ubuntu based distribution you can use the command line:
         * Up to version 1.7:
-            * `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 python-pyqt5 r-base python-rpy2 r-cran-car python-tk python-pip ipython-notebook python-setuptools`
+            * `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk python-pip ipython-notebook python-setuptools`
         * From version 1.8:
             * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
         * You can also install the packages with any graphical package manager.
