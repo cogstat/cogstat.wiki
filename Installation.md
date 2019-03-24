@@ -47,6 +47,8 @@ Follow these steps to install and run CogStat on Linux:
 At the moment we don't have a simple installer for OS X.
 
 From CogStat version 1.8 you might follow these steps to install and run CogStat:
+
+0. Note that these instructions may not work for older macOS versions. Most probably you need at least macOS 10.13.
 1. Install some of the required packages (you may skip this part, if you update your CogStat, and have already run this before).
     * Open a terminal
         * Press Command+Space, type Terminal and press the enter key.
