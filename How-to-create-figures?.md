@@ -1,5 +1,9 @@
 See more generally [how to compile the results](How-to-compile-the-results%3F).
 
+Overall, charts should display the information the analyses rely on (e.g., see below that axes reflect the measurement level, order is displayed for ordinal variables). In other words, charts should display the most important and relevant information for the given task.
+
+Specifically:
+
 * [Styles](https://github.com/cogstat/cogstat/wiki/CogStat-settings#chart-theme)
     * All charts should follow the chosen matplotlib style
     * A few exceptions and their justifications:
