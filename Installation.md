@@ -4,14 +4,11 @@
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.exe file), and run it.
 1. After the installation, CogStat is available from the Start menu.
 
-Note that CogStat uses R for a few functions that are not available in this version. To have access to all functions, you can either try CogStat on Linux (see below) or you can use the Jupyter Notebook version and install your R, although the latter method requires more technical knowledge.
-
 #### Install CogStat for Jupyter Notebook on Windows
 
-If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the version above. (Or learn the basics of [Python computer programming language](https://www.python.org/) and [Jupyter Notebook](https://jupyter.org/) and get back then.)
+If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the regular version. (Or learn the basics of [Python computer programming language](https://www.python.org/) and [Jupyter Notebook](https://jupyter.org/) and get back then.) Otherwise follow these steps:
 
-1. Download and install your Python distribution
-    * See the required Python modules below in the Linux installation part.
+1. Download and install your favorite Python distribution (e.g. [WinPython](https://winpython.github.io/) or [Anaconda](https://www.anaconda.com/))
 2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it: `pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
 3. Now you can use [CogStat in Jupyter Notebook](Jupyter-Notebook).
 
@@ -54,14 +51,14 @@ From CogStat version 1.8 you might follow these steps to install and run CogStat
         * Press Command+Space, type Terminal and press the enter key.
     * Install brew
         * Type `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter.
-    * Install a new Python 2 and the PyQt Python module
+    * Install a new Python 3 and the PyQt Python module
         * Type `brew install python3` and hit enter.
         * Type `brew install pyqt5` and hit enter.
 2. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file) and install CogStat together with some additional modules.
     * Download the tar.gz cogstat file, and save it to the Downloads folder.
         * If you downloaded the install file multiple times, the filename may include an extra number, like `-2`. Remove that extra number before installing the package, otherwise the pip may be confused and will not be able to install the package.
     * Type `pip3 install Downloads/cogstat-version.tar.gz --user` (use the version number of your downloaded file) and hit enter.
-        * This may take some time, for example, depending on the speed of your internet connection.
+        * This may take some time depending on the speed of your internet connection.
 3. Run CogStat 
     * Type `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'` and hit enter.
     * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
