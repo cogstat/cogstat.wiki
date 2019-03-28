@@ -15,7 +15,7 @@ Again, one main advantage of this solution is that CogStat is easy to use, and r
 ## More efficient output
 Most of the statistical packages display many details of an analysis, and many of those details are hardly used by the researchers. These details make using the output more difficult. E.g., have you ever made mistakes by coping the ANOVA results to your manuscript converting it to APA format? Do you spend some time to find the appropriate table that includes the relevant data, while the data of some other tables are never used?
 
-**CogStat displays the information that is mostly required by researchers, and CogStat displays these results in a format that is used by researchers, currently in APA format.**
+**CogStat displays the information that is mostly required by researchers, and CogStat displays these results in a format that is used by researchers, currently in [APA format](APA-style).**
 
 Again, this feature saves time, partly because results can be directly copied to your manuscript. It is also easier to apply the APA format more precisely, and there is no need for checking the correct format for a specific hypothesis test. It is also easier to find the appropriate information you need. Additionally, it is harder to mix up the results, and use some incorrect result based on the statistical package output.
 
