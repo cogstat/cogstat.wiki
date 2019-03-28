@@ -10,7 +10,7 @@ CogStat is an easy to use, efficient statistical program.
     * CogStat chooses the appropriate hypothesis tests automatically
     * It calculates standardized effect sizes and confidence intervals (work in progress)
 * Efficient output
-    * CogStat displays the results in APA format
+    * CogStat displays the results in [APA format](APA-style)
 * Supports most of the simple tasks
     * Explore a variable, explore a variable pair, compare variables, compare groups, create pivot tables
 * It is free to use
