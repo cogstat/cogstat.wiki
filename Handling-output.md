@@ -1,3 +1,5 @@
+When relevant, CogStat displays the results in [APA style](APA-style).
+
 ## Delete output
 `Results > Clear results` deletes the content of the output.
 
