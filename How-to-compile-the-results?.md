@@ -27,7 +27,7 @@ For most analysis preferably the following components should be compiled ([issue
             * Sixth, if post-hoc test is needed/available, print the post-hoc test name and the results.
 
 ## Numerical results
-* When relevant, results should be in APA format
+* When relevant, results should be in [APA format](APA-style)
 * When possible, and when it gives denser presentation, tables should be used
 
 ## Figures
