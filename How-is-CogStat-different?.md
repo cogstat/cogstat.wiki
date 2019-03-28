@@ -26,7 +26,7 @@ There are many known problems with the current statistical analysis practice. An
 * is prepared to run EZ diffusion analysis (work in progress, see this function in an upcoming release)
 
 ## Informative graphs
-[Graphs](How-to-create-figures%3F) should help us to understand the data and understand statistics. Several rarely used methods are used to support understanding, e.g.:
+[Graphs](How-to-create-figures%3F) should help us to understand the data and understand statistics. Several rarely used methods are used to support this understanding, e.g.:
 * [Individual data](Displaying-individual-data) are displayed on graphs to show if there are outliers, or if there are some unexpected patters, or to show hints about the reliability of the data.
 * Repeated measures data are connected between neighboring variables to stress that the data are related.
 
