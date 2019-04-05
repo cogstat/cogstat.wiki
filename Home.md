@@ -21,7 +21,7 @@ Want to know more?
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [What's new in CogStat?](https://github.com/cogstat/cogstat/blob/master/changelog.md)
-* [Follow CogStat on Facebook](https://www.facebook.com/cogstat/)
+* Follow CogStat [on Facebook](https://www.facebook.com/cogstat/) and [on Twitter](https://twitter.com/CogStat)
 
 ## Documentations
 
