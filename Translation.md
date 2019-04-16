@@ -66,6 +66,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Hebrew: Tzipi Buchman
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári
+* Norwegian Bokmål: Irmelin Hovland-Hegg
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss
 * Slovakian: Katarína Sümegiová
