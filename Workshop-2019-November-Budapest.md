@@ -1,6 +1,6 @@
-**Date** TBA
+**Date** 5 November 2019, 13:00-16:00
 
-**Venue** TBA
+**Venue** ELTE Eötvös Loránd University, Budapest, Hungary (find building information later)
 
 **About the workshop** The workshop introduces CogStat, the considerations behind its design, and proposes specific solutions how to use it in educational environment.
 
@@ -20,4 +20,4 @@ The workshop is mainly recommended for colleagues who teach statistics and data 
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 * A CogStat-ot használó bevezető statisztika diasor kérésre megosztható 
 
-**Registration** TBA
+**Registration** The workshop is free of charge for the registered participants of the [Varga 100 Conference](https://varga100.sciencesconf.org/) (Find more details about the registration and the registration fee later.)
