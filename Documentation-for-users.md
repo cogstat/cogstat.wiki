@@ -29,6 +29,6 @@
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
 * [Discuss CogStat on Facebook](https://www.facebook.com/cogstat/)
-* [Workshops](Workshop-2019-Budapest)
+* [Workshops](Workshops)
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
