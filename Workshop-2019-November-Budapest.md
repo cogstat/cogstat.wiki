@@ -19,4 +19,4 @@ The workshop is mainly recommended for colleagues who teach statistics and data 
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
-**Registration** The workshop is free of charge for the registered participants of the [Varga 100 Conference](https://varga100.sciencesconf.org/) (Find more details about the registration and the registration fee later.)
+**Registration** The workshop is free of charge for the registered participants of the [Varga 100 Conference](https://varga100.sciencesconf.org/). (Find more details about the registration and the registration fee later.)
