@@ -1,0 +1,2 @@
+- [5 November 2019, Budapest, Hungary](https://github.com/cogstat/cogstat/wiki/Workshop-2019-November-Budapest)
+- [2019 Február 22., Budapest (in Hungarian)](https://github.com/cogstat/cogstat/wiki/Workshop-2019-Febru%C3%A1r-Budapest)
