@@ -35,7 +35,7 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 ### How to test your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
 
-If you want to try your translation before the next release here's what you can do:
+If you want to try your translation before the next release, here's what you can do:
 * Get the .mo file
    * On the POEditor site go to the language you want to check.
    * Click on Export (right side of the page).
