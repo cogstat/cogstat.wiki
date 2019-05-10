@@ -65,7 +65,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * German: László Veller, Roman Ricardo Pota
 * Hebrew: Tzipi Buchman
 * Hungarian: Attila Krajcsi
-* Italian: Eszter Temesvári
+* Italian: Eszter Temesvári, Roland Kasza
 * Norwegian Bokmål: Irmelin Hovland-Hegg
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss
