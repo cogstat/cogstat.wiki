@@ -1,3 +1,4 @@
 - [5 November 2019, Budapest, Hungary](Workshop-2019-November-Budapest)
+- [17 June 2019, Lyon, France](Workshop-2019-June-Lyon)
 - [4 June 2019, Belgorod, Russia](Workshop-2019-June-Belgorod)
-- [2019 Február 22., Budapest (in Hungarian)](Workshop-2019-Febru%C3%A1r-Budapest)
+- [22 February 2019, Budapest (in Hungarian)](Workshop-2019-Febru%C3%A1r-Budapest)
