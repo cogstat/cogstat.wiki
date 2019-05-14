@@ -6,7 +6,7 @@
 
 **Schedule of the workshop**
 * Using CogStat: installation, data handling, performing analyses, handling output, etc.
-* Understanding the redesigned output for easier interpretations
+* Understanding the redesigned output for easier interpretation
 
 **Useful links**
 * www.cogstat.org
