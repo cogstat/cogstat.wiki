@@ -10,7 +10,7 @@
 
 **Useful links**
 * www.cogstat.org
-* [Introductory slideshow](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [Using CogStat - slideshow](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
