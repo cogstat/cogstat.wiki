@@ -14,4 +14,4 @@
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
-**Registration** The workshop is part of the [Interdisciplinary Summer School on Cognitive Neuroscience, Neuroeducation and Applied Neurotechnologies](http://fl.bsu.edu.ru/neuro/). See registration information on their web pages.
+**Registration** The workshop is part of the [Interdisciplinary Summer School on Cognitive Neuroscience, Neuroeducation and Applied Neurotechnologies](http://fl.bsu.edu.ru/neuro/). See registration information on their website.
