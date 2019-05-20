@@ -21,4 +21,4 @@ The workshop is mainly recommended for colleagues who teach statistics and data 
 
 **Registration for [Varga 100 Conference](https://varga100.sciencesconf.org/) participants** The workshop is free of charge for the registered participants of the Varga 100 Conference. (Find more details about the registration later.) [](https://forms.gle/zdUiyzASi7hwmSXa6)
 
-**Registration for other participants** Deadline of the registration is 22 October. (Find more details about the registration and the registration fee later.)
+**Registration for other participants** The deadline for the registration is 22 October. (Find more details about the registration and the registration fee later.)
