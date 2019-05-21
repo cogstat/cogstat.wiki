@@ -25,10 +25,10 @@
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 
 ### Get help
+* [Workshops](Workshops)
+* Discuss CogStat on [Facebook](https://www.facebook.com/cogstat/) or on [Twitter](https://twitter.com/CogStat)
 * Ask any questions about CogStat on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user).
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
-* Discuss CogStat on [Facebook](https://www.facebook.com/cogstat/) or on [Twitter](https://twitter.com/CogStat)
-* [Workshops](Workshops)
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
 * [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
