@@ -1,6 +1,7 @@
 
 ### Introduction
 * [Quick Start Tutorial](Quick-Start-Tutorial)
+* [Slideshow about the use of CogStat](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
 ### Using CogStat
 * [Download and install CogStat](Installation)
