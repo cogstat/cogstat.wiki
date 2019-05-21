@@ -14,4 +14,4 @@
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
-**Registration** TBA
+**Registration** The workshop is free of charge. Please, register for the event by [filling this form](https://forms.gle/c3CWmqG1atp3xf8U7).
