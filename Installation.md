@@ -19,31 +19,19 @@ At the moment we don't have a simple installer for Linux.
 Follow these steps to install and run CogStat on Linux:
 1. Install some required packages (you may skip this part, if you update your CogStat, and have already run this before)
     * On a Debian or on an Ubuntu based distribution you can use the command line:
-        * Up to version 1.7:
-            * `sudo apt-get install python2.7 python-numpy python-pandas python-scipy python-statsmodels python-matplotlib python-qt4 r-base python-rpy2 r-cran-car python-tk python-pip ipython-notebook python-setuptools`
-        * From version 1.8:
-            * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
+        * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
         * You can also install the packages with any graphical package manager.
         * Some of these packages might be already on your system.
         * On other distributions the package names might differ.
-    * Up to version 1.7: If you use RTL language (e.g., Hebrew or Farsi), install python-bidi package: `pip install python-bidi`
 2. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
-    * Up to version 1.7:
-        * On a Debian or an Ubuntu based distribution use the command line: `sudo pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
-    * From version 1.8: 
-        * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
+    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
 3. Run CogStat
-    * Up to version 1.7:
-        * If you want to run the GUI, run this line from the command line or from your application starter: `python -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
-    * From version 1.8:
-        * If you want to run the GUI, run this line from the command line or from your application starter: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
+    * If you want to run the GUI, run this line from the command line or from your application starter: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
     * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
  
 ### Install and use CogStat on Mac
 
-At the moment we don't have a simple installer for OS X.
-
-From CogStat version 1.8 you might follow these steps to install and run CogStat:
+At the moment we don't have a simple installer for OS X. Follow these steps to install and run CogStat:
 
 0. Note that these instructions may not work for older macOS versions. Most probably you need at least macOS 10.13.
 1. Install some of the required packages (you may skip this part, if you update your CogStat, and have already run this before).
