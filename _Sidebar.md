@@ -22,7 +22,7 @@
 * [Handling output](Handling-output)
 * [Settings](CogStat-settings)
 * [Cite CogStat](Cite-CogStat)
-* [See what's new in CogStat](https://github.com/cogstat/cogstat/blob/master/changelog.md)
+* [What's new in CogStat?](https://github.com/cogstat/cogstat/blob/master/changelog.md)
     * [Follow CogStat on Facebook](https://www.facebook.com/cogstat/) to see what's new
 
 **Advanced topics**
