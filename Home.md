@@ -16,13 +16,6 @@ CogStat is an easy to use, efficient statistical program.
 * It is free to use
 * It is localized to several languages ([see available languages](https://poeditor.com/join/project/lgpFkIh0FZ))
 
-Want to know more?
-* [Quick Start Tutorial](Quick-Start-Tutorial)
-* [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
-* [How is CogStat different?](How-is-CogStat-different%3F)
-* [What's new in CogStat?](https://github.com/cogstat/cogstat/blob/master/changelog.md)
-* Follow CogStat [on Facebook](https://www.facebook.com/cogstat/) and [on Twitter](https://twitter.com/CogStat)
-
 ## Documentations
 
 [Documentation for users](Documentation-for-users)
