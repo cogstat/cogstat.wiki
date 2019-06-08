@@ -69,5 +69,6 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Norwegian Bokmål: Irmelin Hovland-Hegg
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss
+* Russian: Nikolay Kuzmenko (Николай Кузьменко)
 * Slovakian: Katarína Sümegiová
 * Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
