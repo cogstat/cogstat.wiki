@@ -27,6 +27,7 @@
 
 **Advanced topics**
 * [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [Reducing the replication crisis](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
@@ -48,6 +49,7 @@
   * [How is CogStat different?](How-is-CogStat-different%3F)
   * [How to compile the results?](How-to-compile-the-results%3F)
     * [How to create figures?](How-to-create-figures%3F)
+  * [Reducing the replication crisis](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
   * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * Specific topics
   * [Testing normality](Testing-normality)
