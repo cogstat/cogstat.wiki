@@ -31,6 +31,7 @@
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
+* [Supporters](Supporters)
 
 **Get help**
 * [Workshops](workshops)
