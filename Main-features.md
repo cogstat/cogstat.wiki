@@ -12,5 +12,5 @@
 
 
 See also:
-* [How is CogStat different?](How_is_CogStat_different?)
-* [Quick Start Tutorial](Quick_Start_Tutorial)
+* [How is CogStat different?](How-is-CogStat-different?)
+* [Quick Start Tutorial](Quick-Start-Tutorial)
