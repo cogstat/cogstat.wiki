@@ -1,5 +1,3 @@
-[Documentation main page](Home)
-
 ## [Documentation for users](Documentation-for-users)
 
 **Introduction**
