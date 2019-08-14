@@ -1,11 +1,11 @@
-[CogStat website](https://www.cogstat.org/)
-
 [Documentation main page](Home)
 
 ## [Documentation for users](Documentation-for-users)
 
 **Introduction**
 * [Quick Start Tutorial](Quick-Start-Tutorial)
+* [Main features of CogStat](Main-features)
+* [CogStat website](https://www.cogstat.org/)
 * [Slideshow about the use of CogStat](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
 
