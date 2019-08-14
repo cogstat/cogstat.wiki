@@ -67,4 +67,5 @@
     * [Localization notes](Localization)
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * [Technical background](Technical-background)
+* [Considerations for the GUI](Considerations-for-the-GUI)
 * [How to contribute?](Contribute-as-developer)
