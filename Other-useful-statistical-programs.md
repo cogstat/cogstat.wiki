@@ -12,5 +12,5 @@ General purpose statistical programs
 
 Specific statistical software packages
 * [GPower](http://www.gpower.hhu.de/) has a comprehensive list of tools for power analysis.
-* [Single case study statistic packages](http://homepages.abdn.ac.uk/j.crawford/pages/dept/SingleCaseMethodology.htm) for various conditions by John R Crawford.
+* [Single-case study statistic packages](http://homepages.abdn.ac.uk/j.crawford/pages/dept/SingleCaseMethodology.htm) for various conditions by John R Crawford.
 * [OpenMeta[analyst]](http://www.cebm.brown.edu/openmeta/) for meta-analysis.
