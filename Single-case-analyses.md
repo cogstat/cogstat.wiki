@@ -29,7 +29,7 @@ Control group|3|0.3
 Control group|4|0.4
 Control group|2|0.3
 
-**Performing the analysis.** Then choose `Analysis > Compare groups`, and set the appropriate grouping variable and dependent variable. To run a slope analysis, click on the `Single case slope...` button, and set the Slope SE variable, and set the number of trials per participant.
+**Performing the analysis.** Then choose `Analysis > Compare groups`, and set the appropriate grouping variable and dependent variable. To run a slope analysis, beyond setting the grouping variable and setting the slope values as the dependent variable, click on the `Single case slope...` button, and set the Slope SE variable, and set the number of trials per participant.
 
 If the grouping variable includes two groups and one of the groups includes a single case (such as in the data sources above), the single-case hypothesis tests will be chosen automatically.
 
