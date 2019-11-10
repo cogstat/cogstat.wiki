@@ -16,6 +16,7 @@ The workshop is mainly recommended for colleagues who teach statistics and data 
 **Useful links**
 * www.cogstat.org
 * [Using CogStat - slideshow](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
+* [Using CogStat as an education tool - slideshow](https://docs.google.com/presentation/d/11lLgeQlz3Tq1_pMt5gwjLviqg4JsX3VDZDVFELHjCd4/edit?usp=sharing)
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
