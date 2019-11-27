@@ -3,7 +3,7 @@ CogStat is designed not to edit data, but only to run the statistical analysis.
 * We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
 * Also, you can use a **statistical package** to manipulate your data and store it in **SPSS .sav** file format.
 
-Only [ASCII characters](https://en.wikipedia.org/wiki/ASCII#Character_set) (i.e., approximately, English letters) are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid non-ASCII characters in your data.
+Only English letters, numbers and underscore characters are supported at the moment in variable names and values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid those other characters in your data.
 
 CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
 
