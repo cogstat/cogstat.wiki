@@ -1,3 +1,4 @@
+## Python language
 * CogStat is written in Python 3
     * Because it is a free, high level general language, that is becoming more popular among scientist and also its statistical modules are improving
     * When appropriate function is not available in Python, R is used occasionally (at this point, all R parts have been removed, but in future versions we're ready to include them again if a required procedure is not available in Python, and if we don't want to implement it)
