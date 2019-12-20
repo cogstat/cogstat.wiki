@@ -11,4 +11,6 @@
 * They should be as simple as possible. Smart details should be included in the decision tree behind those dialogs.
 * When relevant, source variable list should be on the left side, and selected variables for the analysis should be on the right side.
 * Variables chosen for an analysis should be removed from the source list.
-* OK button should be disabled until necessary details are set. #114 
+* OK button should be disabled until necessary details are set. #114
+
+See also the [GUI related issues](https://github.com/cogstat/cogstat/issues?q=is%3Aissue+is%3Aopen+label%3AGUI).
