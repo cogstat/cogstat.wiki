@@ -10,9 +10,15 @@ Find more more details about the diffusion models, for example, in 
 
 Currently CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023.
 
+There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more more technical knowledge to perform the analysis compared to the easy to run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
+
+### How are the parameters recovered?
 Based on the reaction time and error data, drift rate, threshold and nondecision time are calculated.
 
-There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more more technical knowledge to perform the analysis compared to the easy to run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
+* In CogStat, first, mean error rates, mean RT and variance of the RT are calculated. For the mean error rates edge correction is applied (see Wagenmakerset al (2007), p. 11).
+* Then, drift rate, threshold and nondecision time are calculated as described in Wagenmakers et al. (2007).
+  * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value is used.
+
 
 ## How to run a diffusion analysis in CogStat?
 ### Preconditions of running a diffusion analysis
@@ -33,23 +39,25 @@ The data should include the trials, i.e., all rows include a single trial.
 All rows should include the following variables:
 - ID of the participant
 - One or more condition variables
-- Reaction time
-  - It is critical that the time should be measured in seconds, and not in milliseconds or in other units, otherwise the recovered parameters will be incorrect.
 - Error
   - Erroneous trials should be coded as 1, and correct trials should be coded as 0.
+- Reaction time
+  - It is critical that the time should be measured in seconds, and not in milliseconds or in other units, otherwise the recovered parameters will be incorrect.
+
+For example, the data should look like this:
+
+Participant id| Condition| Error| Reaction time 
+---|---|---|---
+nom| nom| nom| int
+p01|	word|	1| 1.132
+p01|	word|	0| 0.974
+p01|	nonword|	0| 1.243
+p01|	word|	1| 1.086
+p01|	nonword|	0| 0.712
 
 ### Running the analysis
 * Choose `Analysis > Behavioral data diffusion analysis`
 * Set the variables that include the error, reaction time, participant and condition(s).
   * One or more condition variables can be set.
-* Find the recovered parameters for all participants (rows) and conditions (columns).
+* Find the intermediate descriptive statistics (mean error, mean RT of correct responses, variance of RT of correct responses - first three tables) and the recovered parameters (drift rate, threshold and nondecision time - next three tables) for all participants (rows) and conditions (columns).
   * Note that when you try to copy the results to a spreadsheet, it might depend on the spreadsheet software whether it can handle the table heading correctly. For example, Google Spreadsheet (as of 2020 January) handles it correctly, ONLYOFFICE (version 5.4) might miss some condition name rows, LibreOffice (version 6.3) might mess up the table if the headings are also included.
-
-## How are the parameters recovered?
-Currently CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023
-
-First, mean error rates, mean RT and variance of the RT. For the mean error rates edge correction is applied (see Wagenmakerset al (2007), p. 11.
-
-For the parameter s (noise within the trial as evidence is accumulated; scaling parameter) 0.1 value is supposed.
-
-Drift rate, threshold and nondecision time are calculated as described in Wagenmakers et al. (2007).
