@@ -39,6 +39,7 @@ All rows should include the following variables:
 * Set the variables that include the error, reaction time, participant and condition(s).
   * One or more condition variables can be set.
 * Find the recovered parameters for all participants (rows) and conditions (columns).
+  * Note that when you try to copy the results to a spreadsheet, it might depend on the spreadsheet software whether it can handle the table heading correctly. For example, Google Spreadsheet (as of 2020 January) handles it correctly, ONLYOFFICE (version 5.4) might miss some condition name rows, LibreOffice (version 6.3) might mess up the table if the headings are also included.
 
 ## How are the parameters recovered?
 Currently CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023
