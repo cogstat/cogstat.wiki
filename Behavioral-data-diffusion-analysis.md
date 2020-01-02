@@ -8,14 +8,14 @@ Find more more details about the diffusion models, for example, in 
 
 ## Diffusion analysis in CogStat
 
-Currently CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023.
+Currently, CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023.
 
-There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more more technical knowledge to perform the analysis compared to the easy to run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
+There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more technical knowledge to perform the analysis compared to the easy-to-run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
 
 ### How are the parameters recovered?
 Based on the reaction time and error data, drift rate, threshold and nondecision time are calculated.
 
-* In CogStat, first, mean error rates, mean RT and variance of the RT are calculated. For the mean error rates edge correction is applied (see Wagenmakerset al (2007), p. 11).
+* In CogStat, first, mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates edge correction is applied (see Wagenmakerset al (2007), p. 11).
 * Then, drift rate, threshold and nondecision time are calculated as described in Wagenmakers et al. (2007).
   * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value is used.
 
@@ -58,6 +58,6 @@ p01|	nonword|	0| 0.712
 ### Running the analysis
 * Choose `Analysis > Behavioral data diffusion analysis`
 * Set the variables that include the error, reaction time, participant and condition(s).
-  * One or more condition variables can be set.
+  * One or more condition variables can be set. For all other parameters a single variable should be chosen.
 * Find the intermediate descriptive statistics (mean error, mean RT of correct responses, variance of RT of correct responses - first three tables) and the recovered parameters (drift rate, threshold and nondecision time - next three tables) for all participants (rows) and conditions (columns).
-  * Note that when you try to copy the results to a spreadsheet, it might depend on the spreadsheet software whether it can handle the table heading correctly. For example, Google Spreadsheet (as of 2020 January) handles it correctly, ONLYOFFICE (version 5.4) might miss some condition name rows, LibreOffice (version 6.3) might mess up the table if the headings are also included.
+  * Note that when the results are copied to a spreadsheet, it might depend on the spreadsheet software whether the table headers are handled correctly. For example, Google Spreadsheet (as of 2020 January) handles the headers correctly, ONLYOFFICE (version 5.4) might miss some condition name rows, and LibreOffice (version 6.3) might mess up the table if the headers are also included.
