@@ -2,7 +2,7 @@
 
 Diffusion models of behavioral data suppose that evidence is accumulated within a trial until a specific threshold is reached, and the response is chosen. Diffusion models suppose several parameters in the background influencing the responses, and these parameters can be recovered with the diffusion analysis.
 
-Find more more details about the diffusion models for example in 
+Find more more details about the diffusion models, for example, in 
 - Voss, A., Nagler, M., & Lerche, V. (2013). Diffusion Models in Experimental Psychology. Experimental Psychology, 60(6), 385–402. https://doi.org/10.1027/1618-3169/a000218
 - Smith, P. L., & Ratcliff, R. (2004). Psychology and neurobiology of simple decisions. Trends in Neurosciences, 27(3), 161–168. https://doi.org/10.1016/j.tins.2004.01.006
 
