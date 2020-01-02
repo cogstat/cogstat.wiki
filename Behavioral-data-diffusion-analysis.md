@@ -33,7 +33,7 @@ The EZ-diffusion model recovery can be applied only if these additional precondi
 
 If the latter EZ-diffusion model specific preconditions do not apply, you might consider using other software listed above.
 
-### Prepare data
+### Preparing the data
 The data should include the trials, i.e., all rows include a single trial.
 
 All rows should include the following variables:
