@@ -12,6 +12,8 @@ Currently CogStat implements the EZ-diffusion model recovery method. See more de
 
 Based on the reaction time and error data, drift rate, threshold and nondecision time are calculated.
 
+There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more more technical knowledge to perform the analysis compared to the easy to run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
+
 ## How to run a diffusion analysis in CogStat?
 ### Preconditions of running a diffusion analysis
 
@@ -22,6 +24,8 @@ Run the analysis only if these preconditions apply:
 The EZ-diffusion model recovery can be applied only if these additional preconditions apply:
 - The starting point is equidistant from the two thresholds
 - Across trial variability of the parameters are not of interest
+
+If the latter EZ-diffusion model specific preconditions do not apply, you might consider using other software listed above.
 
 ### Prepare data
 The data should include the trials, i.e., all rows include a single trial.
