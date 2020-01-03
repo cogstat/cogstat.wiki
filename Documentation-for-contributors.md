@@ -22,6 +22,7 @@
 * [How is CogStat different?](How-is-CogStat-different%3F)
 * Coding
   * [Technical background](Technical-background-for-coding)
+  * [Considerations for the core functions](Considerations-for-the-core-functions)
   * [Considerations for the GUI](Considerations-for-the-GUI)
   * [Localization notes](Localization-notes-for-coders)
 * [How to contribute?](Contribute-as-developer)
