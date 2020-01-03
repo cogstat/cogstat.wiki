@@ -19,8 +19,9 @@
 ## Documentation for developers
 
 * [Translate CogStat](Translation)
-    * [Localization notes](Localization)
 * [How is CogStat different?](How-is-CogStat-different%3F)
-* [Technical background](Technical-background)
-* [Considerations for the GUI](Considerations-for-the-GUI)
+* Coding
+  * [Technical background](Technical-background-for-coding)
+  * [Considerations for the GUI](Considerations-for-the-GUI)
+  * [Localization notes](Localization-notes-for-coders)
 * [How to contribute?](Contribute-as-developer)
