@@ -1,3 +1,5 @@
+Beyond menus most commands are available with shortcuts and on a toolbar.
+
 # Menus
 
 * Use as few menus as possible. The functions should be behind only a few menus.
