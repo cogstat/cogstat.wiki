@@ -2,8 +2,14 @@ Instruction for translators can be found [here](https://github.com/cogstat/cogst
 
 Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Alocalization%20).
 
+### Localizable strings
+* If possible, it shouldn't include spaces or other non-printing characters before or after the sentence/expression.
+* TBD Comments to the localizers - maybe the POEditor system does not support it
+* TBD Concatenate strings with + (which is easier to read) or with join() (which is faster)?
+* TBD Which string formatting to use? It should be easily understood by the localizers.
+
 ### Adding a new language to CogStat
-* Create the new language code directory in locale directory
+* Create the new [language code](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) directory in locale directory
 * Extend the language list for Preferences dialog in cogstat_dialogs.py
 * Extend the changelog with the language and the translator
 * Add the language and the translator to https://github.com/cogstat/cogstat/wiki/Translation#translators
@@ -17,8 +23,6 @@ POEditor limitations
 * After importing terms from a .pot file linked from the GitHub page, POEditor will not delete unused terms. Still, this can be done
    * with Webhooks (GitHub integration page > Generate Webhook > Operation: Synv terms and translations > access the link)
    * or with manual import terms (after the import obsolete terms can be selected and deleted).
-
-***
 
 ### Note for transifex administrator
 
