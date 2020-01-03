@@ -2,9 +2,16 @@ Instruction for translators can be found [here](https://github.com/cogstat/cogst
 
 Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Alocalization%20).
 
+### Adding a new language to CogStat
+* Create the new language code directory in locale directory
+* Extend the language list for Preferences dialog in cogstat_dialogs.py
+* Extend the changelog with the language and the translator
+* Add the language and the translator to https://github.com/cogstat/cogstat/wiki/Translation#translators
+* Add the new language to the Windows installer
+
 ***
 
-### POEditor
+### Note for POEditor administrators
 POEditor limitations
 * POEditor can import comments for the string from pot file, only if the string is new.
 * After importing terms from a .pot file linked from the GitHub page, POEditor will not delete unused terms. Still, this can be done
