@@ -1,6 +1,6 @@
 Beyond menus most commands are available with shortcuts and on a toolbar.
 
-# Menus
+### Menus
 
 * Use as few menus as possible. The functions should be behind only a few menus.
 * The menus follow the process of the analyses: data handling (including items usually included in Files menu), analyses, and output handling. There is a final menu with items relevant to the software in general.
@@ -8,7 +8,7 @@ Beyond menus most commands are available with shortcuts and on a toolbar.
 * CogStat menu includes the items related to the software in general, such as Help, Preferences (not in the Edit menu, which doesn't make sense anyway), Exit (not in the File menu, which is crazy), etc.
 * Most menus should include a shortcut.
 
-# Dialogs
+### Dialogs
 
 * They should be as simple as possible. Smart details should be included in the decision tree behind those dialogs.
 * OK button should be disabled until necessary details are set. [#114](https://github.com/cogstat/cogstat/issues/114)
