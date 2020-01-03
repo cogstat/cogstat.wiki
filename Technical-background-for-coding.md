@@ -36,7 +36,3 @@ When adding new functions it should include:
 * GUI for the function if relevant
 * Unit tests for the function
 * Documentation for the wiki and for the Jupyter notebook
-
-## More information
-* [Considerations for the GUI](Considerations-for-the-GUI)
-* [Localization notes for coders](Localization-notes-for-coders)
