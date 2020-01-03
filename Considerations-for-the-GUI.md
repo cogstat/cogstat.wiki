@@ -11,8 +11,11 @@ Beyond menus most commands are available with shortcuts and on a toolbar.
 # Dialogs
 
 * They should be as simple as possible. Smart details should be included in the decision tree behind those dialogs.
-* When relevant, source variable list should be on the left side, and selected variables for the analysis should be on the right side.
-* Variables chosen for an analysis should be removed from the source list.
-* OK button should be disabled until necessary details are set. #114
+* OK button should be disabled until necessary details are set. [#114](https://github.com/cogstat/cogstat/issues/114)
+* Variable selection
+  * When relevant, source variable list should be on the left side, and selected variables for the analysis should be on the right side.
+  * Variables chosen for an analysis should be removed from the source list.
+  * When a variable is not chosen anymore, it should be sent back to the source list to its original position
+  * TBD When the target list includes some information the source should be matched with (as in variable comparison with multiple factors), where do the chosen source items land? What happens with the chosen variables when the factor number and/or factor level numbers change?
 
 See also the [GUI related issues](https://github.com/cogstat/cogstat/issues?q=is%3Aissue+is%3Aopen+label%3AGUI).
