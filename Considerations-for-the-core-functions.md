@@ -1,3 +1,9 @@
+### Main analysis pipelines
+
+The analysis pipelines are methods for the CogStatData objects.
+
+The returned results is a list of items, that can be displayed as an html document. (Note that the qt based GUI may not display all html details.) (The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72))
+
 ### Variable names
 
 * (This is the aim, but not the current case.) Variable names should be the strings one want to see in the results. This might include non-letter characters, non-Latin letters, practically anything.
