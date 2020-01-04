@@ -1,5 +1,6 @@
 ## Statistical and methodological documentation
 
+* [How to contribute?](Contribute-to-the-Statistical-documentation)
 * General topics
   * [Automatic analysis pipeline](Automatic-analysis-pipeline)
     * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
@@ -15,14 +16,13 @@
   * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
   * [Other specific considerations](Other-specific-considerations)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
-* [How to contribute?](Contribute-to-the-Statistical-documentation)
 
 ## Documentation for developers
 
+* [How to contribute?](Contribute-as-developer)
 * [Translate CogStat](Translation)
 * Coding
   * [Technical background](Technical-background-for-coding)
   * [Considerations for the core functions](Considerations-for-the-core-functions)
   * [Considerations for the GUI](Considerations-for-the-GUI)
   * [Localization notes](Localization-notes-for-coders)
-* [How to contribute?](Contribute-as-developer)
