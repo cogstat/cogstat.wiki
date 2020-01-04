@@ -7,3 +7,6 @@ Some analysis might be slow to run (bootstrapping, some of the diffusion analyse
 * Because CogStat offers a fast way to check many aspects of the data, the "fast preliminary" option could be the default option.
 * When running the fast preliminary version, the output always should warn the user that "This is a fast preliminary calculation. Use the Precise option for calculating the to be published results."
 
+### Present the results of suboptimal procedures
+
+Usually for the CogStat pipeline best practice solutions are preferred. However, in some cases it might make sense to use less ideal solutions, when those solutions are widespread and can help readers to compare the actual results with former findings. In those cases the output should warn the user that these suboptimal solutions should be used only for comparing the present result with former results.
