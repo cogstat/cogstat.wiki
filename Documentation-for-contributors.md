@@ -1,6 +1,6 @@
 ## Statistical and methodological documentation
 
-* [How to contribute?](Contribute-to-the-Statistical-documentation)
+* [How to contribute?](Contribute-to-the-methods-applied-in-CogStat)
 * General topics
   * [Automatic analysis pipeline](Automatic-analysis-pipeline)
     * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
