@@ -6,6 +6,7 @@
     * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
   * [How to compile the results?](How-to-compile-the-results%3F)
     * [How to create figures?](How-to-create-figures%3F)
+  * [Other general considerations](Other-general-considerations)
 * Specific topics
   * [Testing normality](Testing-normality)
   * [Displaying individual data](Displaying-individual-data)
