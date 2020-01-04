@@ -14,8 +14,6 @@ Find some more (technical) information about these parts in the [development doc
 
 # Axes of the charts
 
-Mostly new in v1.6 and in v1.7.
-
 In CogStat in most cases the [axes style](Displaying-ordinal-and-nominal-data) reflects the measurement level of that variable:
 
 * For interval variables the axes are solid.
