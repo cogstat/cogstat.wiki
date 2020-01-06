@@ -45,6 +45,7 @@ Further notable features
     * You might apply some hypothesis test or other analyses you haven't been aware of before.
 * CogStat is a **platform to find consensus about the recommended data analysis pipeline**.
     * Developers and contributors of CogStat can suggest a consensus about the appropriate tests and their use when multiple solutions are available.
+    * Methodological and statistical **innovations may spread much faster**.
     * It helps to overcome the [replication crisis](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing).
 
 Cool? [Download and install CogStat.](Installation)
