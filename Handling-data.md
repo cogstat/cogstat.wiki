@@ -1,11 +1,17 @@
-CogStat is designed not to edit data, but only to run the statistical analysis.
+In CogStat variables have two key properties that have to be set: their names and their measurement levels.
+
+**Technical constrains of names.** Only English letters, numbers and underscore characters are supported at the moment in variable names and in values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid those other characters in your data, because in some cases CogStat may not be able to run the analysis.
+
+**Measurement levels** Like in any other statistical software, variables can be nominal, ordinal and interval. (If you have ratio data, then handle it as an interval variable.)
+
+In CogStat it is essential to set the measurement levels, because automatic data processing heavily relies on that information to decide what analyses to run.
+
+CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
+
+**Storing and manipulating your data.** CogStat is designed not to edit data, but only to run the statistical analysis.
 
 * We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
 * Also, you can use a **statistical package** to manipulate your data and store it in **SPSS .sav** file format.
-
-Only English letters, numbers and underscore characters are supported at the moment in variable names and in values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid those other characters in your data, because in some cases CogStat may not be able to run the analysis.
-
-CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
 
 # Store your data in SPSS .sav file
 (New in v1.7)
