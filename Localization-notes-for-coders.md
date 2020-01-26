@@ -9,11 +9,17 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
 * TBD Which string formatting to use? It should be easily understood by the localizers.
 
 ### Adding a new language to CogStat
-* Create the new [language code](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) directory in locale directory
-* Extend the language list for Preferences dialog in cogstat_dialogs.py
-* Extend the changelog with the language and the translator
-* Add the language and the translator to https://github.com/cogstat/cogstat/wiki/Translation#translators
-* Add the new language to the Windows installer
+* poeditor
+  * Add the language to poeditor
+  * After the .po and .mo files are in the code (see below), connect poeditor and github files
+* In the code
+  * Create the new [language code](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) directory in locale directory, add the .po and .mo files from poeditor export
+  * Extend the language list for Preferences dialog in cogstat_dialogs.py
+  * Extend the changelog with the language and the translator
+* Other places
+  * Add the language and the translator to https://github.com/cogstat/cogstat/wiki/Translation#translators
+  * Add the language to the download form
+  * Add the new language to the Windows installer
 
 ***
 
