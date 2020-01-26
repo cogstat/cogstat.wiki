@@ -21,6 +21,14 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
   * Add the language to the download form
   * Add the new language to the Windows installer
 
+### Updating the localizations
+* Updating the pot for the translators
+  * Run generate_pot in the locale directory which refreshes the cogstat.pot file
+  * Project Import, choose the pot file
+     * If some strings are not used anymore, they can be selected to be removed (the ones that have changed only slightly could stay until the next release to help the translators to see the previous translations)
+* Sync translations from POEditor to GitHub
+  * Project Settings > GitHub, choose the languages to export, Export to GitHub
+
 ***
 
 ### Note for POEditor administrators
