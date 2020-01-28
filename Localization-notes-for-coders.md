@@ -19,7 +19,7 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
 * Other places
   * Add the language and the translator to https://github.com/cogstat/cogstat/wiki/Translation#translators
   * Add the language to the download form
-  * Add the new language to the Windows installer
+  * Add the new language to the Windows installer (.iss file and InnoSetup language files)
 
 ### Updating the localizations
 * Updating the pot for the translators
