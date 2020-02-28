@@ -10,7 +10,6 @@ The following values and graphs will be displayed (see also the [common elements
 * Raw data on a [dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics))
 
 ## Sample properties
-Extended and reorganized in v1.7
 
 |For interval data|For ordinal data|For nominal data
 |-----|------|-----
