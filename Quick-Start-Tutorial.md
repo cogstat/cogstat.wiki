@@ -5,7 +5,7 @@ For Windows installation is the usual simple procedure: [download the installati
 For Linux and Mac installation see [this description](Installation#install-cogstat-on-linux).
 
 # [Prepare your data](Handling-data)
-**Use some sample data.** If this is the first time you run CogStat and you want to test it quickly, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open data file...` menu, choose the sample_data folder from the installation folder, and choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
+**Use some sample data.** If this is the first time you run CogStat and you want to test it quickly, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open demo data file...` menu, choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
 
 **Prepare your data.** Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either SPSS (or the free SPSS clone, [PSPP](https://www.gnu.org/software/pspp/)) or spreadsheet software (such as Excel, Google Spreadsheet or [LibreOffice Calc](https://www.libreoffice.org/)) to store your data. 
 
