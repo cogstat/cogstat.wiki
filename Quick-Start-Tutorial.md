@@ -5,9 +5,9 @@ For Windows installation is the usual simple procedure: [download the installati
 For Linux and Mac installation see [this description](Installation#install-cogstat-on-linux).
 
 # [Prepare your data](Handling-data)
-**Use some sample data.** If this is the first time you run CogStat and you want to test it quickly, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open demo data file...` menu, choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
+**Use some sample data.** If you want to test CogStat quickly without using your own data, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open demo data file...` menu, choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
 
-**Prepare your data.** Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either SPSS (or the free SPSS clone, [PSPP](https://www.gnu.org/software/pspp/)) or spreadsheet software (such as Excel, Google Spreadsheet or [LibreOffice Calc](https://www.libreoffice.org/)) to store your data. 
+**Prepare your data.** If you want to use your own data, make sure first that your data file is in the appropriate format for CogStat. Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either SPSS (or the free SPSS clone, [PSPP](https://www.gnu.org/software/pspp/)) or spreadsheet software (such as Excel, Google Spreadsheet or [LibreOffice Calc](https://www.libreoffice.org/)) to store your data. 
 
 **Option 1: Use SPSS to store your data.** It is important that you should set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorrectly. After saving your data in SPSS, to open the data, simply use the `Data > Open data file...` menu or drag and drop the file to the CogStat window.
 
