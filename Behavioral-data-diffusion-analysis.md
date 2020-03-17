@@ -1,3 +1,5 @@
+New in version 2.0.
+
 ## What are diffusion models?
 
 Diffusion models of behavioral data suppose that evidence is accumulated within a trial until a specific threshold is reached, and the response is chosen. Diffusion models suppose several parameters in the background influencing the responses, and these parameters can be recovered with the diffusion analysis.
