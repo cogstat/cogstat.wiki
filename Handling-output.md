@@ -3,12 +3,22 @@ When relevant, CogStat displays the results in [APA style](APA-style).
 ## Delete output
 `Results > Clear results` deletes the content of the output.
 
+## Find text 
+New in version 2.0.
+
+`Results > Find text` finds the next or previous occurrences of the text relative to the current cursor position.
+
 ## Change text size
-(New in v1.8) `Results > Increase text size` and `Results > Decrease text size` will modify the text size.
+`Results > Increase text size` and `Results > Decrease text size` will modify the text size.
 
 Alternatively, hold down the `Ctrl` key and roll the mouse wheel to change the text size of the output.
 
 Note that the size of the plots will not be changed.
+
+## Edit text
+New in version 1.9.
+
+Enable `Results > Text is editable`, and modify the text to add comments to the results.
 
 ## Save output
 The output can be saved as pdf files.
