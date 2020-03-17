@@ -16,6 +16,7 @@
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Pivot table](Pivot-table)
+    * [Behavioral data diffusion analysis](Behavioral-data-diffusion-analysis)
     * [Compare repeated measures variables](Compare-repeated-measures-variables)
     * [Compare groups](Compare-groups)
 * [Handling output](Handling-output)
