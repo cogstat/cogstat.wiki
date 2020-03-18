@@ -4,14 +4,18 @@ For most analysis preferably the following components should be compiled ([issue
 * Name of the analysis
     * The variables involved in the analysis
 * Raw data ([issue #62](https://github.com/cogstat/cogstat/issues/62))
+    * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
+    * (Display the group levels alphabetically)
     * Number of valid and missing cases
     * Graphically display raw data without any additional information
 * Sample properties
+    * (See the order related viewpoints in the Raw data section)
     * Descriptives numerically
         * Add standardized effect sizes here
     * Graph displaying the descriptives
         * Add raw data - Graph with individual data
 * Population properties
+    * (See the order related viewpoints in the Raw data section)
     * Point and interval estimations (confidence interval or credible interval,  [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
         * Display them in a table: point and interval estimations are the columns, and parameters are the rows.
         * Add standardized effect sizes here
