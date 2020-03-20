@@ -22,7 +22,7 @@ For most analysis preferably the following components should be compiled ([issue
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
-        * Power analysis: what is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
+        * Sensitivity power analysis: what is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
         * Use the following steps:
             * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
             * Second, specify what test will be used, or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
