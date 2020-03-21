@@ -1,4 +1,4 @@
-CogStat supports the following hypothesis tests (tests in parenthesis are listed in several categories):
+Currently CogStat supports the following hypothesis tests (tests in parenthesis are listed in several categories):
 
 [Explore variable](Explore-variable):
 1. Shapiro-Wilk test
