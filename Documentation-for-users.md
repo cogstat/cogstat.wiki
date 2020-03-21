@@ -10,6 +10,7 @@
 * [Handling data](Handling-data)
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
+        * Power analysis[Power-analysis]
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Pivot table](Pivot-table)
