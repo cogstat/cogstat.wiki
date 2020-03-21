@@ -5,6 +5,8 @@ From the `Analysis` menu choose `Compare repeated measures variables`, and choos
 * Only the cases where all variables are available are used.
 * Variables to be compared have to have the same measurement levels.
 
+(New in version 2.0) In the `Options...` dialog the minimum and maximum of the y axis can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges which would make the comparison of the charts more difficult.
+
 The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
