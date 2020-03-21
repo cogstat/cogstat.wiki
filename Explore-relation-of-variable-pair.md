@@ -3,6 +3,8 @@ Choose the `Analysis > Explore relation of variable pair` manu, and choose the v
 * If you choose more than two variables, all possible pairs will be explored.
 * If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
 
+(New in version 2.0) In the `Options...` dialog the minimum and maximum of the x and y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges which would make the comparison of the charts more difficult.
+
 The following values and graphs will be displayed (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
