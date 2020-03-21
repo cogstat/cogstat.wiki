@@ -4,8 +4,8 @@ CogStat supports **sensitivity power analysis**. In a sensitivity power analysis
 
 Sensitivity power analysis is available for the following hypothesis tests (see also [here](https://github.com/cogstat/cogstat/issues/120#issuecomment-602016775)):
 
-- One-sample t-test
-- Chi-squared test
-- Paired t-test
-- Two-sample t-test
-- One-way ANOVA
+- One-sample t-test (effect size in d)
+- Chi-squared test (effect size in w ([see the description of Phi φ for the w index](http://www.real-statistics.com/chi-square-and-f-distributions/effect-size-chi-square/)))
+- Paired t-test (effect size in d)
+- Two-sample t-test (effect size in d)
+- One-way ANOVA (effect size in f)
