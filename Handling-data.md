@@ -56,13 +56,14 @@ rs|	2|	99
 There are two possibilities to import your data to CogStat:
 * Data can be imported with clipboard: copy the data in the spreadsheet program and paste it in CogStat.
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
+    * Make sure that in your spreadsheet software [the decimal separator](https://en.wikipedia.org/wiki/Decimal_separator#/media/File:DecimalSeparator.svg) is set to dot to be in line with the CogStat settings.
 * Or you can save your spreadsheet data as .csv file, and open it in CogStat. (See below how to save your data as csv file.)
     * CogStat can open files with `.txt`, `.log`, `.csv` or `.tsv` extensions.
     * Note that this is not a usual csv file that other statistical software packages use for export. Usual csv files include the variable names and the data, while the CogStat csv file also includes the measurement levels. So although a statistical package can export the data to csv files, the software also can store the measurement level, but it cannot export the measurement level information to the csv file. So it is not recommended to use statistical software for this purpose (unless SPSS .sav format can be used).
 
 ### How to save spreadsheets as csv files?
 
-In the csv file the cells should be separated by tabs, and the decimal sign is dot.
+In the csv file the cells should be separated by tabs, and the [decimal separator](https://en.wikipedia.org/wiki/Decimal_separator#/media/File:DecimalSeparator.svg) is dot.
 
 * In [LibreOffice Calc](https://help.libreoffice.org/Calc/Importing_and_Exporting_CSV_Files)
     * File > Save as...
