@@ -13,6 +13,7 @@
 * [Handling data](Handling-data)
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
+        * [Standardized effect sizes](Standardized-effect-sizes)
         * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
     * [Explore variable](Explore-variable)
