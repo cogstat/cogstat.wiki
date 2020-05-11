@@ -9,7 +9,7 @@ In most analyses the results are divided into three sections:
 
 * **Population properties.** Be aware that these results are always speculations, because no one really knows what population your sample comes from. These are just some reasonable guesses. You'll find the population parameters here both numerically and graphically, and the [hypothesis tests](Hypothesis-tests).
     * Strictly speaking, these are [inferential statistics](https://en.wikipedia.org/wiki/Statistical_inference), and in very rare cases, when you measure the whole population, these results could be just ignored.
-    * (Coming in a later version) In some cases before a hypothesis test is run, [sensitivity power analysis](Power-analysis) is given.
+    * (New in version 2.0) In some cases before a hypothesis test is run, [sensitivity power analysis](Power-analysis) is given.
 
 Find some more (technical) information about these parts in the [development documentation](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F#results-to-compile).
 
