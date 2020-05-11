@@ -14,6 +14,7 @@
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
         * [Hypothesis tests](Hypothesis-tests)
+        * [Power analysis](Power-analysis)
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Pivot table](Pivot-table)
