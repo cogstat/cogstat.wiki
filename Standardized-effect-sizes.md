@@ -1,3 +1,5 @@
+(Extended calculations and improved output in version 2.0.)
+
 CogStat calculates various standardized effect sizes.
 
 * The effect sizes are differentiated as sample effect sizes and population effect size estimations. (This distinction is not obvious in many textbooks or methodological works.)
