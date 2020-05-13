@@ -6,29 +6,25 @@ From the `Analysis` menu choose `Explore variable`, and choose the variable(s) y
 The following values and graphs will be displayed (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
-* Number of valid and missing cases
-* Raw data on a [dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics))
+
+|Results|For interval data|For ordinal data|For nominal data
+|-----|-----|------|-----
+|Sample size|Number of valid and missing cases | Number of valid and missing cases | Number of valid and missing cases
+|Raw data|[Dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics))
 
 ## Sample properties
 
-|For interval data|For ordinal data|For nominal data
-|-----|------|-----
-|Frequencies<br>Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)<br>* Cumulative frequency<br>* Cumulative relative frequency|Frequencies<br>Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)<br>* Cumulative frequency<br>* Cumulative relative frequency|Frequencies<br>Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)
-|Descriptive statistics:<br>Mean<br>[Standard deviation](Differences-in-calculations-between-CogStat-and-other-programs#standard-deviation-of-the-sample)<br>[Skewness](https://en.wikipedia.org/wiki/Skewness)<br>[Kurtosis](https://en.wikipedia.org/wiki/Kurtosis)<br>[Range](https://en.wikipedia.org/wiki/Range_(statistics))<br>Maximum<br>[Upper quartile](https://en.wikipedia.org/wiki/Quartile)<br>[Median](https://en.wikipedia.org/wiki/Median)<br>Lower quartile<br>Minimum|Descriptive statistics:<br>Maximum<br>[Upper quartile](https://en.wikipedia.org/wiki/Quartile)<br>[Median](https://en.wikipedia.org/wiki/Median)<br>Lower quartile<br>Minimum|Descriptive statistics:<br>(New in version 2.0) [Variation ratio](https://en.wikipedia.org/wiki/Variation_ratio)
-Combined graph of histogram, individual data on x axes and [box plot](Box-plots)|Combined graph of histogram, individual data on x axes and [box plot](Box-plots) of [the order of the values](Displaying-ordinal-and-nominal-data)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
+|Results|For interval data|For ordinal data|For nominal data
+|-----|-----|------|-----
+|Frequencies|Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)<br>* Cumulative frequency<br>* Cumulative relative frequency|Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)<br>* Cumulative frequency<br>* Cumulative relative frequency|Table of all values in the variable with the following details:<br>* Value<br>* Frequency<br>* Relative frequency (percentage of that value of all cases)
+|Descriptive statistics|Mean<br>[Standard deviation](Differences-in-calculations-between-CogStat-and-other-programs#standard-deviation-of-the-sample)<br>[Skewness](https://en.wikipedia.org/wiki/Skewness)<br>[Kurtosis](https://en.wikipedia.org/wiki/Kurtosis)<br>[Range](https://en.wikipedia.org/wiki/Range_(statistics))<br>Maximum<br>[Upper quartile](https://en.wikipedia.org/wiki/Quartile)<br>[Median](https://en.wikipedia.org/wiki/Median)<br>Lower quartile<br>Minimum|Maximum<br>[Upper quartile](https://en.wikipedia.org/wiki/Quartile)<br>[Median](https://en.wikipedia.org/wiki/Median)<br>Lower quartile<br>Minimum|[Variation ratio](https://en.wikipedia.org/wiki/Variation_ratio) (new in v2.0)
+|Graphs of the data |Combined graph of histogram, individual data on x axes and [box plot](Box-plots)|Combined graph of histogram, individual data on x axes and [box plot](Box-plots) of [the order of the values](Displaying-ordinal-and-nominal-data)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
 
 ## Population properties
-### Normality
-Only for interval variables.
-* [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)
-* Histogram with normal distribution (normal distribution has the same average and standard deviation as the data)
-* [Q-Q plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot)
 
-### Testing [central tendency](https://en.wikipedia.org/wiki/Central_tendency)
-Only for interval and ordinal variables.
-
-For normal interval data|For ordinal data and for non-normal interval data
------|------
-[One-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test)|[Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)
-Mean and confidence interval|Median
-Graph with mean and confidence interval|Graph with median
+|Results|For interval data|For ordinal data|For nominal data
+|-----|-----|------|-----
+|Normality|* [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)<br>* Histogram with normal distribution (normal distribution has the same average and standard deviation as the data)<br>* [Q-Q plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot) |(Only for interval variables)|(Only for interval variables)
+|Parameter estimation|* Mean and its confidence interval<br>* Standard deviation<br>* Median for non-normal variable|Median
+|Graphs of the population parameters|Graph with mean and confidence interval or median for non-normal variable|Graph with median
+|[Hypothesis test](Hypothesis-tests) and [sensitivity power analyses](Power-analysis)|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)), [one-sample t-test](https://en.wikipedia.org/wiki/Student%27s_t-test#One-sample_t-test), otherwise [Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)<br>For one-sample t-test sensitivity power analysis (new in v2.0)|[Wilcoxon signed-rank test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|
