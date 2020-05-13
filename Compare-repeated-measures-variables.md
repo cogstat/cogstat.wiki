@@ -21,7 +21,7 @@ For individual data plots [values of a single case are connected](Displaying-ind
 
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
-|Descriptive data|Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Descriptive statistics:<br>[Variation ratio](https://en.wikipedia.org/wiki/Variation_ratio) (New in version 2.0), [Contingency table](https://en.wikipedia.org/wiki/Contingency_table)
+|Descriptive data|Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Descriptive statistics:<br>[Variation ratio](https://en.wikipedia.org/wiki/Variation_ratio) (new in v2.0), [Contingency table](https://en.wikipedia.org/wiki/Contingency_table) (case count), Contingency table (percentage) (new in v2.0 )
 |[Standardized effect size](Standardized-effect-sizes)|For two groups Cohen's d and Eta-squared (new in v2.0)
 |Graphs of the data|[Box plot](Box-plots) with individual data|[Box plot](Box-plots) with individual data |
 
@@ -31,7 +31,7 @@ For individual data plots [values of a single case are connected](Displaying-ind
 
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
-|Population parameters numerically|Mean with 95% CI| |
+|Population parameters numerically|Mean with 95% CI|Median and its confidence interval (new in v2.0)|Contingency table (confidence interval) (new in v2.0)
 |[Standardized effect size](Standardized-effect-sizes)|For two groups Hedges' g and its confidence interval (new in v2.0)
 |Graphs of the population parameters|Graph with mean and 95% CI of the mean| | 
 |[Hypothesis test](Hypothesis-tests) for two variables and (new in v2.0) [sensitivity power analyses](Power-analysis)|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [paired t-test](https://en.wikipedia.org/wiki/Student%27s_t-test)<br><br>Otherwise [paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)<br><br>For paired t-test [sensitivity power analyses](Power-analysis) (new in v2.0)|[Paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|If the variables are dichotomous, then [McNemar's test](https://en.wikipedia.org/wiki/McNemar%27s_test)<br><br>Otherwise no test is provided by CogStat
