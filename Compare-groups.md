@@ -29,5 +29,5 @@ Hypothesis test for more than two groups|If the data are normal (measured with [
 Hypothesis test for two grouping variables|[Two-way ANOVA](https://en.wikipedia.org/wiki/Two-way_analysis_of_variance)||
 
 ## Limitations
-* CogStat only supports one- and two-way comparisons at the moment.
+* CogStat version 1.9 only supports one- and two-way comparisons at the moment. (This is resolved in version 2.0)
 * No post hoc tests for two-way ANOVA yet.
