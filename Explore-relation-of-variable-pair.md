@@ -30,6 +30,6 @@ On scatter plots the size of a dot is proportional with the number of cases with
 |-----|-----|------|-----
 |Population parameters| | |Contingency table (confidence interval) (new in v2.0)
 |[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V) (moved away from here in v2.0)
-|[Hypothesis test](Hypothesis-tests) and [sensitivity power analyses](Power-analysis)|p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and (new in v2.0) sensitivity power analyses
+|[Hypothesis test](Hypothesis-tests) and (new in v2.0) [sensitivity power analyses](Power-analysis)|p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and (new in v2.0) [sensitivity power analyses](Power-analysis)
 
 
