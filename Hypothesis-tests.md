@@ -1,11 +1,11 @@
 Currently CogStat supports the following hypothesis tests (tests in parenthesis are listed in several categories):
 
-[Explore variable](Explore-variable):
+[Explore a variable](Explore-variable):
 1. Shapiro-Wilk test
 1. One-sample t-test
 1. Wilcoxon signed-rank test
 
-[Explore relation of variable pair](Explore-relation-of-variable-pair):
+[Explore relation of a variable pair](Explore-relation-of-variable-pair):
 1. Pearson correlation hypothesis test
 1. Spearman correlation hypothesis test
 1. Chi-squared test
