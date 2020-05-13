@@ -1,15 +1,21 @@
 # Raw data, sample properties and population properties
 
-In most analyses the results are divided into three sections:
+In most analyses the results are divided into three main sections and further subsections:
 
-* **Raw data.** This part displays the individual values without any further information. This is useful to get an impression of your data without any statistical aid, and check if the data have some [unexpected properties](Displaying-individual-data) (e.g., unexpected distribution, outliers, etc.). Also, you'll find the number of valid cases here.
+1. **Raw data.** 
+    1. You'll find the number of valid and missing cases here.
+    2. This part displays the individual values without any further information. This is useful to get an impression of your data without any statistical aid, and check if the data have some [unexpected properties](Displaying-individual-data) (e.g., unexpected distribution, outliers, etc.).
 
-* **Sample properties.** Some summary statistics of your data both in numerical and in graphical forms. You'll find [effect sizes](Standardized-effect-sizes) here, too.
-    * Strictly speaking, these are [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics), and in very rare cases, when you measure the whole population, these results show the population properties as well.
-
-* **Population properties.** Be aware that these results are always speculations, because no one really knows what population your sample comes from. These are just some reasonable guesses. You'll find the population parameters here (including [effect sizes](Standardized-effect-sizes)) both numerically and graphically, and the [hypothesis tests](Hypothesis-tests).
-    * Strictly speaking, these are [inferential statistics](https://en.wikipedia.org/wiki/Statistical_inference), and in very rare cases, when you measure the whole population, these results could be just ignored.
-    * (New in version 2.0) In some cases before a hypothesis test is run, [sensitivity power analysis](Power-analysis) is given.
+2. **Sample properties.** Strictly speaking, these are [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics), and in very rare cases, when you measure the whole population, these results show the population properties as well.
+    1. Summary statistics of your data in numerical forms.
+    2. You'll find [effect sizes](Standardized-effect-sizes) here.
+    3. Summary statistics of your data in graphical form.
+3. **Population properties.** Be aware that these results are always speculations, because no one really knows what population your sample comes from. These are just some reasonable guesses. Strictly speaking, these are [inferential statistics](https://en.wikipedia.org/wiki/Statistical_inference), and in very rare cases, when you measure the whole population, these results could be just ignored.
+    1. You'll find the population parameters here (point and interval estimations) in numerical form.
+    2. Point and interval estimation of [standardized effect sizes](Standardized-effect-sizes)).
+    3. Population parameters in graphical form.
+    4. [Hypothesis tests](Hypothesis-tests) with automatic assumption checks.
+    5. (New in version 2.0) In some cases before a hypothesis test is run, [sensitivity power analysis](Power-analysis) is given.
 
 Find some more (technical) information about these parts in the [development documentation](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F#results-to-compile).
 
