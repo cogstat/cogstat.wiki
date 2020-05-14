@@ -16,13 +16,15 @@
 
 * Core analysis functions
   * cogstat.py - main module, handles the data and compiles the relevant results
-  * cogstat_stat.py - creates graphs and strings of the statistical analysis
+  * cogstat_stat.py - creates result strings of the statistical analysis
+  * cogstat_chart.py - creates graphs
   * cogstat_hyp_test.py - creates strings for the hypothesis tests and the power analyses
   * cogstat_stat_num.py - statistical functions that are not available in other Python modules
 * GUI
   * cogstat_gui.py - well, the GUI, except the dialogs
   * cogstat_dialogs.py - dialog handling for the GUI
 * Other
+  * cogstat_config.py - various settings
   * cogstat_util.py - various functions used in several modules
   * test/test_stat.py - tests for the statistical functions
 
