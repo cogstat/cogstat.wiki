@@ -8,7 +8,6 @@ Note that the language of the dialogs are not localized yet ([#8](https://github
 If you want to use a language that not available yet, or if you want to improve the current version of your chosen language, join us to [translate CogStat](https://github.com/cogstat/cogstat/wiki/Translation).
 
 ## Chart theme
-**New in version 1.8**
 
 Set the style of your charts, press OK, then restart CogStat to use the new theme.
 
