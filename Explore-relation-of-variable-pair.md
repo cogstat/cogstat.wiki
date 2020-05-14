@@ -19,7 +19,7 @@ On scatter plots the size of a dot is proportional with the number of cases with
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
 |Descriptive data|Equation of the linear regression line| |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table) (case count)<br>Contingency table (percentage) (new in v2.0 )
-|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V) (moved here in v2.0)
+|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
 |Graphs of the data|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line| |
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
@@ -28,8 +28,8 @@ On scatter plots the size of a dot is proportional with the number of cases with
 
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
-|Population parameters| | |Contingency table (confidence interval) (new in v2.0)
-|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V) (moved away from here in v2.0)
+|Population parameters| | |Contingency table (confidence interval, multinomial proportions with Goodman method) (new in v2.0)
+|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|
 |[Hypothesis test](Hypothesis-tests) and (new in v2.0) [sensitivity power analyses](Power-analysis)|p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and (new in v2.0) [sensitivity power analyses](Power-analysis)
 
 
