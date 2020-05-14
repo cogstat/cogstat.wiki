@@ -5,7 +5,7 @@
 
 ## Python packages used by CogStat
 * pandas - handling the data
-* statsmodels - for most of the statistical calculations
+* statsmodels, pingouin - for most of the statistical calculations
 * numpy, scipy.stats - for some other statistical calculations
 * rpy - for R-Python connection
 * matplotlib - for most of the graphs
