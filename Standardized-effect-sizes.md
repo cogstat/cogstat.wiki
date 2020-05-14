@@ -6,3 +6,22 @@ CogStat calculates various standardized effect sizes.
 * For a single effect there might be several effect sizes, because they might reflect different aspects of the effect.
 * When appropriate, confidence intervals of the population estimations are also provided.
 * Most importantly, you might use these effect sizes to describe the effect you investigate, but these effect sizes are also useful in evaluating the [power of the hypothesis tests](Poser-analyses).
+
+
+***
+
+[Explore relation of a variable pair](Explore-relation-of-variable-pair):
+* [Pearson correlation coefficient](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient)
+* [Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)
+* [Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
+
+[Compare repeated measures variables](Compare-repeated-measures-variables):
+* Cohen's d
+* Eta-squared
+* Hedges' g
+
+[Compare groups](Compare-groups):
+* Cohen's d
+* Eta-squared
+* Hedges' g
+* [Omega squared](https://en.wikipedia.org/wiki/Effect_size#Omega-squared_(%CF%892))
