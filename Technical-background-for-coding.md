@@ -15,9 +15,9 @@
 ## Main modules of CogStat
 
 * Core analysis functions
-  * cogstat.py - main module, handles the data and chooses the relevant results
+  * cogstat.py - main module, handles the data and compiles the relevant results
   * cogstat_stat.py - creates graphs and strings of the statistical analysis
-  * cogstat_hyp_test.py - creates strings for the hypothesis tests
+  * cogstat_hyp_test.py - creates strings for the hypothesis tests and power analyses
   * cogstat_stat_num.py - statistical functions that are not available in other Python modules
 * GUI
   * cogstat_gui.py - well, the GUI, except the dialogs
