@@ -5,7 +5,8 @@ CogStat calculates various standardized effect sizes.
 * The effect sizes are differentiated as sample effect sizes and population effect size estimations. (This distinction is not obvious in many textbooks or methodological works.)
 * For a single effect there might be several effect sizes, because they might reflect different aspects of the effect.
 * When appropriate, confidence intervals of the population estimations are also provided.
-* Most importantly, you might use these effect sizes to describe the effect you investigate, but these effect sizes are also useful in evaluating the [power of the hypothesis tests](Poser-analyses).
+* You might mainly use these effect sizes to describe the effect you investigate, but these effect sizes are also useful in evaluating the [power of the hypothesis tests](Poser-analyses).
+* Only standardized effect sizes are calculated, but not unstandardized effect sizes, because usually the latter ones can be calculated easily (e.g., the difference of the group means).
 
 
 ***
@@ -25,3 +26,4 @@ CogStat calculates various standardized effect sizes.
 * Eta-squared
 * Hedges' g
 * [Omega squared](https://en.wikipedia.org/wiki/Effect_size#Omega-squared_(%CF%892))
+* [Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
