@@ -8,7 +8,7 @@ In most analyses the results are divided into three main sections and further su
 
 2. **Sample properties.** Strictly speaking, these are [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics), and in very rare cases, when you measure the whole population, these results show the population properties as well.
     1. **Summary statistics** of your data in numerical forms.
-    2. You'll find **[effect sizes](Standardized-effect-sizes)** here.
+    2. You'll find **[standardized effect sizes](Standardized-effect-sizes)** here.
     3. Summary statistics of your data in **graphical form**.
 3. **Population properties.** Be aware that these results are always speculations, because no one really knows what population your sample comes from. These are just some reasonable guesses. Strictly speaking, these are [inferential statistics](https://en.wikipedia.org/wiki/Statistical_inference), and in very rare cases, when you measure the whole population, these results could be just ignored.
     1. You'll find the **population parameters** here (point and interval estimations) in numerical form.
