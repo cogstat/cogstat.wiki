@@ -28,7 +28,7 @@
 
 Some additional details are partly available in the code comments and docs.
 
-Many part of the code needs refactoring, partly because in former phases of the development the technical solutions changed a lot.
+Many part of the code needs refactoring, partly because in former phases of the development the technical and the conceptual/statistical solutions changed a lot.
 
 ## Adding new functions
 
