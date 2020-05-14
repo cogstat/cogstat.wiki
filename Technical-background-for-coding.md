@@ -3,14 +3,12 @@
     * Python is used, because it is a free, high level, general language, that is becoming more popular among scientist and also its statistical modules are improving
     * When appropriate function is not available in Python, R is used occasionally (at this point, all R parts have been removed, but in future versions we're ready to include them again if a required procedure is not available in Python, and if we don't want to implement it)
 
-## Python packages used by CogStat
+## Main Python packages used by CogStat
 * pandas - handling the data
-* statsmodels, pingouin - for most of the statistical calculations
-* numpy, scipy.stats - for some other statistical calculations
-* rpy - for R-Python connection
+* statsmodels - for most of the statistical calculations
+* numpy, scipy.stats, pingouin - for some other statistical calculations
 * matplotlib - for most of the graphs
 * PyQT (qt5) - for the GUI
-* python-bidi - for RTL languages displaying matplotlib labels
 
 ## Main modules of CogStat
 
