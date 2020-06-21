@@ -17,7 +17,7 @@ There are other software packages with advanced features that can recover diffus
 ### How are the parameters recovered?
 Based on the reaction time and error data, drift rate, threshold and nondecision time are calculated.
 
-* In CogStat, first, mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates edge correction is applied (see Wagenmakerset al (2007), p. 11).
+* In CogStat, first, mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates edge correction is applied (see Wagenmakers et al. (2007), p. 11).
 * Then, drift rate, threshold and nondecision time are calculated as described in Wagenmakers et al. (2007).
   * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value is used.
 
