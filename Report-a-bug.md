@@ -17,7 +17,7 @@ Specify the following pieces of information:
 3. What did happen? What did you expect to happen? If necessary, attach a screenshot.
 4. Specify your system by going to the `Cogstat > Diagnosis information` menu, and paste the output of the command to your bug report. Optionally delete any sensitive data from your diagnosis information (probably your path).
 
-#### 3.1. Optional technical details
+#### 3.1. Send optional technical details
 **Optional.** Send the technical error message of the software. Here's how you can do this on Windows:
 
 * Find CogStat in the Start menu, right click on it, More > Open file location.
