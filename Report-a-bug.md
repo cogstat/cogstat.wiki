@@ -16,3 +16,13 @@ Specify the following pieces of information:
     * If the bug happens only with a specific data file, attach the file to your bug report. **Ensure that the file does not contain any sensitive data (i.e., personal data of the participants)!**
 3. What did happen? What did you expect to happen? If necessary, attach a screenshot.
 4. Specify your system by going to the `Cogstat > Diagnosis information` menu, and paste the output of the command to your bug report. Optionally delete any sensitive data from your diagnosis information (probably your path).
+
+#### 3.1. Optional technical details
+**Optional.** Send the technical error message of the software. Here's how you can do this on Windows:
+
+* Find CogStat in the Start menu, right click on it, More > Open file location.
+* In the new CogStat folder, right click on CogStat x.x.x > Properties
+* In the new CogStat properties window, choose Shortcut tab, find the Target field, and you'll find something like this: "C:\Program Files (x86)\CogStat\pythonw.exe" "C:\Program Files (x86)\CogStat\run_cogstat.py"
+* Rewrite the word pythonw.exe to python.exe (i.e., remove the w at the end of the python), then click OK. Provide administrator permission by clicking on Continue in the warning window.
+* (Re)start CogStat, and a black window will also appear. In CogStat, run the analysis that works incorrectly, and from the black windowcopy the messages and include those messages in your report. Remember to remove sensitive data from the copied text.
+* After getting the error messages, with the same steps above rewrite python.exe to pythonw.exe.
