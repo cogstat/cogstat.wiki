@@ -25,5 +25,5 @@ CogStat calculates various standardized effect sizes.
 * Cohen's d
 * Eta-squared
 * Hedges' g
-* [Omega squared](https://en.wikipedia.org/wiki/Effect_size#Omega-squared_(%CF%892))
+* [Omega-squared](https://en.wikipedia.org/wiki/Effect_size#Omega-squared_(%CF%892))
 * [Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
