@@ -23,6 +23,7 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 * **Be careful!** The spaces at the beginning and end of the strings should be kept. POEditor highlights these spaces with the ␣ character.
     * In those cases, in the translated string, use the space character, not the ␣ character. POEditor will display the space in the translated string as a ␣ character, but while editing the string, it is displayed as a space character.
 * If the string starts with capital, use capital in the translation (at least if you have capital in your writing system). If the string ends with period, use period in the translation.
+* In English, when two proper nouns are used in the name of an analysis (e.g., Shapiro–Wilk), [en dash](https://www.thepunctuationguide.com/en-dash.html) (–) should be used instead of [hyphen](https://www.thepunctuationguide.com/hyphen.html) (-). See more details [here](https://github.com/cogstat/cogstat/issues/139). Check what rules your language follows.
 
 ### Statistical terminology
 It is not trivial to find the appropriate translation. Here are some ideas how to find the right solution if you are unsure about the possibilities.
