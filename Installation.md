@@ -35,7 +35,15 @@ Follow these steps to install and run CogStat on Linux:
 
 ### Install and use CogStat on Mac
 
-At the moment we don't have a simple installer for OS X. Follow these steps to install and run CogStat:
+**New! Installer for Mac (beta).**
+1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.dmg file), and install the software.
+1. After the installation, CogStat is available to run on your system.
+
+[Contact us](Contact-us), if you experienced any issue during the installation.
+
+#### Alternatively, run CogStat from source
+
+If you want to run CogStat from source, follow these steps to install and run CogStat:
 
 0. Note that these instructions may not work for older macOS versions. Most probably you need at least macOS 10.13.
 1. Install some of the required packages (you may skip this part, if you update your CogStat, and have already run this before).
@@ -55,4 +63,4 @@ At the moment we don't have a simple installer for OS X. Follow these steps to i
     * Type `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'` and hit enter.
     * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
 
-(Contact us, if you cannot complete the installation following this instruction.)
+[Contact us](Contact-us), if you cannot complete the installation following this instruction.
