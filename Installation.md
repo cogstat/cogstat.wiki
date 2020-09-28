@@ -1,4 +1,4 @@
-### Install CogStat on Windows
+### Install and use CogStat on Windows
 
 1. If you update from a previous version, uninstall the previous CogStat first (uninstall is available in the Start menu).
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.exe file), and run it.
@@ -11,25 +11,6 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 1. Download and install your favorite Python distribution (e.g. [WinPython](https://winpython.github.io/) or [Anaconda](https://www.anaconda.com/))
 2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it: `pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
 3. Now you can use [CogStat in Jupyter Notebook](Jupyter-Notebook).
-
-***
-
-### Install and use CogStat on Linux
-
-At the moment we don't have a simple installer for Linux.
-
-Follow these steps to install and run CogStat on Linux:
-1. Install some required packages (you may skip this part, if you update your CogStat, and have already run this before)
-    * On a Debian or on an Ubuntu based distribution you can use the command line:
-        * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
-        * You can also install the packages with any graphical package manager.
-        * Some of these packages might be already on your system.
-        * On other distributions the package names might differ.
-2. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
-    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
-3. Run CogStat
-    * If you want to run the GUI, run this line from the command line or from your application starter: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
-    * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
 
 ***
 
@@ -64,3 +45,22 @@ If you want to run CogStat from source, follow these steps to install and run Co
     * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
 
 [Contact us](Contact-us), if you cannot complete the installation following this instruction.
+
+***
+
+### Install and use CogStat on Linux
+
+At the moment we don't have a simple installer for Linux.
+
+Follow these steps to install and run CogStat on Linux:
+1. Install some required packages (you may skip this part, if you update your CogStat, and have already run this before)
+    * On a Debian or on an Ubuntu based distribution you can use the command line:
+        * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
+        * You can also install the packages with any graphical package manager.
+        * Some of these packages might be already on your system.
+        * On other distributions the package names might differ.
+2. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
+    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
+3. Run CogStat
+    * If you want to run the GUI, run this line from the command line or from your application starter: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`. You can create a shortcut for it, too.
+    * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
