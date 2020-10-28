@@ -1,4 +1,4 @@
-Beyond menus most commands are available with shortcuts and on a toolbar.
+Beyond the menus, most commands are available with shortcuts and on a toolbar.
 
 ### Menus
 
