@@ -4,7 +4,7 @@ Check the appropriate part(s) of the [user documentation](Documentation-for-user
 ### 2. Check if the bug was already reported
 You can search some key terms to find whether your bug was already issued in the [Issues page](https://github.com/cogstat/cogstat/issues).
 
-If you found your bug has been already reported, you might :+1: the first comment (you need a [free to register](https://github.com/join) github account to do this), denoting that the bug also affects you. More votes for the bug mean faster fix.
+If you found your bug has been already reported, you might :+1: the first comment (you need a [free-to-register](https://github.com/join) github account to do this), denoting that the bug also affects you. More votes for the bug mean faster fix.
 
 ### 3. Report the bug
 You need a [free to register](https://github.com/join) github account to report a bug.
