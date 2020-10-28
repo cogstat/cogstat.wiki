@@ -5,7 +5,7 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
 ### Localizable strings
 * If possible, it shouldn't include spaces or other non-printing characters before or after the sentence/expression.
 * TBD Comments to the localizers - maybe the POEditor system does not support it
-* TBD Concatenate strings with + (which is easier to read) or with join() (which is faster)?
+* TBD Concatenate strings with + (which is easier to read) or with join() (which is faster)? Or use f-string (which does not work with xgettext)?
 * TBD Which string formatting to use? It should be easily understood by the localizers.
 
 ### Adding a new language to CogStat
