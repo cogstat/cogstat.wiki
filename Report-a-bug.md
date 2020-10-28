@@ -15,7 +15,7 @@ Specify the following pieces of information:
 2. What steps should be followed if someone would want to replicate the bug? This is essential: if we cannot replicate your bug, it is very hard to fix it.
     * If the bug happens only with a specific data file, attach the file to your bug report. **Ensure that the file does not contain any sensitive data (i.e., personal data of the participants)!**
 3. What did happen? What did you expect to happen? If necessary, attach a screenshot.
-4. Specify your system by going to the `Cogstat > Diagnosis information` menu, and paste the output of the command to your bug report. Optionally delete any sensitive data from your diagnosis information (probably your path).
+4. Specify your system by going to the `CogStat > Diagnosis information` menu, and paste the output of the command to your bug report. Optionally delete any sensitive data from your diagnosis information (probably your path).
 
 #### 3.1. Send optional technical details
 **Optional.** Send the technical error message of the software. Here's how you can do this on Windows:
