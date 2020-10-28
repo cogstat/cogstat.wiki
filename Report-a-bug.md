@@ -7,7 +7,7 @@ You can search some key terms to find whether your bug was already issued in the
 If you found your bug has been already reported, you might :+1: the first comment (you need a [free-to-register](https://github.com/join) github account to do this), denoting that the bug also affects you. More votes for the bug mean faster fix.
 
 ### 3. Report the bug
-You need a [free to register](https://github.com/join) github account to report a bug.
+You need a [free-to-register](https://github.com/join) github account to report a bug.
 
 If the bug was not reported yet, then in the [Issues page](https://github.com/cogstat/cogstat/issues) click on the New issue button in the upper right corner.
 Specify the following pieces of information:
