@@ -1,9 +1,9 @@
 ## Results to compile
-For most analysis preferably the following components should be compiled ([issue #27](https://github.com/cogstat/cogstat/issues/27)):
+For most analysis preferably the following components should be compiled:
 
 * Name of the analysis
     * The variables involved in the analysis
-* Raw data ([issue #62](https://github.com/cogstat/cogstat/issues/62))
+* Raw data
     * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
     * (Display the group levels alphabetically)
     * Number of valid and missing cases
@@ -24,7 +24,7 @@ For most analysis preferably the following components should be compiled ([issue
         * Hypothesis test should follow interval estimations, because most probably interval estimations can be interpreted more easily
         * Sensitivity power analysis: what is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
         * Use the following steps:
-            * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms ([issue #74]( https://github.com/cogstat/cogstat/issues/74))
+            * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms
             * Second, specify what test will be used, or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
             * Third, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
             * Fourth, if assumption check was applied, summarize the assumptions and print the test name.
