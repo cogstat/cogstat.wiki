@@ -2,7 +2,7 @@
 
 The analysis pipelines are methods for the CogStatData objects.
 
-The returned results is a list of items, that can be displayed as an html document. (Note that the qt based GUI may not display all html details.) (The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72))
+The returned result is a list of items, that can be displayed as an html document. (Note that the qt based GUI may not display all html details.) (The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72))
 
 ### Variable names
 
