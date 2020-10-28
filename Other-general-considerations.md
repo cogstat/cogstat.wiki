@@ -9,4 +9,4 @@ Some analysis might be slow to run (bootstrapping, some of the diffusion analyse
 
 ### Present the results of suboptimal procedures
 
-Usually for the CogStat pipeline best practice solutions are preferred. However, in some cases it might make sense to use less ideal solutions, when those solutions are widespread and can help readers to compare the actual results with former findings. In those cases the output should warn the user that these suboptimal solutions should be used only for comparing the present result with former results.
+Usually, best practice solutions are preferred for the CogStat pipeline. However, in some cases it might make sense to use less ideal solutions, when those solutions are widespread and can help readers to compare the actual results with former findings. In those cases, the output should warn the user that these suboptimal solutions should be used only for comparing the present result with former results.
