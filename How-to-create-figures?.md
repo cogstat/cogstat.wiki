@@ -17,7 +17,7 @@ Specifically:
 * Axes
     * The axis [styles should reflect the measurement level](Displaying-ordinal-and-nominal-data) of the variable
     * Left and bottom axis are displayed, right and top axes are not displayed
-    * Optionally the range of the axis values can be set. This is useful when different variables/analyses/charts should be displayed and compared visually. [#118](https://github.com/cogstat/cogstat/issues/118)
+    * Optionally the range of the axis values can be set. This is useful when different variables/analyses/charts should be displayed and compared visually.
 * [Individual values](Displaying-individual-data)
     * Raw data and sample properties charts should include the individual values. Population properties shouldn't include the individual values.
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
