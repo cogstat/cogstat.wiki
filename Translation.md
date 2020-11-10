@@ -74,6 +74,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Croatian: Sandra Stojić
 * Estonian: Deniss Kovaljov
 * German: László Veller, Roman Ricardo Pota
+* Greek: Zoé Vulgarasz (Ζωή Βουλγάρα)
 * Hebrew: Tzipi Buchman
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári, Roland Kasza, Andrea Bortoletti
