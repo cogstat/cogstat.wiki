@@ -14,6 +14,7 @@ There are some characters in the strings that shouldn’t be changed. Here’s a
 
 * Do not change the characters between the <> signs, copy them in the same form into the translated string.
 * Do not change the % or \ characters and the characters next to them. Do not change the order of the %something part within a string.
+   * A short explanation: These signs will be substituted by the software when the user runs an analysis. The final message will include some number, text, etc. instead of the %something part. If you change the %something part in your translation, then the message will not appear appropriately, or, in a worse case, the analysis will not run at all.
    * For right to left languages, either copy these parts, or type them in the order as you can see it in the English version. E.g., for %s type first %, then s. On the POEditor interface this will be reversed as s%, but that is how it should be look like there. For more complex structures, like [%0.*f, %0.*f] the order of some subparts also could change, but that is OK, too.
    * If your language uses a special % sign (e.g., as in Farsi), use the % sign from the original string. The only exception is when the original string includes %%, then a single % in the new language should be written.
    * If your language uses non-Indo-Arabic digits (e.g., in Tamil, Farsi, Arabic (ironic, I know), etc.), then do not change the 0 when it is in the part starting with the % sign.
@@ -32,6 +33,14 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 * Check it on Wikipedia. Find some [English article](https://en.wikipedia.org/wiki/Category:Statistics) that discusses the terms and check the same page on your target language (use the Languages options on the left side of the Wikipedia articles).
 * Check it in other localized software. Find a statistical software in your language and see the terms in it.
 * Check it in textbooks. Find printed or online materials explaining the terms, and see what they use.
+
+### Discussing your translation
+There may be ambiguities in your translation or you may have questions about the strings to be translated. You can use the [comment system in POEditor](https://poeditor.com/kb/using-the-comment-system) to send messages to other localizers. Alternatively, if you have some general comment or question, you can use the [localization mailing list](https://groups.google.com/forum/#!forum/cogstat-localization).
+
+* All comments will be available for all languages, although the specific comment will show a flag denoting what language the comment refers to.
+* Use English language in your comment message.
+* If you are unsure about your translation of a specific string, you may leave a message in the comment, so other localizators of that language may resolve the issue later.
+* If you are unsure what the original English term refers to, ask the question in the comment, and some of the developer will clarify the string in a response to that comment. These clarifications are especially useful for other language localizators, too.
 
 ### How to test your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
