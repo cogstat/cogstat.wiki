@@ -27,4 +27,4 @@ Specifically:
     * For all ordinal data [display the rank of the values](Displaying-ordinal-scales), [see issue #24](https://github.com/cogstat/cogstat/issues/24)
     * See also the measurement level dependent axes
 
-See also the [chart related issues](https://github.com/cogstat/cogstat/labels/chart).
+See also the [chart related issues](https://github.com/cogstat/cogstat/labels/chart) in the issue tracker.
