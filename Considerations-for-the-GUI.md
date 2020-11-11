@@ -3,9 +3,10 @@ Beyond the menus, most commands are available with shortcuts and on a toolbar.
 ### Menus
 
 * Use as few menus as possible. The functions should be behind only a few menus.
-* The menus follow the process of the analyses: data handling (including items usually included in Files menu), analyses, and output handling. There is a final menu with items relevant to the software in general.
-* The Analysis menu includes the name of the tasks, not the name of the statistical procedure.
-* CogStat menu includes the items related to the software in general, such as Help, Preferences (not in the Edit menu, which doesn't make sense anyway), Exit (not in the File menu, which is crazy), etc.
+* The menus follow the process of the analyses: `Data` – data handling (including items usually included in Files menu), `Analyses` - well, analyses, and `Results` – output handling. There is a final menu, called `CogStat` (in other software packages, this menu is called Help, including several non-help related items) with items relevant to the software in general.
+    * This arrangement may be unusual for new users, but this is a more coherent grouping of software functions compared to traditional arrangements.
+* The `Analysis` menu includes the name of the tasks, not the name of the statistical procedure.
+* `CogStat` menu includes the items related to the software in general, such as `Help`, `Preferences` (unlike in other software, not in the `Edit` menu, which doesn't make too much sense), `Exit` (unlike in other software, not in the `File` menu, which solution would also be weird), etc.
 * Most menus should include a shortcut.
 
 ### Dialogs
