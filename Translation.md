@@ -35,12 +35,12 @@ It is not trivial to find the appropriate translation. Here are some ideas how t
 * Check it in textbooks. Find printed or online materials explaining the terms, and see what they use.
 
 ### Discussing your translation
-There may be ambiguities in your translation or you may have questions about the strings to be translated. You can use the [comment system in POEditor](https://poeditor.com/kb/using-the-comment-system) to send messages to other localizers. Alternatively, if you have some general comment or question, you can use the [localization mailing list](https://groups.google.com/forum/#!forum/cogstat-localization).
+You may have questions about the strings to be translated or there may be ambiguities in your translation you may want to share. Regarding a specific string, you can use the [comment system in POEditor](https://poeditor.com/kb/using-the-comment-system) to send messages to other localizers and developers. Alternatively, if you have some general comment or question (not related to a  specific string), you can use the [localization mailing list](https://groups.google.com/forum/#!forum/cogstat-localization).
 
 * All comments will be available for all languages, although the specific comment will show a flag denoting what language the comment refers to.
 * Use English language in your comment message.
 * If you are unsure about your translation of a specific string, you may leave a message in the comment, so other localizators of that language may resolve the issue later.
-* If you are unsure what the original English term refers to, ask the question in the comment, and some of the developer will clarify the string in a response to that comment. These clarifications are especially useful for other language localizators, too.
+* If you are unsure what the original English term refers to, ask the question in the comment, and some of the developers will clarify the string in a response to that comment. These clarifications are very useful for other language localizators, too, so feel free to add clarification questions.
 
 ### How to test your translation?
 One option is that your translation will be available in the next release of CogStat, and you can try your translation when the next release is available.
