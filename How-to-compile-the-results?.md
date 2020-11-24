@@ -34,7 +34,10 @@ For most analysis preferably the following components should be compiled:
 ## Numerical results
 * **APA format** When relevant, results should be in [APA format](APA-style)
 * **Tables** When possible, and when it gives denser presentation, tables should be used
-* **Precision** The precision (number of decimal digits) of the results depend on the precision of the imported data. Usually, the precision of the results is the precision of the source data (numbed of decimal digits) plus one.
+* **Precision** The precision (number of decimal digits) of the results depend on the precision of the imported data. Usually, the precision of the results is the precision of the source data (numbed of decimal digits) plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilinson, 1999, para.47.) because CogStat does not display precision that is not supported by the data.
 
 ## Figures
 [How to create figures?](How-to-create-figures%3F)
+
+## References
+Wilkinson, L. (1999). Statistical methods in psychology journals: Guidelines and explanations. American Psychologist, 54(8), 594–604. https://doi.org/10.1037/0003-066X.54.8.594
