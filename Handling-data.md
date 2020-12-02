@@ -67,8 +67,8 @@ In the csv file the cells should be separated by tabs, and the [decimal separato
 
 * In [LibreOffice Calc](https://help.libreoffice.org/Calc/Importing_and_Exporting_CSV_Files)
     * File > Save as...
-    * Format: Text CSV (.csv), Edit filter settings on
-    * Field delimiter: {Tab}, Text delimiter: "
+    * Choose Text CSV (.csv) format, turn Edit filter settings on
+    * Field delimiter: {Tab}, String delimiter: "
 * In Microsoft Excel
     * File > Save as > Text (Tab delimited)
 * In Google Spreadsheet
