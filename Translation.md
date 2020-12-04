@@ -73,6 +73,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Bulgarian: Petia Kojouharova (Петя Кожухарова)
 * Croatian: Sandra Stojić
 * Estonian: Deniss Kovaljov
+* French: Minka Petánszki
 * German: László Veller, Roman Ricardo Pota
 * Greek: Zoé Vulgarasz (Ζωή Βουλγάρα)
 * Hebrew: Tzipi Buchman
@@ -85,4 +86,5 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Romanian: Orsolya Kiss, Borbála Tölgyesi
 * Russian: Nikolay Kuzmenko (Николай Кузьменко), Danagul Duisekenova (Данагуль Дуйсекенова)
 * Slovakian: Katarína Sümegiová
+* Spanish: Borbála Zulauf
 * Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
