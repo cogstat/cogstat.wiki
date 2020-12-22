@@ -13,14 +13,15 @@
 ## Main modules of CogStat
 
 * Core analysis functions
-  * cogstat.py - main module, handles the data and compiles the relevant results
+  * cogstat.py - main module, handles the data and compiles the relevant results; it calls cogstat_*.py core files to compile the results
   * cogstat_stat.py - creates result strings of the statistical analysis
   * cogstat_chart.py - creates graphs
   * cogstat_hyp_test.py - creates strings for the hypothesis tests and the power analyses
   * cogstat_stat_num.py - statistical functions that are not available in other Python modules
 * GUI
-  * cogstat_gui.py - well, the GUI, except the dialogs
+  * cogstat_gui.py - the GUI, except the dialogs, it calls cogstat.py methods
   * cogstat_dialogs.py - dialog handling for the GUI
+    * ui folder - specific dialogs in Qt5Designer .ui files and the corresponding .py files
 * Other
   * cogstat_config.py - various settings
   * cogstat_util.py - various functions used in several modules
