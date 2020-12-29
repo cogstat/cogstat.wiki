@@ -4,7 +4,7 @@ In CogStat variables have two key properties that have to be set: their names an
 
 **Measurement levels** Like in any other statistical software, variables can be nominal, ordinal and interval. (If you have ratio data, then handle it as an interval variable.)
 
-In CogStat it is essential to set the measurement levels, because automatic data processing heavily relies on that information to decide what analyses to run.
+In CogStat, it is essential to set the measurement levels because automatic data processing heavily relies on that information to decide what analyses to run.
 
 CogStat handles string variables as nominal, even if other measurement level was set in your data source. So string variables will be set to nominal, no matter what measurement level was given formerly.
 
@@ -14,7 +14,6 @@ CogStat handles string variables as nominal, even if other measurement level was
 * Also, you can use a **statistical package** to manipulate your data and store it in **SPSS .sav** file format.
 
 # Store your data in SPSS .sav file
-(New in v1.7)
 Note that any statistical package can be used that can export the data (together with the measurement level information) to the SPSS .sav file format.
 
 Simply open your SPSS .sav file in CogStat (e.g., drag and drop your file to the CogStat window) and start to analyze it.
