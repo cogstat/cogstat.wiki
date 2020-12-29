@@ -23,7 +23,7 @@ CogStat can import data from several file formats:
 - R .rdata, .rds, and .rda files
 - SAS .sas7bdat and .xpt files
 - STATA .dta files
-- Additional .csv formats
+- Text .csv, .txt, tsv., .dat, .log files
 
 Note that data of any other software can be imported into CogStat, when the data are exported to any of these formats.
 
