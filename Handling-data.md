@@ -13,6 +13,22 @@ CogStat handles string variables as nominal, even if other measurement level was
 * We suggest to use a **spreadsheet program** (e.g., [LibreOffice Calc](http://www.libreoffice.org/) or Microsoft Excel) to store and edit data, and also to run basic analysis. Spreadsheet packages are very powerful for data manipulation and they are also surprisingly appropriate for simple (and sometimes for more complex) statistical analysis.
 * Also, you can use a **statistical package** to manipulate your data and store it in **SPSS .sav** file format.
 
+## Various file formats
+(New in v2.1)
+CogStat can import data from several file formats:
+- Excel spreadsheet .xls and xlsx files
+- OpenDocument Spreadsheet .ods files
+- SPSS .zsav and .por files
+- JASP .jasp files
+- R .rdata, .rds, and .rda files
+- SAS .sas7bdat and .xpt files
+- STATA .dta files
+- Additional .csv formats
+
+Note that data of any other software can be imported into CogStat, when the data are exported to any of these formats.
+
+Note that various file formats have their limitations, such as how long the variable names can be, or whether measurement level is stored in the file. We recommend to use spreadsheet software to store data for CogStat analyses, and use other file formats only if the data are already available in those formats to have a quick analysis in CogStat without additional file conversion.
+
 # Store your data in SPSS .sav file
 Note that any statistical package can be used that can export the data (together with the measurement level information) to the SPSS .sav file format.
 
