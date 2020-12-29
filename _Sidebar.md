@@ -12,6 +12,7 @@
 **Using CogStat**
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
+    * [Demo data](Demo-data)
 * Analysis
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
         * [Standardized effect sizes](Standardized-effect-sizes)
