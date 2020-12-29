@@ -12,3 +12,20 @@ The returned result is a list of items, that can be displayed as an html documen
   * To make sure that the analyses run appropriately in the background, safe variable names should be used in the analyses, but the output should show only the names the user specified in the data file.
 * If the same names are used for several variables, CogStat should handle this.
 * If the name is missing for a variable, CogStat should handle this.
+
+### Data import
+
+CogStat can import data from various file formats. This is important for (a) users who use CogStat occasionally, and (b) users who want to use tutorial datasets.
+
+Three aspects of the data should be imported: (1) variable names, (2) measurement levels, and (3) the values.
+
+* Variable names
+  * When there are two (a short and a long) versions of a name (such as names and labels in SPSS), the longer one should be preferred. CogStat tries to use variable names that are intended for the output, and these names shouldn't have technical constraints.
+* Measurement levels
+  * Some file formats do not include this information (e.g., STATA .dta). In this case, all variables are unknown (and string variables are nominal).
+  * Some file formats have limited information about the measurement levels (e.g., R ordered factor is an ordinal variable). In those cases, this partial information should be imported.
+* Values
+  * Some data types are not supported by CogStat, and those data types should be converted. For example, logical values and dates can be converted to strings.
+  * When the file format supports value labels, in nominal variables, the label should be stored to support readable output. At the moment, CogStat does not support non-numerical ordinal or interval variables. In the latter cases, numerical values could be imported.
+
+See data import related issues [here](https://github.com/cogstat/cogstat/issues/151).
