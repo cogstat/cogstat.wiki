@@ -22,6 +22,7 @@ Three aspects of the data should be imported: (1) variable names, (2) measuremen
 * Variable names
   * When there are two (a short and a long) versions of a name (such as names and labels in SPSS), the longer one should be preferred. CogStat tries to use variable names that are intended for the output, and these names shouldn't have technical constraints.
 * Measurement levels
+  * Some file formats include this information (e.g., modified spreadsheet files and csv files, SPSS). These are the preferred file formats for working in CogStat.
   * Some file formats do not include this information (e.g., STATA .dta). In this case, all variables are unknown (and string variables are nominal).
   * Some file formats have limited information about the measurement levels (e.g., R ordered factor is an ordinal variable). In those cases, this partial information should be imported.
 * Values
