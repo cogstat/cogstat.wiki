@@ -38,3 +38,8 @@ When adding new functions it should include:
 * GUI for the function if relevant
 * Unit tests for the function
 * Documentation for the wiki and for the Jupyter notebook
+
+## Docstrings
+
+* We mostly (will) use [NumPy style](https://numpy.org/doc/stable/docs/howto_document.html) docstrings (see also the [pandas](https://pandas.pydata.org/pandas-docs/stable/development/contributing_docstring.html) guide)
+* API documentation is built with [pdoc](https://pdoc3.github.io/pdoc/doc/pdoc/)
