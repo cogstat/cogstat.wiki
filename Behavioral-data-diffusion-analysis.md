@@ -63,4 +63,5 @@ p01|	nonword|	0| 0.712
 * Set the variables that include the error, reaction time, participant and condition(s).
   * One or more condition variables can be set. For all other parameters a single variable should be chosen.
 * Find the intermediate descriptive statistics (mean error, mean RT of correct responses, variance of RT of correct responses - first three tables) and the recovered parameters (drift rate, threshold and nondecision time - next three tables) for all participants (rows) and conditions (columns).
+  * You may find NaN values in cells where there are no data in that condition. You may check the missing data with [pivot table](Pivot-table).
   * Note that when the results are copied to a spreadsheet, it might depend on the spreadsheet software whether the table headers are handled correctly. For example, Google Spreadsheet (as of 2020 January) handles the headers correctly, ONLYOFFICE (version 5.4) might miss some condition name rows, and LibreOffice (version 6.3) might mess up the table if the headers are also included.
