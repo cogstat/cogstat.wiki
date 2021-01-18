@@ -20,4 +20,4 @@ There are several ways you could improve CogStat, suggesting new statistical or 
 * You might extend the documentation to give more detailed explanation about available methods.
   * To edit this wiki, sign in for GitHub (top right corner of the page) and edit these pages with the [Markdown format](https://help.github.com/articles/markdown-basics/).
 
-* Also, you can give support to the users on our [user mailing list](https://groups.google.com/forum/#!forum/cogstat-user) or give support [on Facebook](https://www.facebook.com/cogstat/) or [on Twitter](https://twitter.com/CogStat).
+* Also, you can give support to the users on our [Discussions forum](https://github.com/cogstat/cogstat/discussions) or give support [on Facebook](https://www.facebook.com/cogstat/) or [on Twitter](https://twitter.com/CogStat).
