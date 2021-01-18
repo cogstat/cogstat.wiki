@@ -1,12 +1,17 @@
 (New in v2.1)
 
+### What these demo data can be used for?
+
 Several demo datasets are distributed with CogStat. These data can be used to check the ability of CogStat.
 
 Many of these datasets are supplementary materials of popular statistics textbooks. These datasets could be used to learn statistics from those textbooks, but using CogStat to get different insights into the data.
 
-Open these files from `Data > Open demo data file...`
+### How to use demo data?
 
-The following datasets can be found in CogStat:
+Open these files from `Data > Open demo data file...`, then analyze the data in the usual way.
+
+### List of available datasets
+
 * `Faulkenberry folder`
   * Navarro, D.J., Foxcroft, D.R., & Faulkenberry, T.J. (2019). Learning Statistics with JASP: A Tutorial for Psychology Students and Other Beginners. https://learnstatswithjasp.com/
 * `Field folder`
@@ -22,5 +27,7 @@ The following datasets can be found in CogStat:
   * Russell A. Poldrack: Statistical Thinking for the 21st Century. Draft: 2020-12-17. https://statsthinking21.org/
 * `statsmodels folder`
   * Data files from the statsmodels 0.12.1 Python module. https://github.com/statsmodels/statsmodels/tree/master/statsmodels/datasets
+
+### Notes
 
 Note that not all files can be opened. For example, some csv files include leading lines before the actual data, and this cannot be handled easily in an automatic data importing solution. Similarly, some xls files include not only the data, but some additional cells with calculations, and because of these cells the automatic data import routines cannot open the file.
