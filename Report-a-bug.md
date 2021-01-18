@@ -2,14 +2,14 @@
 Check the appropriate part(s) of the [user documentation](Documentation-for-users) whether the thing you consider to be a bug is actually the intended behavior.
 
 ### 2. Check if the bug was already reported
-You can search some key terms to find whether your bug was already issued in the [Issues page](https://github.com/cogstat/cogstat/issues).
+You can search some key terms to find whether your bug was already issued in the [Issues page](https://github.com/cogstat/cogstat/issues) or on the [Discussions forum](https://github.com/cogstat/cogstat/discussions).
 
 If you found your bug has been already reported, you might :+1: the first comment (you need a [free-to-register](https://github.com/join) github account to do this), denoting that the bug also affects you. More votes for the bug mean faster fix.
 
 ### 3. Report the bug
 You need a [free-to-register](https://github.com/join) github account to report a bug.
 
-If the bug was not reported yet, then in the [Issues page](https://github.com/cogstat/cogstat/issues) click on the New issue button in the upper right corner.
+If the bug was not reported yet, then, in the [Issues page](https://github.com/cogstat/cogstat/issues), click on the New issue button in the upper right corner, or, in the [Discussions forum](https://github.com/cogstat/cogstat/discussions) click on the New discussion button on the right.
 Specify the following pieces of information:
 1. What did you want to do?
 2. What steps should be followed if someone would want to replicate the bug? This is essential: if we cannot replicate your bug, it is very hard to fix it.
