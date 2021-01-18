@@ -43,5 +43,4 @@
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
 * [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
-* [Hungarian web page](https://sites.google.com/site/cogstatprogram/)
 * [Contact us](Contact-us)
