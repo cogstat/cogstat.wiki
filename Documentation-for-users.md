@@ -25,7 +25,7 @@
 * [Settings](CogStat-settings)
 * [Cite CogStat](Cite-CogStat)
 * [What's new in CogStat?](https://github.com/cogstat/cogstat/blob/master/changelog.md)
-    * Follow CogStat [on Facebook](https://www.facebook.com/cogstat/) and [on Twitter](https://twitter.com/CogStat) to see what's new
+    * Follow CogStat [on Facebook](https://www.facebook.com/cogstat/), [on Twitter](https://twitter.com/CogStat) or on the [Discussion forum](https://github.com/cogstat/cogstat/discussions/154) to see what's new
 
 ### Advanced topics
 * [Short presentation about CogStat - slideshow](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
