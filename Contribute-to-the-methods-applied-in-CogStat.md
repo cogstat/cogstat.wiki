@@ -4,9 +4,7 @@ There are several ways you could improve CogStat, suggesting new statistical or 
 
 * If you would like to see a new method implemented in CogStat, or you would suggest an improved method,
   * [suggest a new feature](Suggest-a-new-feature) or 
-  * [discuss it on the issues pages](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20) or
-  * [discuss it on our developer mailing list](https://groups.google.com/forum/#!forum/cogstat-developer) or
-  * discuss it [on Facebook](https://www.facebook.com/cogstat/) or [on Twitter](https://twitter.com/CogStat).
+  * discuss it [on the issues pages](https://github.com/cogstat/cogstat/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Astatistics%20), [on the discussions forum](https://github.com/cogstat/cogstat/discussions), [on our developer mailing list](https://groups.google.com/forum/#!forum/cogstat-developer), [on Facebook](https://www.facebook.com/cogstat/), or [on Twitter](https://twitter.com/CogStat).
 
 * If you want to suggest new analyses to be used in CogStat, you might
   * include pros and cons for the discussed methods.
