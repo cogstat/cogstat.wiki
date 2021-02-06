@@ -35,6 +35,7 @@ For most analysis preferably the following components should be compiled:
 * **APA format** When relevant, results should be in [APA format](APA-style)
 * **Tables** When possible, and when it gives denser presentation, tables should be used
 * **Precision** The precision (number of decimal digits) of the results depend on the precision of the imported data. Usually, the precision of the results is the precision of the source data (numbed of decimal digits) plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
+* **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
 ## Figures
 [How to create figures?](How-to-create-figures%3F)
