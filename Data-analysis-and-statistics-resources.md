@@ -9,6 +9,8 @@ Statistics teaching
 - [Statkat](https://statkat.com/)
 - [International Collaboration for Research on Statistical Reasoning, Thinking, and Literac](http://srtl.info/)
 - [International Association for Statistical Education](http://iase-web.org/)
+- [Common Online Data Analysis Platform (CODAP)](https://codap.concord.org/)
+- [Gapminder](https://www.gapminder.org/)
 
 Data analysis and statistics
 - [The American Statistician](http://www.tandfonline.com/toc/utas20/current)
@@ -25,3 +27,5 @@ Software
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
 - [Our selection](Other-useful-statistical-programs)
 - Collection at Wikipedia: [list](https://en.wikipedia.org/wiki/List_of_statistical_packages) and [comparison](https://en.wikipedia.org/wiki/Comparison_of_statistical_packages)
+
+See also the resources our [demo data](Demo-data) rely on.
