@@ -77,3 +77,4 @@
   * [Considerations for the core functions](Considerations-for-the-core-functions)
   * [Considerations for the GUI](Considerations-for-the-GUI)
   * [Localization notes](Localization-notes-for-coders)
+* [Creating installers](Creating-installers)
