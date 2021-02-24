@@ -1,6 +1,7 @@
 ## Building the Windows installer
 
 ### Ingredients
+This is not a virtual environment-based solution yet. Python installation should be fresh and no other Python components should be available for that Python installation (e.g., Roaming folder).
 - Python
   - Download Python
     - https://www.python.org/downloads/windows/
@@ -10,24 +11,17 @@
     - Check "Add Python to environment variables"
 - CogStat
   - Copy CogStat source
+- Install required Python modules
+  - `pip install -r path_to_cogstat_source\requirements.txt`
 - InnoSetup
   - https://jrsoftware.org/isinfo.php
   - If some CogStat languages are not included in the default language set of InnoSetup (C:\Program Files (x86)\Inno Setup 6\Languages\), you can download additional languages from here: https://www.jrsoftware.org/files/istrans/ and copy them to C:\Program Files (x86)\Inno Setup 6\Languages\ folder
 
-### Venv
-- Create venv
-  - Open PowerShell, python -m venv 'path_to_python_venv'
-- Activate venv
-  - Set-ExecutionPolicy Unrestricted -Scope Process
-  - path_to_python_venv\Scripts\Activate.ps1
-- Install required modules
-  - pip install -r path_to_cogstat_source\requirements.txt
-
 ### Tests
-- Test if CogStat can be run from source
-    python path_to_cogStat_source\run_cogstat_gui.py
-- Run automatic tests
-    python path_to_cogStat_source\test_stat.py
+- Test if CogStat can be run from source:
+  - `python path_to_cogStat_source\run_cogstat_gui.py`
+- Run automatic tests:
+  - `python path_to_cogStat_source\test_stat.py`
 
 ### Installer
 - Make installer
