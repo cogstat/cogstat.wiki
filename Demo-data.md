@@ -10,6 +10,10 @@ Many of these datasets are supplementary materials of popular statistics textboo
 
 Open these files from `Data > Open demo data file...`, then analyze the data in the usual way.
 
+Note that:
+* **Not all files can be opened.** For example, some csv files include leading lines before the actual data, and this cannot be handled easily in an automatic data importing solution. Similarly, some xls files include not only the data, but some additional cells with calculations, and because of these cells the automatic data import routines cannot open the file.
+* **Not all files include measurement level information.** The files are the original files of those textbooks or software packages, and many of them do not include the measurement level information.
+
 ### List of available datasets
 
 * `Faulkenberry folder`
@@ -27,7 +31,3 @@ Open these files from `Data > Open demo data file...`, then analyze the data in 
   * Russell A. Poldrack: Statistical Thinking for the 21st Century. Draft: 2020-12-17. https://statsthinking21.org/
 * `statsmodels folder`
   * Data files from the statsmodels 0.12.1 Python module. https://github.com/statsmodels/statsmodels/tree/master/statsmodels/datasets
-
-### Notes
-
-Note that not all files can be opened. For example, some csv files include leading lines before the actual data, and this cannot be handled easily in an automatic data importing solution. Similarly, some xls files include not only the data, but some additional cells with calculations, and because of these cells the automatic data import routines cannot open the file.
