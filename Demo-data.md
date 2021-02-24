@@ -4,9 +4,9 @@
 
 Several demo datasets are distributed with CogStat. These data can be used to check the abilities of CogStat.
 
-Many of these datasets are supplementary materials of popular statistics textbooks. These datasets could be used to learn statistics from those textbooks, but using CogStat to get different insights into the data.
+Many of these datasets are supplementary materials of popular statistics textbooks. These datasets could be used to learn statistics from those textbooks, while using CogStat to get different insights into the data.
 
-### How to use demo data?
+### How to use the demo data?
 
 Open these files from `Data > Open demo data file...`, then analyze the data in the usual way.
 
