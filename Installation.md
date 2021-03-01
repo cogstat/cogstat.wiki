@@ -2,6 +2,7 @@
 
 1. If you update from a previous version, uninstall the previous CogStat first (uninstall is available in the Start menu).
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.exe file), and run it.
+    - The installer is not signed at the moment. Your operating system or your anti-virus package may warn you about this.
 1. After the installation, CogStat is available from the Start menu.
 
 #### Install CogStat for Jupyter Notebook on Windows
@@ -18,6 +19,7 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 **New! Installer for Mac (beta).**
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.dmg file), and install the software.
+    - The installer is not signed at the moment. Your operating system or your anti-virus package may warn you about this.
 1. After the installation, CogStat is available to run on your system.
 
 [Contact us](Contact-us), if you experienced any issue during the installation.
@@ -56,9 +58,9 @@ Follow these steps to install and run CogStat on Linux:
 1. Install some required packages (you may skip this part, if you update your CogStat, and have already run this before)
     * On a Debian or on an Ubuntu based distribution you can use the command line:
         * `sudo apt-get install python3 python3-numpy python3-pandas python3-scipy python3-statsmodels python3-matplotlib python3-pyqt5 python3-tk python3-pip python3-notebook python3-setuptools`
-        * You can also install the packages with any graphical package manager.
-        * Some of these packages might be already on your system.
-        * On other distributions the package names might differ.
+        * Alternatively, you can install these packages with any graphical package manager.
+        * Some of these packages may be already on your system.
+        * On other distributions the package names may differ.
 2. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
     * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
 3. Run CogStat
