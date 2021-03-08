@@ -3,6 +3,7 @@
 **Introduction**
 * [Main features of CogStat](Main-features)
 * [Quick Start Tutorial](Quick-Start-Tutorial)
+* [If you are coming from another software](If-you-are-coming-from-another-software)
 * [Example analyses](https://nbviewer.jupyter.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20analyses%20showcase.ipynb)
 * [How to search this documentation?](How-to-search-this-documentation%3F)
 * See also
