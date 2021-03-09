@@ -19,7 +19,7 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 **New! Installer for Mac (beta).**
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.dmg file), and install the software.
-    - The installer is not signed at the moment. Your operating system or your anti-virus package may warn you about this.
+    - The installer is not signed at the moment. Your operating system or your anti-virus package may warn you about this. Find more information [here](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac).
 1. After the installation, CogStat is available to run on your system.
 
 [Contact us](Contact-us), if you experienced any issue during the installation.
