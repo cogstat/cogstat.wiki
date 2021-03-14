@@ -46,6 +46,7 @@ All rows should include the following variables:
   - Erroneous trials should be coded as 1, and correct trials should be coded as 0.
 - Reaction time
   - It is critical that the time should be measured in seconds, and not in milliseconds or in other units, otherwise the recovered parameters will be incorrect.
+  - It is recommended to remove trials with outliers. 
 
 For example, the data should look like this:
 
