@@ -1,4 +1,4 @@
-**Date** 16 April 2021, 14:00-16:00
+**Date** 16 April 2021, 15:30-17:30
 
 **Venue** Online TBA
 
