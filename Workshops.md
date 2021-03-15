@@ -1,4 +1,5 @@
-- [5 November 2019, Budapest, Hungary](Workshop-2019-November-Budapest)
-- [17 June 2019, Lyon, France](Workshop-2019-June-Lyon)
-- [4 June 2019, Belgorod, Russia](Workshop-2019-June-Belgorod)
-- [22 February 2019, Budapest (in Hungarian)](Workshop-2019-Febru%C3%A1r-Budapest)
+- [Workshop for diffusion analysis users](Workshop-2021-April-Online) 16 April 2021, Online
+- [Workshop for math teachers](Workshop-2019-November-Budapest) 5 November 2019, Budapest, Hungary
+- [Workshop for statistics users](Workshop-2019-June-Lyon) 17 June 2019, Lyon, France
+- [Workshop for statistics users](Workshop-2019-June-Belgorod) 4 June 2019, Belgorod, Russia
+- [Workshop for statistics teachers](Workshop-2019-Febru%C3%A1r-Budapest) 22 February 2019, Budapest (in Hungarian)
