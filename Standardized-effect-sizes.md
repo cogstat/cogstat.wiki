@@ -12,18 +12,18 @@ CogStat calculates various standardized effect sizes.
 ***
 
 [Explore relation of a variable pair](Explore-relation-of-variable-pair):
-* [Pearson correlation coefficient](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient)
-* [Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)
+* [Pearson correlation coefficient](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and its confidence interval
+* [Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval
 * [Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
 
 [Compare repeated measures variables](Compare-repeated-measures-variables):
 * Cohen's d
 * Eta-squared
-* Hedges' g
+* Hedges' g and its confidence interval
 
 [Compare groups](Compare-groups):
 * Cohen's d
 * Eta-squared
-* Hedges' g
+* Hedges' g and its confidence interval
 * [Omega-squared](https://en.wikipedia.org/wiki/Effect_size#Omega-squared_(%CF%892))
 * [Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
