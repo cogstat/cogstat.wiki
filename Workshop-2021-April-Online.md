@@ -2,15 +2,16 @@
 
 **Venue** Online TBA
 
-**About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery.
-
-The workshop is mainly recommended for researchers and students in cognitive science areas who are not familiar with the diffusion models but plan to apply them in their work.
+**About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery. The workshop is recommended for researchers and students in cognitive science areas who are not familiar with the diffusion models yet, but want to make their first steps and plan to apply these methods in their work.
 
 **Schedule of the workshop**
 * The main ideas behind the diffusion (and related) models
 * The cognitive roles of the parameters
 * Parameter recovery and research practice
+* Software solutions for parameter recovery
 * Parameter recovery with CogStat
+
+**Preparation for the workshop** You may download and install [Diffusion Model Visualizer](http://www.dmvis.at/) and [CogStat](https://www.cogstat.org) for the workshop.
 
 **Useful links**
 * Slideshow (it will be available after the workshop)
@@ -18,4 +19,4 @@ The workshop is mainly recommended for researchers and students in cognitive sci
 * [CogStat documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [CogStat help page about the parameter recovery function](Behavioral-data-diffusion-analysis)
 
-**Registration** The workshop is free of charge. Please, register for the workshop by [filling this form](https://forms.gle/DjUFGCTi3VxtscCM6). The number of participants is limited, and the registration form will be unavailable after the limit is reached.
+**Registration** The workshop is free of charge. Please, register for the workshop by [filling this form](https://forms.gle/DjUFGCTi3VxtscCM6). The number of participants is limited, and the registration form will be unavailable after the limit is reached. If you are interested in the workshop, but this date is not appropriate for you, contact [Attila Krajcsi](mailto:krajcsi@gmail.com).
