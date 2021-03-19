@@ -1,6 +1,6 @@
 **Date** 16 April 2021, 15:30-17:30
 
-**Venue** Online TBA
+**Venue** Online on Zoom. Participants will get the link via email.
 
 **About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery. The workshop is recommended for researchers and students in cognitive science areas who are not familiar with the diffusion models yet, but want to make their first steps and plan to apply these methods in their work.
 
