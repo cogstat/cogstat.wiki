@@ -7,7 +7,7 @@
 
 #### Install CogStat for Jupyter Notebook on Windows
 
-If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the regular version. (Or learn the basics of [Python computer programming language](https://www.python.org/) and [Jupyter Notebook](https://jupyter.org/) and get back then.) Otherwise follow these steps:
+If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install the regular version. Otherwise follow these steps:
 
 1. Download and install your favorite Python distribution (e.g. [WinPython](https://winpython.github.io/) or [Anaconda](https://www.anaconda.com/))
 2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it: `pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
