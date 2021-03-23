@@ -1,4 +1,4 @@
-You can use CogStat in Jupyter Notebook. See a [short tutorial here](http://nbviewer.ipython.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20Jupyter%20Notebook%20tutorial.ipynb).
+You can use CogStat in Jupyter Notebook. See a [tutorial here](http://nbviewer.ipython.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20Jupyter%20Notebook%20tutorial.ipynb).
 
 ## Information about Jupyter Notebook and Python for beginners
 
@@ -16,4 +16,4 @@ CogStat can be imported and used as any other Python module. One main advantage 
 
 See the [installation instruction](Installation) how to install CogStat for Jupyter Notebook.
 
-See a short tutorial on [how to use CogStat in Jupyter Notebook](http://nbviewer.ipython.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20Jupyter%20Notebook%20tutorial.ipynb).
+See a tutorial on [how to use CogStat in Jupyter Notebook](http://nbviewer.ipython.org/github/cogstat/cogstat/blob/master/cogstat/docs/CogStat%20Jupyter%20Notebook%20tutorial.ipynb).
