@@ -1,6 +1,6 @@
 In CogStat variables have two key properties that have to be set: their names and their measurement levels.
 
-**Technical constrains of names.** Only English letters, numbers and underscore characters are supported at the moment in variable names and in values ([issue #10](https://github.com/cogstat/cogstat/issues/10)). Other characters may work in some cases, but it is better to avoid those other characters in your data, because in some cases CogStat may not be able to run the analysis.
+**Technical constraints of variable names and data values.** Only English letters, numbers and underscore characters are supported at the moment in variable names and in values. Other characters may work in some cases, but it is better to avoid those other characters in your data, because in some cases CogStat may not be able to run the analysis.
 
 **Measurement levels** Like in any other statistical software, variables can be nominal, ordinal and interval. (If you have ratio data, then handle it as an interval variable.)
 
