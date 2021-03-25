@@ -1,4 +1,4 @@
-**Date** 16 April 2021, 15:30-17:30
+**Date** 16 April 2021, 15:30-17:30 (depending on the questions, the workshop may be a bit longer)
 
 **Venue** Online on Zoom. Participants will get the link via email.
 
@@ -11,7 +11,9 @@
 * Software solutions for parameter recovery
 * Parameter recovery with CogStat
 
-**Preparation for the workshop** You may download and install [Diffusion Model Visualizer](http://www.dmvis.at/) and [CogStat](https://www.cogstat.org) for the workshop.
+**Preparation for the workshop**
+* You may download and install [Diffusion Model Visualizer](http://www.dmvis.at/) and [CogStat](https://www.cogstat.org) for the workshop.
+* You may prepare your own data that you wish to analyze. It should be a paradigm with short (<2000 ms) responses, and two possible responses, and the log files should be loadable to a spreadsheet software.
 
 **Useful links**
 * Slideshow (it will be available after the workshop)
