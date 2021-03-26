@@ -13,7 +13,7 @@
 
 **Preparation for the workshop**
 * You may download and install [Diffusion Model Visualizer](http://www.dmvis.at/) and [CogStat](https://www.cogstat.org) for the workshop.
-* You may prepare your own data that you wish to analyze. It should be a paradigm with short (<2000 ms) responses, and two possible responses, and the log files should be loadable to a spreadsheet software.
+* You may prepare your own data that you wish to analyze. It should be a paradigm with two possible responses, short (<2000 ms) response latencies, and the log files should be loadable to a spreadsheet software.
 
 **Useful links**
 * Slideshow (it will be available after the workshop)
