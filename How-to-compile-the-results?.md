@@ -34,8 +34,9 @@ For most analysis preferably the following components should be compiled:
 ## Numerical results
 * **APA format** When relevant, results should be in [APA format](APA-style)
 * **Tables** When possible, and when it gives denser presentation, tables should be used
-* **Precision** The precision (number of decimal digits) of the results depend on the precision of the imported data. Usually, the precision of the results is the precision of the source data (numbed of decimal digits) plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
-  * When the nature of the variable is known, specific precision could be used independent of the data. In behavioral data diffusion analysis, three decimals are used in error rate, reaction time and diffusion parameter values.
+* **Precision** The precision defined as the decimal places (number of digits to the right of the decimal point) of the results depend on the precision of the imported data. Usually, the decimal places of the results is the decimal places of the source data plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
+  * When the nature of the variable is known, specific precision could be used independent of the data.
+    * In behavioral data diffusion analysis, three decimals are used in error rate, reaction time and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
 ## Figures
