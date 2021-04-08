@@ -16,6 +16,8 @@ Note that:
 
 ### List of available datasets
 
+* `diffusion model folder`
+  * data of the PyDDM package
 * `Faulkenberry folder`
   * Navarro, D.J., Foxcroft, D.R., & Faulkenberry, T.J. (2019). Learning Statistics with JASP: A Tutorial for Psychology Students and Other Beginners. https://learnstatswithjasp.com/
 * `Field folder`
