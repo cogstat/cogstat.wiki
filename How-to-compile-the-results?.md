@@ -38,6 +38,7 @@ For most analysis preferably the following components should be compiled:
   * **Descriptive data and parameter estimations** The precision defined as the decimal places (number of digits to the right of the decimal point) of the results depend on the precision of the imported data. Usually, the decimal places of the results is the decimal places of the source data plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
   * When the nature of the variable is known, specific precision could be used independent of the data.
     * For **p-values**, in line with the APA style, if the value >= 0.001, then the value is displayed with three decimal places without leading zero, otherwise, p < .001.
+    - **Test values of hypothesis test**, **correlations** with two decimal places.
     * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
