@@ -6,13 +6,13 @@ CogStat is designed to support statistics education:
 
 * CogStat can import data from many popular [file formats](Handling-data#various-file-formats), so you can **use your data without additional preparations**. Also, you can easily use the demo data of many tutorials or textbooks, and [some of those data](Demo-data) are already included in the CogStat package.
 
-* You may attend CogStat [workshops](workshops) that are dedicated to statistics teachers.
+* You may attend CogStat **[workshops](workshops)** that are dedicated to statistics teachers.
 
 ## Resources
 
-* [Using CogStat](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing) Slideshow to teach CogStat for students who are already familiar with statistics and used other software
-* [Using CogStat as an education tool](https://docs.google.com/presentation/d/11lLgeQlz3Tq1_pMt5gwjLviqg4JsX3VDZDVFELHjCd4/edit?usp=sharing) Slideshow partly overlapping with the previous slideshow, but presenting a few more education specific details
-* [Demo data](Demo-data) that are delivered in the CogStat installation
-* [Former workshops](workshops) that include various materials for both students and teachers
+* [Using CogStat](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing), a slideshow to teach CogStat for students who are already familiar with statistics and used other software
+* [Using CogStat as an education tool](https://docs.google.com/presentation/d/11lLgeQlz3Tq1_pMt5gwjLviqg4JsX3VDZDVFELHjCd4/edit?usp=sharing), a slideshow partly overlapping with the previous slideshow, but presenting a few more education specific details
+* [Demo data](Demo-data) are delivered in the CogStat installation
+* [Former workshops](workshops) include various materials for both students and teachers
 * Additional statistics teaching journals and other resources in [our collection](Data-analysis-and-statistics-resources)
 * If you have suggestions or ideas to improve CogStat, check our our [Documentation for contributors](Documentation-for-contributors)
