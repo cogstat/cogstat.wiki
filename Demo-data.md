@@ -17,11 +17,11 @@ Note that:
 ### List of available datasets
 
 * `diffusion model folder`
-  * Data of the PyDDM package.
+  * Data of the PyDDM package. https://pyddm.readthedocs.io/en/stable/quickstart.html
 * `Faulkenberry folder`
-  * Navarro, D.J., Foxcroft, D.R., & Faulkenberry, T.J. (2019). Learning Statistics with JASP: A Tutorial for Psychology Students and Other Beginners. https://learnstatswithjasp.com/
+  * Navarro, D.J., Foxcroft, D.R., & Faulkenberry, T.J. (2019). Learning Statistics with JASP: A Tutorial for Psychology Students and Other Beginners. https://learnstatswithjasp.com
 * `Field folder`
-  * Andy Field (2021): Discovering Statistics Using R and RStudio (2nd edition). https://www.discovr.rocks/
+  * Andy Field (2021): Discovering Statistics Using R and RStudio (2nd edition). https://www.discovr.rocks
   * The data of the [SPSS](https://uk.sagepub.com/en-gb/eur/discovering-statistics-using-ibm-spss-statistics/book257672) and the [SAS](https://uk.sagepub.com/en-gb/eur/discovering-statistics-using-sas/book234095) version of this popular book cannot be distributed with CogStat because of copyright limitations, but those data files can also be used in CogStat. Download the [SPSS](https://edge.sagepub.com/field5e/student-resources/datasets) or the [SAS](https://studysites.sagepub.com/fieldandmilessas/datafiles.htm) files for the respective book version and drag-and-drop the file on the CogStat app window.
 * `Foxcroft folder`
   * Navarro DJ and Foxcroft DR (2019). learning statistics with jamovi: a tutorial for psychology students and other beginners. (Version 0.70). http://www.learnstatswithjamovi.com
@@ -30,6 +30,6 @@ Note that:
 * `Navarro folder`
   * DJ Navarro (2018). Learning statistics with R: A tutorial for psychology students and other beginners. (Version 0.6). https://learningstatisticswithr.com
 * `Poldrack folder`
-  * Russell A. Poldrack: Statistical Thinking for the 21st Century. Draft: 2020-12-17. https://statsthinking21.org/
+  * Russell A. Poldrack: Statistical Thinking for the 21st Century. Draft: 2020-12-17. https://statsthinking21.org
 * `statsmodels folder`
   * Data files from the statsmodels 0.12.1 Python module. https://github.com/statsmodels/statsmodels/tree/master/statsmodels/datasets
