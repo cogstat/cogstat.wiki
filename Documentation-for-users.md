@@ -31,7 +31,7 @@
 ### Advanced topics
 * [Short presentation about CogStat - slideshow](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
-* [Using CogStat in education - slideshow](https://docs.google.com/presentation/d/11lLgeQlz3Tq1_pMt5gwjLviqg4JsX3VDZDVFELHjCd4/edit?usp=sharing)
+* [Teaching with CogStat](Teaching-with-CogStat)
 * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
