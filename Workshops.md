@@ -1,3 +1,4 @@
+- (Coming soon) Workshop for BA students 2021, Online (In Hungarian)
 - [Workshop for diffusion analysis users](Workshop-2021-April-Online) 16 April 2021, Online
 - [Workshop for math teachers](Workshop-2019-November-Budapest) 5 November 2019, Budapest, Hungary
 - [Workshop for statistics users](Workshop-2019-June-Lyon) 17 June 2019, Lyon, France
