@@ -1,5 +1,5 @@
 
-**Időpont** 2021 április 29., 16 órától
+**Időpont** 2021 április 29., 16.00-17:00 (a kérdésektől függően, ha van rá igény, lehet kissé hosszabb is)
 
 **Helyszín** Zoom. A linket a regisztrált résztvevők emailen kapják majd meg.
 
