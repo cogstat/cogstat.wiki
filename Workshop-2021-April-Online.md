@@ -23,6 +23,7 @@
 
 **After the workshop** Please, give us a short feedback about the workshop by [filling this very short form](https://forms.gle/1ye59KG7485ZyZ1a7).
 
-**Registration** _We are sorry, but the workshop is fully booked up. You can still register for potential future DDM workshop, and we'll notify you when a new workshop is announced._ The workshop is free of charge. Please, register for the workshop by [filling this form](https://forms.gle/DjUFGCTi3VxtscCM6).
+**Registration** _We are sorry, but the workshop is fully booked up._ The workshop is free of charge. Please, register for the workshop by [filling this form](https://forms.gle/DjUFGCTi3VxtscCM6).
 
+<!--- You can still register for potential future DDM workshop, and we'll notify you when a new workshop is announced. --->
 <!--- The number of participants is limited, and the registration form will be unavailable after the limit is reached. If you are interested in the workshop, but this date is not appropriate for you, contact [Attila Krajcsi](mailto:krajcsi@gmail.com). --->
