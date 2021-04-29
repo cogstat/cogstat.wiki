@@ -1,7 +1,7 @@
 
 **Időpont** 2021 április 29., 16.00-17:00 (a kérdésektől függően, ha van rá igény, lehet kissé hosszabb is)
 
-**Helyszín** Zoom. A linket a regisztrált résztvevők emailen kapják majd meg.
+**Helyszín** Google Meet. A linket a regisztrált résztvevők emailen kapják majd meg.
 
 **A workshopról** A statisztikai elemzések gyakori nehézséget jelentenek a BA tanulmányok alatt, sőt utána is. Hogyan elemezzük az adatokat? Hogyan értelmezzük az eredményeket? Könnyű elveszni a különböző eljárásokban, előfeltételekben, a különféle ábrákban, mutatókban.
 
