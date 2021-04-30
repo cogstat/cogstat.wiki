@@ -1,6 +1,6 @@
 ### Install and use CogStat on Windows
 
-1. If you update from a previous version, uninstall the previous CogStat first (uninstall is available in the Start menu).
+1. If you update from a previous version, uninstall the previous CogStat first (uninstall is available in the Start menu). Parallel installed versions may not work.
 1. [Download the installer](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.exe file), and run it.
     - The installer is not signed at the moment. Your operating system or your anti-virus package may warn you about this.
 1. After the installation, CogStat is available from the Start menu.
