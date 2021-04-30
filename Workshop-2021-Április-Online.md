@@ -15,7 +15,9 @@ A workshopot Szűcs Tamás vezeti.
 
 **Hasznos linkek**
 * [CogStat](https://www.cogstat.org/)
-* Diasor (hamarosan)
+* [Diasor](https://docs.google.com/presentation/d/1hZCyI8y_aTrnQPd7dwBdtmFF1WFdnU_qVTie74fxAb0/)
 * [Dokumentáció felhasználóknak](Documentation-for-users) (angol nyelven)
+
+**A workshop után** Kérünk, hogy küldj egy rövid visszajelzést a workshopról az alábbi [nagyon rövid kérdőív](https://forms.gle/AkaZdA4WHyQfhUU67) kitöltésével.
 
 **Jelentkezés** A részvétel ingyenes, de a korlátozott férőhely miatt regisztrációhoz kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.)
