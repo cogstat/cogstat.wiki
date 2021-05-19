@@ -25,6 +25,10 @@ Note that:
   * The data of the [SPSS](https://uk.sagepub.com/en-gb/eur/discovering-statistics-using-ibm-spss-statistics/book257672) and the [SAS](https://uk.sagepub.com/en-gb/eur/discovering-statistics-using-sas/book234095) version of this popular book cannot be distributed with CogStat because of copyright limitations, but those data files can also be used in CogStat. Download the [SPSS](https://edge.sagepub.com/field5e/student-resources/datasets) or the [SAS](https://studysites.sagepub.com/fieldandmilessas/datafiles.htm) files for the respective book version and drag-and-drop the file on the CogStat app window.
 * `Foxcroft folder`
   * Navarro DJ and Foxcroft DR (2019). learning statistics with jamovi: a tutorial for psychology students and other beginners. (Version 0.70). http://www.learnstatswithjamovi.com
+* `Hungarian folder`
+  * Datasets for Hungarian textbooks and data
+    * `Takács folder`
+      * Takács Szabolcs (2016). Bevezetés a matematikai statisztikába. Antarész Kiadó. http://www.antaresz.hu/
 * `Irizarry folder`
   * Rafael A. Irizarry (2020): Introduction to Data Science. https://rafalab.github.io/dsbook/
 * `Navarro folder`
