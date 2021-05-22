@@ -13,6 +13,7 @@ This is not a virtual environment-based solution yet. Python installation should
   - Copy CogStat source
 - Install required Python modules
   - `pip install -r path_to_cogstat_source\requirements.txt`
+  - Resolve Win 8.1 PyQt5 issue ([issue 160](https://github.com/cogstat/cogstat/issues/160))
 - InnoSetup
   - https://jrsoftware.org/isinfo.php
   - If some CogStat languages are not included in the default language set of InnoSetup (C:\Program Files (x86)\Inno Setup 6\Languages\), you can download additional languages from here: https://www.jrsoftware.org/files/istrans/ and copy them to C:\Program Files (x86)\Inno Setup 6\Languages\ folder
