@@ -1,6 +1,6 @@
 (New in v2.1)
 
-### What these demo data can be used for?
+### What can these demo data be used for?
 
 Several demo datasets are distributed with CogStat. These data can be used to check the abilities of CogStat.
 
@@ -11,7 +11,7 @@ Many of these datasets are supplementary materials of popular statistics textboo
 Open these files from `Data > Open demo data file...`, then analyze the data in the usual way.
 
 Note that:
-* **Not all files can be opened.** For example, some csv files include leading lines before the actual data, and this cannot be handled easily in an automatic data importing solution. Similarly, some xls files include not only the data, but some additional cells with calculations, and because of these cells the automatic data import routines cannot open the file.
+* **Not all files can be opened.** For example, some csv files include leading lines before the actual data, and this cannot be handled easily in an automatic data importing solution. Similarly, some xls files include not only the data, but some additional cells with calculations, and because of these cells, the automatic data import routines cannot open the file.
 * **Not all files include measurement level information.** The files are the original files of those textbooks or software packages, and many of them do not include the measurement level information.
 
 ### List of available datasets
