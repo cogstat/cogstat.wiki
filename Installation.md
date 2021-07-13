@@ -11,6 +11,7 @@ If you don't know what the [Jupyter Notebook](Jupyter-Notebook) is, then install
 
 1. Download and install your favorite Python distribution (e.g. [WinPython](https://winpython.github.io/) or [Anaconda](https://www.anaconda.com/))
 2. [Download the CogStat Python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it: `pip install cogstat-version.tar.gz` (use the version number of your downloaded file).
+    - Anaconda users should use the Anaconda prompt for the installation.
 3. Now you can use [CogStat in Jupyter Notebook](Jupyter-Notebook).
 
 ***
