@@ -1,4 +1,4 @@
-Choose the `Analysis > Explore relation of variable pair` manu, and choose the variables you want to analyze, then hit OK.
+Choose the `Analysis > Explore relation of variable pair` menu, and choose the variables you want to analyze, then hit OK.
 
 * If you choose more than two variables, all possible pairs will be explored.
 * If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
@@ -31,5 +31,3 @@ On scatter plots the size of a dot is proportional with the number of cases with
 |Population parameters| | |Contingency table (confidence interval, multinomial proportions with Goodman method) (new in v2.0)
 |[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|
 |[Hypothesis test](Hypothesis-tests) and (new in v2.0) [sensitivity power analyses](Power-analysis)|p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and (new in v2.0) [sensitivity power analyses](Power-analysis)
-
-
