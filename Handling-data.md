@@ -29,21 +29,19 @@ If measurement level is not available, it will be set as `unk` (unkown), and for
 
 CogStat can import data from several file formats.
 
-File formats where measurement level should be set in a separate second row:
-- Excel spreadsheet .xls and .xlsx files
-- OpenDocument Spreadsheet .ods files
-- Text .csv, .txt, tsv., .dat, .log files
-- (Note that unless you use a spreadsheet software, statistical software packages will not store the measurement level in these file formats.)
-
-File formats where the measurement level can be set in the software (since CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them before loading the data to CogStat):
-- SPSS .zsav and .por files
-- JASP .jasp files
-- jamovi .omv files
-
-File formats where the measurement level is not available:
-- R .rdata, .rds, and .rda files
-- SAS .sas7bdat and .xpt files
-- STATA .dta files
+- File formats where measurement level should be set in a separate second row:
+    - Excel spreadsheet .xls and .xlsx files
+    - OpenDocument Spreadsheet .ods files
+    - Text .csv, .txt, tsv., .dat, .log files
+    - (Note that unless you use a spreadsheet software, statistical software packages will not store the measurement level in these file formats.)
+- File formats where the measurement level can be set in the software (since CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them before loading the data to CogStat):
+    - SPSS .zsav and .por files
+    - JASP .jasp files
+    - jamovi .omv files
+- File formats where the measurement level is not available:
+    - R .rdata, .rds, and .rda files
+    - SAS .sas7bdat and .xpt files
+    - STATA .dta files
 
 Note that data of any other software can be imported into CogStat, when the data are exported to any of these formats.
 
@@ -98,7 +96,9 @@ In the csv file the cells should be separated by tabs, and the [decimal separato
 
 There are two possibilities to import your data to CogStat:
 
-* Open your file by using the `Data > Open data file...` menu, or by dragging and dropping your file to the CogStat window.
+* Open your file
+    * by using the `Data > Open data file...` menu, 
+    * or by dragging and dropping your file to the CogStat window.
 * If you use a spreadsheet software, you can copy and paste your data.
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
     * The decimal separator should be dot (i.e., [not comma, or other signs](https://en.wikipedia.org/wiki/Decimal_separator#/media/File:DecimalSeparator.svg)). ([This might change in later releases](https://github.com/cogstat/cogstat/issues/98).) If your spreadsheet software uses other separator than dot, change your settings to modify the separator (see how to do it in [MicroSoft Office Excel](https://support.office.com/en-us/article/change-the-character-used-to-separate-thousands-or-decimals-c093b545-71cb-4903-b205-aebb9837bd1e) or in [LibreOffice Calc](https://help.libreoffice.org/Common/Languages)).
