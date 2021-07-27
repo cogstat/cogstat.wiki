@@ -2,6 +2,10 @@ Sometimes different programs use different solutions (e.g., different hypothesis
 
 Here we list some of the differences in the calculations between CogStat and other statistical programs.
 
+## Confidence interval of the mean
+
+Different methods can be used to calculate the CI of the mean: z-value-based solution (when SD is known and the sample is large (>30), and t-value-based solution, when SD is not known, and the sample is potentially small (see more details [here](https://en.wikipedia.org/wiki/Confidence_interval#Basic_steps)). CogStat uses the t-value-based solution, while other software packages (e.g., jamovi) may use the z-value-based solution.
+
 ## Standard deviation of the sample and the population
 
 For the standard deviation of the sample the [Bessel's correction](https://en.wikipedia.org/wiki/Bessel%27s_correction) shouldn't be used, so CogStat doesn't use it for sample properties. Find more information about the methods [here](https://en.wikipedia.org/wiki/Standard_deviation#Estimation).
