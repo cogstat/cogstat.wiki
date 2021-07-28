@@ -35,8 +35,9 @@ Many part of the code needs refactoring, partly because in former phases of the 
 
 When adding new functions it should include:
 * Implementing the new function in the core analysis part - appropriate method in the cogstat.py file
-* GUI for the function if relevant
+* [GUI](Considerations-for-the-GUI) for the function if relevant
 * Unit tests for the function
+    * Validation of the results, see the test/test_stat.py docstring
 * Documentation for the wiki and for the Jupyter notebook
 
 ## Docstrings
