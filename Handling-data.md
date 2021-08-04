@@ -40,12 +40,12 @@ CogStat can import data from several file formats.
     - **SPSS .sav, .zsav, and .por files**
     - **JASP .jasp files**
     - **jamovi .omv files**
-    - (Since CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them before loading the data file to CogStat.)
+    - Since CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them before loading the data file to CogStat.
 - File formats where the measurement level is not available:
     - **R .rdata, .rds, and .rda files**
     - **SAS .sas7bdat and .xpt files**
     - **STATA .dta files**
-    - (Since CogStat relies on the measurement level of the variables to decide which analyses to run, it is not recommended to use these file formats unless it is still a better option for you than the other file formats.)
+    - Since CogStat relies on the measurement level of the variables to decide which analyses to run and this information is not available in those file formats, it is not recommended to use these file formats unless it is still a better option for you than the other file formats.
 
 
 Note that data of any other software can be imported into CogStat, when the data can be exported to any of these formats.
