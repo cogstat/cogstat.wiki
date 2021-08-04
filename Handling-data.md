@@ -30,21 +30,21 @@ If measurement level is not available, it will be set as `unk` (unkown), and for
 CogStat can import data from several file formats.
 
 - File formats where measurement level should be set in a separate second row:
-    - Excel spreadsheet .xls and .xlsx files
+    - **Excel spreadsheet .xls and .xlsx files**
         - If there are multiple sheets in your file, the first sheet will be imported.
-    - OpenDocument Spreadsheet .ods files
+    - **OpenDocument Spreadsheet .ods files**
         - If there are multiple sheets in your file, the first sheet will be imported.
-    - Text .csv, .txt, tsv., .dat, .log files
+    - **Text .csv, .txt, tsv., .dat, and .log files**
        - If you save it from your spreadsheet, make sure that the measurement level row is included (see below). If you save it from other software (e.g., SPSS), then the measurement level will not be included,therefore, we do not recommend this file format.
 - File formats where the measurement level can be set in the software and can be saved in the file format:
-    - SPSS .zsav and .por files
-    - JASP .jasp files
-    - jamovi .omv files
+    - **SPSS .sav, .zsav, and .por files**
+    - **JASP .jasp files**
+    - **jamovi .omv files**
     - (Since CogStat relies on the measurement level of the variables to decide which analyses to run, it is essential to set the measurement levels of the variables and save them before loading the data file to CogStat.)
 - File formats where the measurement level is not available:
-    - R .rdata, .rds, and .rda files
-    - SAS .sas7bdat and .xpt files
-    - STATA .dta files
+    - **R .rdata, .rds, and .rda files**
+    - **SAS .sas7bdat and .xpt files**
+    - **STATA .dta files**
     - (Since CogStat relies on the measurement level of the variables to decide which analyses to run, it is not recommended to use these file formats unless it is still a better option for you than the other file formats.)
 
 
