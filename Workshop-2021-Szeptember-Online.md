@@ -10,14 +10,18 @@ A workshopot elsősorban a statisztikát és adatelemzést is tanító kollégá
 
 A workshopot Krajcsi Attila vezeti.
 
+***
+
+**Jelentkezés** Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.)
+
+**Előkészületek** A workshop előtt kérjük, töltsd le és telepítsd a [CogStat](https://www.cogstat.org/)-ot. Ha problémád adódna a telepítéssel, keresd [Krajcsi Attilát](mailto:krajcsi@gmail.com).
+
 **A workshop tervezett menete**
 * A szoftver használatának technikai részletei (telepítés, adatkezelés, elemzések indítása, kimenet kezelése, stb.)
 * A szoftver megkülönböztető tulajdonságai
     * Automatikus elemzés
     * Kimenet felépítése és kialakításának szempontjai
 * Oktatás CogStattal
-
-**Előkészületek** A workshop előtt kérjük, töltsd le és telepítsd a [CogStat](https://www.cogstat.org/)-ot. Ha problémád adódna a telepítéssel, keresd [Krajcsi Attilát](mailto:krajcsi@gmail.com).
 
 **Hasznos linkek**
 * www.cogstat.org
@@ -27,5 +31,3 @@ A workshopot Krajcsi Attila vezeti.
 * [Hozzájárulói dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
 **A workshop után** Kérünk, hogy küldj egy rövid visszajelzést a workshopról az alábbi [nagyon rövid kérdőív](https://forms.gle/AkaZdA4WHyQfhUU67) kitöltésével.
-
-**Jelentkezés** Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.)
