@@ -7,7 +7,7 @@ Statistics teaching
 - [Technology Innovations in Statistics Education](https://escholarship.org/uc/uclastat_cts_tise)
 - [Consortium for the Advancement of Undergraduate Statistics Education (CAUSE)](https://www.causeweb.org/cause/)
 - [Statkat](https://statkat.com/)
-- [International Collaboration for Research on Statistical Reasoning, Thinking, and Literac](http://srtl.info/)
+- [International Collaboration for Research on Statistical Reasoning, Thinking, and Literacy](http://srtl.info/)
 - [International Association for Statistical Education](http://iase-web.org/)
 - [Common Online Data Analysis Platform (CODAP)](https://codap.concord.org/)
 - [Gapminder](https://www.gapminder.org/)
