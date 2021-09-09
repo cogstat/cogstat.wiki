@@ -2,7 +2,9 @@
 
 **Helyszín** Google Meet. A linket a regisztrált résztvevők emailen kapják majd meg.
 
-**A workshopról** A statisztika tanítása az egyik legnagyobb kihívást jelentő feladat pszichológia szakon, és sok más szakon is az egyetemi oktatásban. Az oktatásnál kritikus, hogy milyen szoftvert választunk. Egy fontos szempont, hogy olyan szoftvert használjunk, amely nem áll az útba, és segíti megérteni a számítások mögött meghúzódó szempontokat. A CogStat egy automatikus elemző szoftver, amely sok hallgató visszajelzése alapján átláthatóbb módon mutatja be az eredményeket, és az egyedi (vagyis nem automatikus) elemző szoftverekhez képest sokkal könnyebb és gyorsabb elemzést tesz lehetővé.
+**A CogStatról** A CogStat egy automatikus elemző szoftver, amely sok hallgató visszajelzése alapján átláthatóbb módon mutatja be az eredményeket, és az egyedi (vagyis nem automatikus) elemző szoftverekhez képest sokkal könnyebb és gyorsabb elemzést tesz lehetővé. Az órákon vagy a házi feladatok megoldása során több idő marad a koncepcionális kérdések megértésére, és kevésbé kell a mechanikus részletekkel foglalkozni, vagy épp kitalálni, hogy melyik menüpontban kell egy adott elemzést keresni.
+
+**A workshopról** A statisztika tanítása az egyik legnagyobb kihívást jelentő feladat pszichológia szakon, és sok más szakon is az egyetemi oktatásban. Az oktatásnál kritikus, hogy milyen szoftvert választunk. Egy fontos szempont, hogy olyan szoftvert használjunk, amely nem áll az útba, és segíti megérteni a számítások mögött meghúzódó szempontokat.
 
 A workshop bemutatja a CogStat szoftvert, a mögötte lévő megfontolásokat, és speciális javaslatokat tesz az oktatásban való használatával kapcsolatban. A workshop során többek közt kipróbáljuk a szoftvert, megbeszéljük a használattal kapcsolatos specifikus megoldásokat, bemutatjuk a CogStat megkülönböztető tulajdonságait, áttekintjük az oktatással kapcsolatos sajátos megoldásokat. 
 
