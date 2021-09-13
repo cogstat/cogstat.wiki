@@ -14,7 +14,7 @@ A workshopot Krajcsi Attila vezeti.
 
 ***
 
-**Jelentkezés** Az esemény ingyenes, de a korlátozott férőhely miatt jelentkezéshez kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.)
+**Jelentkezés** Sajnos a workshop már megtelt. Az érdeklődésre való tekintettel meghirdettünk egy [újabb, azonos tartalmú workshopot szeptember 22-re](https://github.com/cogstat/cogstat/wiki/Workshop-2021-Szeptember-22-Online), amelyre szeretettel várjuk a további érdeklődőket!
 
 **Előkészületek** A workshop előtt kérjük, töltsd le és telepítsd a [CogStat](https://www.cogstat.org/)-ot. Ha problémád adódna a telepítéssel, keresd [Krajcsi Attilát](mailto:krajcsi@gmail.com).
 
