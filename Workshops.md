@@ -1,5 +1,6 @@
 ## 2021
 
+- [Workshop for statistics teachers](Workshop-2021-Szeptember-22-Online) 22 September 2021, Online (in Hungarian)
 - [Workshop for statistics teachers](Workshop-2021-Szeptember-Online) 20 September 2021, Online (in Hungarian)
 - [Workshop for psychology BA students](Workshop-2021-Június-Online) 9 June 2021, Online (in Hungarian)
 - [Workshop for psychology BA students](Workshop-2021-Május-Online) 13 May 2021, Online (in Hungarian)
