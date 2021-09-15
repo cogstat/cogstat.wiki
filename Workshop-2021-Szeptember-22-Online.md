@@ -30,6 +30,6 @@ A workshopot Krajcsi Attila vezeti.
 * [Bevezető diasor](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
 * [Felhasználói dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
     * [A CogStat oktatással kapcsolatos oldala a felhaszálói dokumentációban](https://github.com/cogstat/cogstat/wiki/Teaching-with-CogStat)
-* [Hozzájárulói dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
+* [Dokumentáció közreműködőknek](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
 **A workshop után** Kérünk, hogy küldj egy rövid visszajelzést a workshopról az alábbi [nagyon rövid kérdőív](https://forms.gle/AkaZdA4WHyQfhUU67) kitöltésével.
