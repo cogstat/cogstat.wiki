@@ -19,6 +19,7 @@
         * [Standardized effect sizes](Standardized-effect-sizes)
         * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
+    * [Filter outliers](Filter-outliers)
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Pivot table](Pivot-table)
