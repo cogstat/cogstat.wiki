@@ -14,7 +14,7 @@ In CogStat, MAD is calculated as `median(abs(values - median(sample))) / 0.67448
 
 Rejection criterion value of 2.5 was chosen after the recommendation of Leys et al. (2013).
 
-See more details in the [MAD Wikipedia article](https://en.wikipedia.org/wiki/Median_absolute_deviation) and in Leys et al. (2013).
+See more details in the [MAD Wikipedia article](https://en.wikipedia.org/wiki/Median_absolute_deviation) and in [Leys et al. (2013)](https://doi.org/10.1016/j.jesp.2013.03.013).
 
 ## References
 Leys, C., Ley, C., Klein, O., Bernard, P., & Licata, L. (2013). Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median. Journal of Experimental Social Psychology, 49(4), 764–766. [https://doi.org/10.1016/j.jesp.2013.03.013](https://doi.org/10.1016/j.jesp.2013.03.013)
