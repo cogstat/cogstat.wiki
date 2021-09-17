@@ -1,0 +1,21 @@
+To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, then hit OK. To remove filtering, choose `Filter outliers...`, remove all variables from the `Selected variables` list, and hit OK.
+
+* Outliers will be detected in each selected variables, independent of other variables.
+* All cases that are identified as outlier in any of the selected variables will be removed from the following analyses.
+* (New in v2.2) A value is an outlier if it is more extreme than the median ± 2.5 × MAD. ([See details below.](#information-about-the-mad-method))
+    * In former CogStat versions, a value was an outlier if it was more extreme than the mean ± 2 × SD.
+* In the following analyses, the filtered cases will be ignored, unless a new filtering criterion is set. When the outlier filtering is active, there is a short message about the variables the filtering is based on at the top of the output of all analyses.
+
+## Information about the MAD method
+
+[Median absolute deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation) is a robust measure of variability. While the often used mean ± 2 × SD is sensitive to the outliers (yes, the method with which we filter the outlier is sensitive to those outliers), the median based solution is not.
+
+In CogStat, MAD is calculated as `median(abs(values - median(sample))) / 0.6744897501960817`.
+
+Rejection criterion value of 2.5 was chosen after the recommendation of Leys et al. (2013).
+
+See more details in the [MAD Wikipedia article](https://en.wikipedia.org/wiki/Median_absolute_deviation) and in Leys et al. (2013).
+
+## References
+Leys, C., Ley, C., Klein, O., Bernard, P., & Licata, L. (2013). Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median. Journal of Experimental Social Psychology, 49(4), 764–766. [https://doi.org/10.1016/j.jesp.2013.03.013](https://doi.org/10.1016/j.jesp.2013.03.013)
+
