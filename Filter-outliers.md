@@ -1,5 +1,8 @@
-To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, then hit OK. To remove filtering, choose `Filter outliers...`, remove all variables from the `Selected variables` list, and hit OK.
+How to set outlier-based filtering? 
+* To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, then hit OK.
+* To remove filtering, choose `Filter outliers...`, remove all variables from the `Selected variables` list, and hit OK.
 
+How does outlier-based filtering work in CogStat?
 * Outliers will be detected in each selected variables, independent of other variables.
 * All cases that are identified as outlier in any of the selected variables will be removed from the following analyses.
 * (New in v2.2) A value is an outlier if it is more extreme than the median ± 2.5 × MAD. ([See details below.](#information-about-the-mad-method))
