@@ -15,4 +15,4 @@ CogStat is designed to support statistics education:
 * [Demo data](Demo-data) are delivered in the CogStat installation
 * [Former workshops](workshops) include various materials for both students and teachers
 * Additional statistics teaching journals and other resources in [our collection](Data-analysis-and-statistics-resources)
-* If you have suggestions or ideas to improve CogStat, check our our [Documentation for contributors](Documentation-for-contributors)
+* If you have suggestions or ideas to improve CogStat, check out our [Documentation for contributors](Documentation-for-contributors)
