@@ -27,7 +27,7 @@ A workshopot Krajcsi Attila vezeti.
 
 **Hasznos linkek**
 * www.cogstat.org
-* [Bevezető diasor](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [Diasor a CogStat oktatásban való alkalmazásáról](https://docs.google.com/presentation/d/1vrqag3xaBW1nztx7KnJhDA-9dZCAKnaYe47RMxYSUDs/edit?usp=sharing)
 * [Felhasználói dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
     * [A CogStat oktatással kapcsolatos oldala a felhaszálói dokumentációban](https://github.com/cogstat/cogstat/wiki/Teaching-with-CogStat)
 * [Hozzájárulói dokumentáció](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
