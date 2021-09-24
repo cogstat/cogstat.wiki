@@ -68,6 +68,7 @@
   * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
   * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
   * [Box plots](Box-plots)
+  * [Choosing effect sizes](Choosing-effect-sizes)
   * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
   * [Other specific considerations](Other-specific-considerations)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
