@@ -8,4 +8,4 @@ Sensitivity power analysis is available for the following hypothesis tests (see 
 - Chi-squared test (effect size in w ([see the description of Phi φ for the w index](http://www.real-statistics.com/chi-square-and-f-distributions/effect-size-chi-square/)))
 - Paired t-test (effect size in d)
 - Two-sample t-test (effect size in d)
-- One-way ANOVA (effect size in f)
+- One-way ANOVA (effect size in eta-square and optionally in f)
