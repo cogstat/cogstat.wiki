@@ -3,7 +3,7 @@
 In most analyses the results are divided into three main sections and further subsections:
 
 1. **Raw data.** 
-    1. You'll find the number of **valid and missing cases** here.
+    1. You'll find the number of **valid and missing cases** here. In all analyses (new in v2.2), missing cases are removed and analyses are run only on valid cases.
     2. This part displays the **individual values graphically** without any further information. This is useful to get an impression of your data without any statistical aid, and check if the data have some [unexpected properties](Displaying-individual-data) (e.g., unexpected distribution, outliers, etc.).
 
 2. **Sample properties.** Strictly speaking, these are [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics), and in very rare cases, when you measure the whole population, these results show the population properties as well.
