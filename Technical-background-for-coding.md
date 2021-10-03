@@ -1,3 +1,7 @@
+See additional details in the docstrings of the modules, functions, classes, and methods, and see the comments in the code.
+
+Many part of the code needs refactoring, partly because, in former phases of the development, the technical and the conceptual/statistical solutions changed a lot.
+
 ## Python language
 * CogStat is written in Python 3 (and when needed, in R)
     * Python is used, because it is a free, high level, general language, that is becoming more popular among scientist and also its statistical modules are improving
@@ -26,10 +30,6 @@
   * cogstat_config.py - various settings
   * cogstat_util.py - various functions used in several modules
   * test/test_stat.py - tests for the statistical functions
-
-See additional details in the docstrings of the modules, functions, classes, and methods, and see the comments in the code.
-
-Many part of the code needs refactoring, partly because in former phases of the development the technical and the conceptual/statistical solutions changed a lot.
 
 ## Adding new functions
 
