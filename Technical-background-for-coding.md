@@ -27,7 +27,7 @@
   * cogstat_util.py - various functions used in several modules
   * test/test_stat.py - tests for the statistical functions
 
-Some additional details are partly available in the code comments and docs.
+See additional details in the code docstrings of the modules, functions, classes, and methods, and in the comments of the code.
 
 Many part of the code needs refactoring, partly because in former phases of the development the technical and the conceptual/statistical solutions changed a lot.
 
