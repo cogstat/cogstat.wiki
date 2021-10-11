@@ -45,9 +45,10 @@
 * [Workshops](workshops)
 * Discuss CogStat on [Facebook](https://www.facebook.com/cogstat/) or on [Twitter](https://twitter.com/CogStat)
 * Ask any questions about CogStat on our [Discussions forum](https://github.com/cogstat/cogstat/discussions)
+* Get notification when new release is out by subscribing our [notification list](https://groups.google.com/g/cogstat-announcement/) or our [discussion forum](https://github.com/cogstat/cogstat/discussions/155)
 * [Request a new feature](Suggest-a-new-feature)
 * [Report a bug](Report-a-bug)
-* [Find alternative software](Other-useful-statistical-programs) for other specific tasks CogStat cannot handle
+* [Find alternative software](Other-useful-statistical-programs) for other specific tasks that CogStat cannot handle
 * [Contact us](Contact-us)
 
 ## [Documentation for contributors](Documentation-for-contributors)
