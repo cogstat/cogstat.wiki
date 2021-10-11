@@ -3,9 +3,12 @@
 CogStat strings are stored on [POEditor](https://poeditor.com/join/project/lgpFkIh0FZ). You can edit the translated strings there, and they will be available in the next release of CogStat.
 
 * Head to the [CogStat POEditor project page](https://poeditor.com/join/project/lgpFkIh0FZ).
-* Sing up for a free POEditor account, if you don't have yet.
-* Select the language and join the project.
-* After the approval you can start translating the strings.
+* For new translators:
+    * Sing up for a free POEditor account, if you don't have yet.
+    * Select the language and join the project.
+    * After the approval you can start translating the strings.
+* Use POEditor to translate the new strings or improve previous translations.
+* New strings are often the modifications of previous strings. In those cases, you may search for fragments of the new string to see the translation of the previous version of that string.
 
 If you want to be informed when new strings are available to be localized or some localization related news, subscribe to our [localization mailing list](https://groups.google.com/forum/#!forum/cogstat-localization).
 
