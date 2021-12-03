@@ -1,4 +1,8 @@
-There are journals or other resources that could give inspiration or empirical evidence for specific ways to display, analyze or handle data.
+There are books, journals, or other resources that could give inspiration or empirical evidence for specific ways to display, analyze or handle data.
+
+Books
+- [Open statistics textbooks at LibreTexts](https://stats.libretexts.org/Bookshelves)
+- [Mathematics textbook at Open Textbook Library](https://open.umn.edu/opentextbooks/subjects/mathematics)
 
 Statistics teaching
 - [Journal of Statistics Education](https://ww2.amstat.org/publications/jse/)
@@ -22,7 +26,6 @@ Data analysis and statistics
 - [Frontiers in Applied Mathematics and Statistics: Quantitative Psychology and Measurement](http://journal.frontiersin.org/journal/applied-mathematics-and-statistics/section/quantitative-psychology-and-measurement)
 - [Advances in Methods and Practices in Psychological Science](https://www.psychologicalscience.org/publications/ampps)
 - [List of](https://en.wikipedia.org/wiki/List_of_statistics_journals) and [comparison of](https://en.wikipedia.org/wiki/Comparison_of_statistics_journals) statistical journals at Wikipedia
-- [Open statistics textbooks at LibreTexts](https://stats.libretexts.org/Bookshelves)
 
 Software
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
