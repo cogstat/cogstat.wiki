@@ -65,8 +65,8 @@ Follow these steps to install and run CogStat on Linux:
         * On other distributions the package names may differ.
 -->
 1. [Download the CogStat python package](https://docs.google.com/forms/d/1xZ3Ma-F1ScKjQYNTTBAljqQMOzSNVYaU19fvLQgdtaM/viewform?usp=send_form) (.tar.gz file), and install it:
-    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file). (Or you can add this command to your menu via the menu editor of your desktop environment.)
+    * On a Debian or an Ubuntu based distribution use the command line: `sudo pip3 install cogstat-version.tar.gz` (use the version number of your downloaded file).
 2. Run CogStat
     * If you want to run the GUI, run this line from the command line or from your application starter: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`.
-        * You can create a shortcut for it, too. If you need an icon, you can download it from [here](https://github.com/cogstat/cogstat/tree/master/cogstat/resources).
+        * Alternatively, you can add the command above to your menu via the menu editor of your desktop environment, or you can create a shortcut for the command too. If you need an icon, you can download it from [here](https://github.com/cogstat/cogstat/tree/master/cogstat/resources).
     * If you want to use [CogStat in Jupyter Notebook](Jupyter-Notebook), it is already available.
