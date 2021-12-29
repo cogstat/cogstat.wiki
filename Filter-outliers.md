@@ -1,6 +1,6 @@
 How to set outlier-based filtering? 
 * To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, then hit OK.
-     * CogStat will select the outliers per variable. It displays the threshold values for being outliers, list the cases that are excluded, and (new in v2.3) displays graphically the excluded and included cases with the thresholds.
+     * CogStat will select the outliers per variable. It displays the threshold values for being outliers, list the cases that are excluded, and (new in v2.3) displays graphically the excluded and included cases together with the thresholds.
 * To remove filtering, choose `Filter outliers...`, remove all variables from the `Selected variables` list, and hit OK.
 
 How does outlier-based filtering work in CogStat?
