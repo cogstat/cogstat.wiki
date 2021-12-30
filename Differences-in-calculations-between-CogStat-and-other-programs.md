@@ -28,7 +28,7 @@ CogStat uses the [Yates's correction for continuity](https://en.wikipedia.org/wi
 CogStat calculates the Cramer's V with the continuity correction, which is the default version both in scipy.stats and pingouin modules. You'll find the version without the continuity correction in jamovi.
 
 ## Levene's test
-Various versions of the Levene's test are available. CogStat uses the Brown–Forsythe version where median instead of mean is used to calculate the spread. Sometimes this version is termed as the Brown–Forsythe test. See more information in our [issue tracker](https://github.com/cogstat/cogstat/issues/56) and in the [Wikipedia article](https://en.wikipedia.org/wiki/Levene%27s_test).
+Various versions of the Levene's test are available. CogStat uses the Brown–Forsythe version where median instead of mean is used to calculate the spread. (Mean is used in jamovi.) Sometimes this version is termed as the Brown–Forsythe test. See more information in our [issue tracker](https://github.com/cogstat/cogstat/issues/56) and in the [Wikipedia article](https://en.wikipedia.org/wiki/Levene%27s_test).
 
 ## Additional differences
 There could be other differences between some implementations of the same tests, because different versions of the same tests could be used. See some background about [Wilcoxon signed-rank test](https://github.com/cogstat/cogstat/issues/31) and [McNemar test](https://github.com/cogstat/cogstat/issues/55).
