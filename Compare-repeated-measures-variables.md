@@ -13,7 +13,7 @@ The following results will be calculated (see also the [common elements of the r
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
 |Sample size | Number of valid cases | Number of valid cases | Number of valid cases
-|Raw data|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
+|Graphs of the raw data|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
