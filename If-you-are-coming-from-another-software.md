@@ -7,7 +7,7 @@ Here, we summarize the few essential differences.
 CogStat does not have its own data editor.
 
 * You can use either a **spreadsheet software** or **other statistical packages** to store and handle your data.
-* Using these data sources is pretty simple. You can **either drag and drop your data file**, **or you can copy and paste your data**, and you're good to go.
+* Using these data sources is pretty simple. You can **either drag and drop your data file**, **or you can copy and paste your data**, and you're good to go. Because [CogStat supports a series of data file formats](Handling-data#available-file-formats), there's a chance that you can use your former data files in their current forms.
 
 Find more information on the [Handling data](Handling-data) page.
 
