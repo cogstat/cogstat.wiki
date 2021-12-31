@@ -1,6 +1,8 @@
-If you are familiar with other statistical software packages, you may want to know how CogStat is different and how you should do things differently.
+It is worth to use (even partially) CogStat because automatic analysis is fast, and less error prone and optimized output is easier to understand, review, and copy to a report. Also, you may find additional relevant and important details about your data that you would not have checked for otherwise.
 
-Here, we summarize the few essential differences.
+It is easy to start using CogStat because there's a chance that your former data file format is supported, so you can start using your previous data and because, technically, CogStat is quite simple to use.
+
+However, in an automatic analysis software, things may work a bit differently. Here, we briefly summarize the essential differences between CogStat and individual analysis software packages. If you understand these few key differences, then you're ready to use CogStat for analyzing your data.
 
 ## Storing your data
 
@@ -46,6 +48,10 @@ Find more information on the [Common elements of the analysis results](Common-el
 ## APA style
 
 When relevant, CogStat usually presents the results in APA style, so instead of hunting for appropriate df values, etc., in large tables, you can **simply copy and paste the results to your report**.
+
+## Optional need for additional individual analysis
+
+While automatic analysis can provide appropriate results in most cases, in some other cases, you may spot some peculiar details about your data, and you may decide that additional specific analyses are needed. In these cases, you can use your favorite individual analysis software to run some follow-up analyses. See more details about how [automatic and individual analysis software packages can be used together](Using-automatic-and-individual-analysis-software-packages). 
 
 ## Saving the results
 
