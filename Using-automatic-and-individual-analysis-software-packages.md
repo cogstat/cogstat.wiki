@@ -7,7 +7,7 @@ Both types of analyses have their advantages and drawbacks.
 * In an automatic analyses software, it is fast to run the typical analyses, the analysis can be more precise, and the computer may help the user to chose more appropriate methods than the user have chosen otherwise. However, there may be special scenarios that the computer does not recognize, e.g., the data violates some assumption but the procedure that is used to detect the violation misses it.
 * Contrarily, in an individual analysis software, the user can control all the details. This provides more possibilities, but at the same time, it comes with more responsibility, too. Also, in an individual analysis software, the data analysis takes more time.
 
-## Which kind of software to use?
+## Which type of software to use?
 
 We recommend to use both. And the specific choice depends on the specific circumstances.
 
