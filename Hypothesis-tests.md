@@ -18,6 +18,7 @@ Currently CogStat supports the following hypothesis tests (tests in parenthesis 
 1. Mauchly's sphericity test (assumption)
 1. Holm-Bonferroni corrected post-hoc tests
 1. Friedman test
+1. Durbin-Conover test
 1. McNemar's test
 1. Cochran Q-test
 
