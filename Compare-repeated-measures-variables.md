@@ -39,6 +39,4 @@ For individual data plots [values of a single case are connected](Displaying-ind
 |[Hypothesis test](Hypothesis-tests) for two factors|[Repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)||
 
 ## Limitations
-* CogStat only supports one-way comparisons at the moment.
 * Hypothesis test for non dichotomous nominal variable comparison is missing.
-* No post-hoc tests for Friedman's test yet.
