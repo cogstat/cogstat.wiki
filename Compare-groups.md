@@ -30,5 +30,4 @@ The following results will be calculated (see also the [common elements of the r
 |[Hypothesis test](Hypothesis-tests) for two or more grouping variables|[Two-way ANOVA](https://en.wikipedia.org/wiki/Two-way_analysis_of_variance) or multi-way ANOVA ||
 
 ## Limitations
-* CogStat version 1.9 only supports one- and two-way comparisons at the moment. (This is extended in version 2.0.)
-* No post hoc tests for two-way ANOVA yet.
+* No post hoc tests for multi-way ANOVA yet.
