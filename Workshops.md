@@ -1,3 +1,7 @@
+## 2022
+
+- [Workshop for diffusion analysis users](Workshop-2022-April-Lyon) 21 April 2022, Lyon, France
+
 ## 2021
 
 - [Workshop for statistics teachers](Workshop-2021-Szeptember-22-Online) 22 September 2021, Online (in Hungarian)
