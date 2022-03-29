@@ -1,4 +1,11 @@
-Currently CogStat supports the following hypothesis tests (tests in parenthesis are listed in several categories):
+CogStat supports a series of hypothesis tests.
+
+* For the Bayesian tests, CogStat uses the default priors as in [JASP](https://jasp-stats.org/), so that the two software gives the same result (unless you modify the priors in JASP).
+* See more details about the special version of some hypothesis tests on the [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs) page.
+
+## Available tests
+
+Currently CogStat supports the following hypothesis tests (tests in parenthesis are included in several analysis):
 
 [Explore a variable](Explore-variable):
 1. Shapiro-Wilk test
