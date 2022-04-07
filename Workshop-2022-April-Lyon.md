@@ -1,6 +1,6 @@
 **Date** 21 April 2022, 10:00-12:00 (depending on the questions, the workshop may be a bit longer)
 
-**Venue** TBA Lyon, France
+**Venue** Room F28, Neurocampus, Bâtiment 462, Centre Hospitalier Le Vinatier 95 Bd Pinel (entrée principale) Bron. Lyon, France.
 
 **About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery. The workshop is recommended for researchers and students in cognitive science areas who are not familiar with the diffusion models yet, but want to make their first steps and plan to apply these methods in their work. The workshop is lead by Attila Krajcsi.
 
