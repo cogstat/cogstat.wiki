@@ -3,9 +3,10 @@ See additional details in the docstrings of the modules, functions, classes, and
 Many part of the code needs refactoring, partly because, in former phases of the development, the technical and the conceptual/statistical solutions changed a lot.
 
 ## Python language
-* CogStat is written in Python 3 (and when needed, in R)
+* CogStat is written in Python (and when needed, in R)
     * Python is used, because it is a free, high level, general language, that is becoming more popular among scientist and also its statistical modules are improving
-    * When appropriate function is not available in Python, R is used occasionally (at this point, all R parts have been removed, but in future versions we're ready to include them again if a required procedure is not available in Python, and if we don't want to implement it)
+    * When appropriate function is not available in Python, R can be used (at this point, all previous R parts have been removed, but in future versions we're ready to include them again if a required procedure is not available in Python, and if we don't intend to implement it)
+* We (mostly) use [PEP 8 coding style](https://peps.python.org/pep-0008/).
 
 ## Main Python packages used by CogStat
 * pandas - handling the data
@@ -31,12 +32,12 @@ Many part of the code needs refactoring, partly because, in former phases of the
   * cogstat_util.py - various functions used in several modules
   * test/test_stat.py - tests for the statistical functions
 
-## Adding new functions
+## Adding new features
 
-When adding new functions it should include:
-* Implementing the new function in the core analysis part - appropriate method in the cogstat.py file
-* [GUI](Considerations-for-the-GUI) for the function if relevant
-* Unit tests for the function
+When adding new features it should include:
+* Implementing the new feature in the core analysis part
+* [GUI](Considerations-for-the-GUI) for the feature if relevant
+* Unit tests for the feature
     * Validation of the results, see the test/test_stat.py docstring
 * Documentation for the wiki and for the Jupyter notebook
 
