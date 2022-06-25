@@ -19,8 +19,9 @@ On scatter plots the size of a dot is proportional with the number of cases with
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
 |Descriptive data|Equation of the linear regression line| |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table) (case count)<br>Contingency table (percentage)
-|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
 |Graphs of the data|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) with regression line| |
+|[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient)|[Cramér's V](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_V)
+|[Residual analysis](https://en.wikipedia.org/wiki/Errors_and_residuals)|(New in v2.3) Residual plot and histogram of residuals| |
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
 
@@ -28,6 +29,8 @@ On scatter plots the size of a dot is proportional with the number of cases with
 
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
-|Population parameters| | |Contingency table (confidence interval, multinomial proportions with Goodman method)
+|Assumptions of inferential methods|(New in v2.3) Henze-Zirkler test of [multivariate normality](https://en.wikipedia.org/wiki/Multivariate_normal_distribution)<br><br>(New in v2.3) Koenker's test and [White's test](https://en.wikipedia.org/wiki/White_test) of [homoscedasticity](https://en.wikipedia.org/wiki/Homoscedasticity_and_heteroscedasticity)| |
+|Population parameters|(New in v2.3) Slope and intercept point estimations with 95% confidence intervals| |Contingency table (confidence interval, multinomial proportions with Goodman method)
+|Graphs of the population parameters|(New in v2.3) Linear regression line with 95% confidence interval||
 |[Standardized effect sizes](Standardized-effect-sizes)|[Pearson](https://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient) and [Spearman](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) correlation coefficient, and their confidence intervals|[Spearman correlation coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) and its confidence interval|
-|[Hypothesis test](Hypothesis-tests) and [sensitivity power analyses](Power-analysis)|p values for correlation coefficients|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and [sensitivity power analyses](Power-analysis)
+|[Hypothesis test](Hypothesis-tests) and [sensitivity power analyses](Power-analysis)|p values for correlation coefficients<br><br>(New in v2.3) Bayesian hypothesis test for Pearson correlation|p value for correlation coefficient|[Chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test) and [sensitivity power analyses](Power-analysis)
