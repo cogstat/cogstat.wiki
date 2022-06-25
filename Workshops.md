@@ -1,5 +1,6 @@
 ## 2022
 
+- [Workshop for psychology BA students about regression analysis](Workshop-2022-Október-Online) October 2022, Online (in Hungarian)
 - [Workshop for diffusion analysis users](Workshop-2022-April-Lyon) 21 April 2022, Lyon, France
 
 ## 2021
