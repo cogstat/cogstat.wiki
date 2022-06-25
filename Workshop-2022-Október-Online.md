@@ -10,7 +10,7 @@
 
 A CogStat egy automatikus statisztikai elemző szoftver, amely úgy lett megtervezve, hogy egyszerűen használható és könnyen érthető legyen. A program automatikusan ellenőrzi az előfeltételeket, majd ezek függvényében kiválasztja a legalkalmasabb eljárást. A kapott eredményeket jól strukturáltan, könnyen érthető ábrákkal jeleníti meg, azokkal a mutatókkal, amelyek valóban számítanak. Így mi arra tudunk fókuszálni, ami valóban lényeges: hogy megválaszoljuk a kutatási kérdésünket.
 
-A workshopon áttekintjük a CogStat-ot, kitérünk arra, hogy milyen megfontolások állnak a program hátterében, és hogy miben különbözik az olyan hagyományos adatelemző szoftverektől, amelyekkel már ti is találkoztatok (pl. SPSS vagy jamovi). A workshop második felében végigvesszük a CogStat használatát, hogy mit hol és hogyan tudunk elemezni pár kattintással.
+A workshopon áttekintjük a CogStat-ot, kitérünk arra, hogy milyen megfontolások állnak a program hátterében, és hogy miben különbözik az olyan hagyományos adatelemző szoftverektől, amelyekkel már ti is találkoztatok (pl. SPSS vagy jamovi). A workshop második felében végigvesszük a CogStat használatát, hogy mit hol és hogyan tudunk elemezni pár kattintással. Részletesen áttekintjük a regressziós elemzések menetét a szoftverben, részletesen tárgyalva, hogy melyik komponensnek mi a szerepe az értelmezésben.
 
 A workshopot [Szűcs Tamás](https://tomiszucs.github.io/) vezeti.
 
