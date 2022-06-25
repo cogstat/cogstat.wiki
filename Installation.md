@@ -1,3 +1,5 @@
+[Click here to get an email notification when a new version of CogStat is released.](https://forms.gle/vxFfuiQpG5nBZJSm9)
+
 ### Install and use CogStat on Windows
 
 1. If you update from a previous version, uninstall the previous CogStat first (uninstall is available in the Start menu). Parallel installed versions may not work.
