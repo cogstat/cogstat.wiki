@@ -1,8 +1,7 @@
 
 ## Workshop a regressziós elemzésről CogStat szoftverrel BA pszichológia hallgatóknak
 
-**Időpont** 2021 október. A pontos időpontről később döntünk.
-<!--- 9., 14.00-15:00 (a kérdésektől függően, ha van rá igény, lehet kissé hosszabb is)--->
+**Időpont** 2021 október 19. (szerda) 15:00-16:30 (a kérdésektől függően, ha van rá igény, lehet kissé hosszabb is)
 
 **Helyszín** Google Meet. A linket a regisztrált résztvevők emailen kapják majd meg.
 
