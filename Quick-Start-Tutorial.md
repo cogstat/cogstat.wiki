@@ -1,8 +1,8 @@
 # Install CogStat
 
-For Windows installation is the usual simple procedure: [download the installation file](Installation#install-cogstat-on-windows), install CogStat, and you can start it from the Start menu.
+[Download](https://www.cogstat.org/download.html) and install CogStat with a few clicks.
 
-For Linux and Mac installation see [this description](Installation#install-cogstat-on-linux).
+If needed, find more information about the [installation](Installation).
 
 # [Prepare your data](Handling-data)
 **Use some sample data.** If you want to test CogStat quickly without using your own data, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open demo data file...` menu, choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
