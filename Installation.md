@@ -53,13 +53,7 @@ After installing CogStat, you'll be able to use it in [Jupyter Notebook](Jupyter
         * On other distributions the package names may differ.
 -->
 
-### Install the preview versions of CogStat
-
-Preview versions (beta and release candidate) are our test releases before we release the final version. Using the preview version, you can try the new features and can give us feedback about the software.
-
-1. Go to the [Releases page](https://github.com/cogstat/cogstat/releases), and see if the latest release (the one at the top of the page) is a preview release (you can see a Pre-release label next to the version number).
-    * If not, then use our latest stable release and enjoy CogStat. Otherwise:
-2. From the Assets category, depending on your operating system, download the relevant .exe (for Windows), .dmg (for Mac), or .tar.gz (for Linux) file, and follow the OS-specific installation procedure as seen above.
+---
 
 ### Install CogStat in your existing Python installation for smaller installer size or to use it in Jupyter Notebook
 
@@ -74,3 +68,11 @@ Preview versions (beta and release candidate) are our test releases before we re
     * (Up to v2.2) Type in your console: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`
 4. Or use [CogStat in Jupyter Notebook](Jupyter-Notebook).
     * After installation, CogStat is available to use in Jupyter Notebook
+
+### Install the preview versions of CogStat
+
+Preview versions (beta and release candidate) are our test releases before we release the final version. Using the preview version, you can try the new features and can give us feedback about the software.
+
+1. Go to the [Releases page](https://github.com/cogstat/cogstat/releases), and see if the latest release (the one at the top of the page) is a preview release (you can see a Pre-release label next to the version number).
+    * If not, then use our latest stable release and enjoy CogStat. Otherwise:
+2. From the Assets category, depending on your operating system, download the relevant .exe (for Windows), .dmg (for Mac), or .tar.gz (for Linux) file, and follow the OS-specific installation procedure as seen above.
