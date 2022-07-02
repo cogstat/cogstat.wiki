@@ -1,19 +1,30 @@
-# Install CogStat
+# [Download and install CogStat](Installation)
 
 [Download](https://www.cogstat.org/download.html) and install CogStat with a few clicks.
 
-If needed, find more information about the [installation](Installation).
+If needed, find more information about the installation [here](Installation).
 
-# [Prepare your data](Handling-data)
-**Use some sample data.** If you want to test CogStat quickly without using your own data, you might use the sample data, stored as CogStat .csv files or as SPSS .sav files. From the `Data > Open demo data file...` menu, choose any .csv or .sav file there or in the subfolders, and click the `Open` button.
+# [Open data](Handling-data)
 
-**Prepare your data.** If you want to use your own data, make sure first that your data file is in the appropriate format for CogStat. Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either SPSS (or the free SPSS clone, [PSPP](https://www.gnu.org/software/pspp/)) or spreadsheet software (such as Excel, Google Spreadsheet or [LibreOffice Calc](https://www.libreoffice.org/)) to store your data. 
+### Use demo data
 
-### Option 1: Use SPSS to store your data.
-It is important that you should set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorrectly. After saving your data in SPSS, to open the data, simply use the `Data > Open data file...` menu or drag and drop the file to the CogStat window.
+If you want to test CogStat quickly without using your own data, you can use the [demo data](Demo-data) which includes datasets of other textbooks or software packages. From the `Data > Open demo data file...` menu, choose a folder and a data file, then click the `Open` button. (Note that some of the data files that are provided by other sources cannot be opened because they are not regular data files. In that case, choose another data file.)
 
-### Option 2: Use your spreadsheet editor for handling your data.
-So use your [LibreOffice Calc](https://www.libreoffice.org/), MS Excel, Google Spreadsheet or other spreadsheet software to handle your data. First, this seems a bit unusual, but in fact, many times it is more efficient than using the data editors of the statistical software packages.
+### Use your own data
+
+* Unlike most statistical software, CogStat will not handle your data editing tasks, because there are more efficient solutions for that. You can use either spreadsheet software (such as Excel, Google Spreadsheet or LibreOffice Calc) or various other statistical software packages (such as jamovi, JASP, SPSS, STATA, SAS) to store your data. See the list of supported file formats 
+[here](Handling-data#available-file-formats).
+
+* CogStat analyses your data automatically, and for deciding what to calculate, CogStat must know what the measurement levels of your variables are. Therefore, unlike in other software packages, it is essential that you set the measurement level of your variables. If you don't set the measurement levels, CogStat will assume that variables including text are nominal and numerical variables are interval data.
+
+**Option 1: Use a statistical software to store your data**
+* You can use your previous data files created in other software packages, and you can continue using that package for editing your data.
+* It is essential that you set the measurement levels of your variables before importing them to CogStat, otherwise CogStat may handle them incorrectly. Some statistical software packages cannot set the measurement levels or they cannot save them. Find more information about the preferred file formats [here](Handling-data#available-file-formats).
+* After saving your data in the other statistical package, open the data simply by using the `Data > Open data file...` menu or by dragging and dropping the file to the CogStat window.
+
+**Option 2: Use your spreadsheet editor for handling your data.**
+
+Use [LibreOffice Calc](https://www.libreoffice.org/), MS Excel, Google Spreadsheet or other spreadsheet software to handle your data. First, it may seem unusual to use another software for data handling, but spreadsheet software packages are powerful tools to handle data and to check some simple statistics as well - and, in fact, they are much more powerful than the data editor features of the statistical software packages.
 
 Add names and measurement levels to your data: (1) In your data, the first row should include the variable names (preferably use only the English alphabet). (2) Unlike in most statistical software packages, in CogStat you should set the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of your variables. This is essential, because CogStat will choose automatically the most appropriate analyses partly based on this information. If you set the measurement level incorrectly, CogStat might give you inaccurate or improper results. So, the second row should include the [measurement level](https://en.wikipedia.org/wiki/Level_of_measurement#Stevens's_typology) of those variables: `int`, `ord` or `nom` for interval (or ratio), ordinal and nominal variables. (3) The rest of the lines should include the values of the variables.
 
@@ -23,13 +34,13 @@ Finally, import your data. The simplest way to bring your data to CogStat is to 
 
 ![Data in CogStat](images/cogstat_data.png)
 
-# Analyze your data
+# Analyze data
 
 **Run an analysis.** In the [Analysis menu](Documentation-for-users#using-cogstat) you find all the available analysis possibilities. Choose the task from the menu (note that you’ll not see specific test names, chart names and the like in the menu, but only some tasks), then choose the appropriate variables, and in some rare cases set some options, and you’re good to go. All other works will be done by CogStat.
 
 ![Choosing analysis in CogStat](images/cogstat_analysis.png)
 
-**Look at your results.** The results are compiled automatically by CogStat. These analyses include a lot of tweaks to have a more meaningful, intuitive and informative results. For example, most analyses include the [raw data, sample properties and population properties sections](Common-elements-of-the-analysis-results#raw-data-sample-properties-and-population-properties), with which it is much easier to review and interpret your results. As another example, the [chart axes reflect the measurement level](Common-elements-of-the-analysis-results#axes-of-the-charts) of that variable. See the [help pages of the analyses](Documentation-for-users#using-cogstat) to find the detailed description about what is displayed and why.
+**Check the results.** The results are compiled automatically by CogStat. These analyses include a lot of tweaks to have a more meaningful, intuitive and informative results. For example, most analyses include the [raw data, sample properties and population properties sections](Common-elements-of-the-analysis-results#raw-data-sample-properties-and-population-properties), with which it is much easier to review and interpret your results. As another example, the [chart axes reflect the measurement level](Common-elements-of-the-analysis-results#axes-of-the-charts) of that variable. See the [help pages of the analyses](Documentation-for-users#using-cogstat) to find the detailed description about what is displayed and why.
 
 ![Results in CogStat](images/cogstat_result.png)
 
