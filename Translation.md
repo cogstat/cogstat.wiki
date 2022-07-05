@@ -91,4 +91,4 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Slovakian: Katarína Sümegiová
 * Spanish: Borbála Zulauf
 * Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
-* Turkish (Belma Feride Bumin)
+* Turkish: Belma Feride Bumin
