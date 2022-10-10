@@ -18,6 +18,6 @@ Beyond the menus, most commands are available with shortcuts and on a toolbar.
   * Variables chosen for an analysis should be removed from the source list.
   * When a variable is not chosen anymore, it should be sent back to the source list to its original position
   * TBD When the target list includes some information the source should be matched with (as in variable comparison with multiple factors), where do the chosen source items land? What happens with the chosen variables when the factor number and/or factor level numbers change?
-* Dialogs should be resizable, tab order should be set, shortcut keys should be assigned to buttons.
+* Dialogs should be resizable, tab order should be set, shortcut keys should be assigned to buttons (and maybe everything except the variable lists).
  
 See also the [GUI related issues](https://github.com/cogstat/cogstat/issues?q=is%3Aissue+is%3Aopen+label%3AGUI).
