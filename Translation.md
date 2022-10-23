@@ -74,7 +74,7 @@ Note that some of the strings that are new in the next release might not be visi
 See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ).
 
 * Bulgarian: Petia Kojouharova (Петя Кожухарова)
-* Chinese: Xiaomeng Zhu ()
+* Chinese: Xiaomeng Zhu (朱晓萌)
 * Croatian: Sandra Stojić
 * Estonian: Deniss Kovaljov
 * French: Minka Petánszki
