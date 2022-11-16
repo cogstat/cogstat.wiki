@@ -67,6 +67,7 @@
   * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
   * [Other general considerations](Other-general-considerations)
 * Specific topics
+  * [Missing data](Missing-data)
   * [Testing normality](Testing-normality)
   * [Displaying individual data](Displaying-individual-data)
   * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
