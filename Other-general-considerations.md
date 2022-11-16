@@ -10,10 +10,3 @@ Some analysis might be slow to run (bootstrapping, some of the diffusion analyse
 ### Present the results of suboptimal procedures
 
 Usually, best practice solutions are preferred for the CogStat pipeline. However, in some cases it might make sense to use less ideal solutions, when those solutions are widespread and can help readers to compare the actual results with former findings. In those cases, the output should warn the user that these suboptimal solutions should be used only for comparing the present result with former results.
-
-### Missing data
-* CogStat displays the missing cases at the beginning of the analyses, drops them, and uses only the valid cases in that analysis.
-* CogStat uses only a single type of missing data.
-    * Various missing values can be analyzed with a workaround: use nominal variables including this information, i.e., valid and various missing values. If the user wants to analyze the missing data together with other values, then, in a nominal variable, a special value should be used for the missing values that is not recognized by CogStat as a missing value.
-    * Various missing values should be imported into this single NaN value.
-* There is no listwise option to ignore cases that have at least a single missing value in a set of analyses because CogStat handles the analyses independently. A workaround is to filter the data in the data source.
