@@ -37,3 +37,7 @@ Note that:
   * Russell A. Poldrack: Statistical Thinking for the 21st Century. Draft: 2020-12-17. https://statsthinking21.org
 * `statsmodels folder`
   * Data files from the statsmodels 0.12.1 Python module. https://github.com/statsmodels/statsmodels/tree/master/statsmodels/datasets
+
+### More data
+
+See the Data category in [our data analysis and statistics resources](Data-analysis-and-statistics-resources).
