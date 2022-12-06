@@ -40,4 +40,4 @@ Note that:
 
 ### More data
 
-See the Data category in [our data analysis and statistics resources](Data-analysis-and-statistics-resources).
+See [our data analysis and statistics resources](Data-analysis-and-statistics-resources).
