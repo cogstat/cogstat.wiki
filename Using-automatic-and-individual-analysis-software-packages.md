@@ -9,7 +9,7 @@ Both types of analyses have their advantages and drawbacks.
 
 ## Which type of software to use?
 
-We recommend to use both. And the specific choice depends on the specific circumstances.
+We recommend using both. In most cases, automatic analysis should be sufficient. In a few cases (like with any other software packages), you need additional packages for your analyses needs.
 
 * Use **automatic analysis software** by default. For a first check of your data, you can quickly run the typical analysis. In most cases, this may be the final check of your data as well: If all goes well, then the typical analysis pipeline is appropriate, and you may not see any sign of unhandled properties of the data. You may be happy with the results, and you can use them.
 * However, in some other cases, you may discover some features in the results that are not handled by the automatic pipeline, such as a special pattern in your data distribution. In those cases, use your favorite **individual analysis software**, and check the details in a more traditional way. See our recommendations for [additional statistical packages](Other-useful-statistical-programs).
