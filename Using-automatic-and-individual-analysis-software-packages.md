@@ -11,8 +11,6 @@ Both types of analyses have their advantages and drawbacks.
 
 We recommend to use both. And the specific choice depends on the specific circumstances.
 
-Use **automatic analysis software** by default. For a first check of your data, you can quickly run the typical analysis. In most cases, this may be the final check of your data as well: If all goes well, then the typical analysis pipeline is appropriate and you may not see any sign of unhandled properties of the data. You may be happy with the results and you can use them.
-
-However, in some other cases, you may discover some features in the results that are not handled by the automatic pipeline, such as a special pattern in your data distribution. In those cases use your favorite **individual analysis software**, and check the details in a more traditional way.
-
-Since CogStat knows a [lot of data file formats](Handling-data#available-file-formats), you can store your data in your favorite individual analysis software, and drag and drop the file to CogStat to analyze the data automatically. Then, if an individual analysis is needed, use the same file in your individual analysis software.
+* Use **automatic analysis software** by default. For a first check of your data, you can quickly run the typical analysis. In most cases, this may be the final check of your data as well: If all goes well, then the typical analysis pipeline is appropriate, and you may not see any sign of unhandled properties of the data. You may be happy with the results, and you can use them.
+* However, in some other cases, you may discover some features in the results that are not handled by the automatic pipeline, such as a special pattern in your data distribution. In those cases, use your favorite **individual analysis software**, and check the details in a more traditional way. See our recommendations for [additional statistical packages](Other-useful-statistical-programs).
+  * Since CogStat knows a [lot of data file formats](Handling-data#available-file-formats), you can store your data in your favorite individual analysis software, and drag and drop the file to CogStat to analyze the data automatically. Then, if an individual analysis is needed, use the same file in your individual analysis software.
