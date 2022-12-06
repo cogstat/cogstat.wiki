@@ -15,6 +15,7 @@ There are books, journals, or other resources that could give inspiration or emp
 - [International Association for Statistical Education](http://iase-web.org/)
 - [Common Online Data Analysis Platform (CODAP)](https://codap.concord.org/)
 - [Gapminder](https://www.gapminder.org/)
+- [ShareStats](https://www.sharestats.nl/)
 
 **Data analysis and statistics**
 - [The American Statistician](http://www.tandfonline.com/toc/utas20/current)
@@ -38,5 +39,4 @@ There are books, journals, or other resources that could give inspiration or emp
 - And everything in the categories above
 
 **Data**
-- [ShareStats](https://www.sharestats.nl/)
 - See the resources our [demo data](Demo-data) rely on.
