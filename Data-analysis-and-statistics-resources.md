@@ -38,4 +38,5 @@ There are books, journals, or other resources that could give inspiration or emp
 - And everything in the categories above
 
 **Data**
+- [ShareStats](https://www.sharestats.nl/)
 - See the resources our [demo data](Demo-data) rely on.
