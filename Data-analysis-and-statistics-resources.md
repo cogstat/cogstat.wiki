@@ -31,7 +31,6 @@ There are books, journals, or other resources that could give inspiration or emp
 **Software**
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
 - [Our selection](Other-useful-statistical-programs)
-- Collection at Wikipedia: [list](https://en.wikipedia.org/wiki/List_of_statistical_packages) and [comparison](https://en.wikipedia.org/wiki/Comparison_of_statistical_packages)
 
 **Terms**
 - [ShareStats Statistics Taxonomy](https://sharestats.github.io/Statistics_Taxonomy/Statistics_Taxonomy.html)
