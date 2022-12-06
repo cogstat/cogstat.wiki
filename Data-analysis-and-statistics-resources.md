@@ -1,10 +1,10 @@
 There are books, journals, or other resources that could give inspiration or empirical evidence for specific ways to display, analyze or handle data.
 
-Books
+**Books**
 - [Open statistics textbooks at LibreTexts](https://stats.libretexts.org/Bookshelves)
 - [Mathematics textbook at Open Textbook Library](https://open.umn.edu/opentextbooks/subjects/mathematics)
 
-Statistics teaching
+**Statistics teaching**
 - [Journal of Statistics Education](https://ww2.amstat.org/publications/jse/)
 - [Statistics Education Research Journal](http://iase-web.org/Publications.php?p=SERJ)
 - [Teaching Statistics](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-9639)
@@ -16,7 +16,7 @@ Statistics teaching
 - [Common Online Data Analysis Platform (CODAP)](https://codap.concord.org/)
 - [Gapminder](https://www.gapminder.org/)
 
-Data analysis and statistics
+**Data analysis and statistics**
 - [The American Statistician](http://www.tandfonline.com/toc/utas20/current)
 - [Journal of Mathematical Psychology](https://www.journals.elsevier.com/journal-of-mathematical-psychology)
 - [British Journal of Mathematical and Statistical Psychology](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2044-8317)
@@ -27,9 +27,15 @@ Data analysis and statistics
 - [Advances in Methods and Practices in Psychological Science](https://www.psychologicalscience.org/publications/ampps)
 - [List of](https://en.wikipedia.org/wiki/List_of_statistics_journals) and [comparison of](https://en.wikipedia.org/wiki/Comparison_of_statistics_journals) statistical journals at Wikipedia
 
-Software
+**Software**
 - [Journal of Statistical Software](https://www.jstatsoft.org/)
 - [Our selection](Other-useful-statistical-programs)
 - Collection at Wikipedia: [list](https://en.wikipedia.org/wiki/List_of_statistical_packages) and [comparison](https://en.wikipedia.org/wiki/Comparison_of_statistical_packages)
 
-See also the resources our [demo data](Demo-data) rely on.
+**Terms**
+- [ShareStats Statistics Taxonomy](https://sharestats.github.io/Statistics_Taxonomy/Statistics_Taxonomy.html)
+- [CogStat documentation for translating the software](https://github.com/cogstat/cogstat/wiki/Translation#statistical-terminology)
+- And everything in the categories above
+
+**Data**
+- See the resources our [demo data](Demo-data) rely on.
