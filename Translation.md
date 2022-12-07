@@ -85,6 +85,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Italian: Eszter Temesvári, Roland Kasza, Andrea Bortoletti
 * Kazakh: Danagul Duisekenova (Данагуль Дуйсекенова)
 * Korean: Katalin Wild
+* Malay: Nur Hidayati Miza Binti Junaidi
 * Norwegian Bokmål: Irmelin Hovland-Hegg
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss, Borbála Tölgyesi
