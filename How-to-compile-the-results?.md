@@ -1,4 +1,4 @@
-## Results to compile
+## Main parts of the output
 For most analysis preferably the following components should be compiled:
 
 * Name of the analysis
@@ -41,6 +41,13 @@ For most analysis preferably the following components should be compiled:
     - **Test values of hypothesis test**, **correlations** with two decimal places.
     * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
+
+## Order of the categories
+
+These viewpoints apply to both figures and relevant tables.
+
+* Group levels should be sorted alphabetically.
+* Levels of repeated measures factors should follow the order of the levels as specified by the user.
 
 ## Figures
 [How to create figures?](How-to-create-figures%3F)
