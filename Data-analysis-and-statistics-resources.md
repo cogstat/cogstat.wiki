@@ -5,6 +5,7 @@ There are books, journals, or other resources that could give inspiration or emp
 - [Mathematics textbook at Open Textbook Library](https://open.umn.edu/opentextbooks/subjects/mathematics)
 
 **Statistics teaching**
+- [Journal of Statistics and Data Science Education](https://www.tandfonline.com/journals/ujse21)
 - [Journal of Statistics Education](https://ww2.amstat.org/publications/jse/)
 - [Statistics Education Research Journal](http://iase-web.org/Publications.php?p=SERJ)
 - [Teaching Statistics](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-9639)
