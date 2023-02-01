@@ -28,6 +28,7 @@
     * [Compare repeated measures variables](Compare-repeated-measures-variables)
     * [Compare groups](Compare-groups)
     * [Interrater reliability analysis](Interrater-reliability-analysis)
+    * [Internal consistency reliability analysis](Internal-consistency-reliability-analysis)
     * [Pivot table](Pivot-table)
     * [Behavioral data diffusion analysis](Behavioral-data-diffusion-analysis)
 * [Handling output](Handling-output)
