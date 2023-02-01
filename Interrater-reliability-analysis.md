@@ -40,6 +40,10 @@ While, in some other software packages, the user chooses the assumed variances o
 - Instead of relying on the often unjustifiable variance assumptions, CogStat relies on the McGraw and Wong (1996) terms, and ICC indexes are interpreted as different properties of the ratings/measurements.
 - CogStat follows the strategy proposed by Liljequist et al. (2019): All the three ICC indexes are calculated. If the index assuming no role of raters/measurements and the C/A indexes do not differ, then the raters/measurements have no role, and the ICC(1)/(k) index can be reported. If the indexes differ, then ICC(1)/(k) index makes no sense, and both the C and the A indexes should be reported (they are sensitive to different properties of the ratings).
 
+# See also
+
+See also the similar analysis of [Internal consistency reliability analysis](Internal-consistency-reliability-analysis).
+
 # References
 McGraw, K. O., & Wong, S. P. (1996). Forming inferences about some intraclass correlation coefficients. Psychological Methods, 1, 30–46. https://doi.org/10.1037/1082-989X.1.1.30
 
