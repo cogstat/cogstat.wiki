@@ -20,6 +20,6 @@ In the `Analysis` menu, choose `Internal consistency reliability analysis...`, s
 - Cronbach's alpha and its confidence intervals
 - Cronbach's alpha when individual items are removed, and item-rest correlation. Point and interval (confidence interval) estimations.
 
-***
+# See also
 
 See also the similar analysis of [Interrater reliability analysis](Interrater-reliability-analysis).
