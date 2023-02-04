@@ -22,4 +22,4 @@ In the `Analysis` menu, choose `Internal consistency reliability analysis...`, s
 
 # See also
 
-See also the similar analysis of [Interrater reliability analysis](Interrater-reliability-analysis).
+See also the similar analysis of [Interrater reliability analysis](Interrater-reliability-analysis) and all the [reliability analyses](Reliability) that are supported by CogStat.
