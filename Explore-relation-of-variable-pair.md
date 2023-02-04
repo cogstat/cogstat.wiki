@@ -5,6 +5,8 @@ Choose the `Analysis > Explore relation of variable pair` menu, and choose the v
 
 In the `Options...` dialog the minimum and maximum of the x and y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges which would make the comparison of the charts more difficult.
 
+The analysis can be used for test-retest reliability analysis. See all the other [reliability analyses](Reliability) that are supported by CogStat.
+
 The following values and graphs will be displayed (see also the [common elements of the results](Common-elements-of-the-analysis-results) for more details):
 
 ## Raw data
