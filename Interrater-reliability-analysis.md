@@ -42,7 +42,7 @@ While, in some other software packages, the user chooses the assumed variances o
 
 # See also
 
-See also the similar analysis of [Internal consistency reliability analysis](Internal-consistency-reliability-analysis).
+See also the similar analysis of [Internal consistency reliability analysis](Internal-consistency-reliability-analysis) and all the [reliability analyses](Reliability) that are supported by CogStat.
 
 # References
 Liljequist, D., Elfving, B., & Roaldsen, K. S. (2019). Intraclass correlation – A discussion and demonstration of basic features. PLOS ONE, 14(7), e0219854. https://doi.org/10.1371/journal.pone.0219854
