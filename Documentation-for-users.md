@@ -20,6 +20,7 @@
         * [Standardized effect sizes](Standardized-effect-sizes)
         * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
+        * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Compare repeated measures variables](Compare-repeated-measures-variables)
