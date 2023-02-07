@@ -1,4 +1,4 @@
-New in 2.4
+New in v2.4
 
 CogStat supports several reliability analyses.
 
