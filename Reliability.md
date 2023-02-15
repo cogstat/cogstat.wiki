@@ -7,5 +7,5 @@ CogStat supports several reliability analyses.
 * If the data of the participants are evaluated by different raters, and you want to check the reliability of the rating process, then use the [Interrater reliability analysis](Interrater-reliability-analysis).
 
 More information:
-* See the [presentation](https://docs.google.com/presentation/d/1m6L0E-IUdPVmx3Z5BVQfwW9TzkxifJpK/edit?usp=sharing&ouid=100583166572315508937&rtpof=true&sd=true) of Tamás Szűcs (creator of the first version of internal consistency and interrater analyses in CogStat) about some design principles how the analyses are compiled.
+* See the [presentation](https://docs.google.com/presentation/d/1m6L0E-IUdPVmx3Z5BVQfwW9TzkxifJpK/edit?usp=sharing&ouid=100583166572315508937&rtpof=true&sd=true) of Tamás Szűcs (creator of the first version of internal consistency and interrater analyses in CogStat) about some design principles on how the analyses are compiled.
 * See some of the possible future extensions that may be added in the CogStat [issue tracker](https://github.com/cogstat/cogstat/issues/236).
