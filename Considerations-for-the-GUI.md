@@ -17,6 +17,7 @@ Beyond the menus, most commands are available with shortcuts and on a toolbar.
   * When relevant, source variable list should be on the left side, and selected variables for the analysis should be on the right side.
   * Variables chosen for an analysis should be removed from the source list.
   * When a variable is not chosen anymore, it should be sent back to the source list to its original position
+  * Singular/plural labels should reflect if a single or multiple variables are allowed: e.g., "variable" for single, "variables" for multiple, and "variable(s)" for either single or multiple variables. TBD Should we hint if a setting is optional?
   * TBD When the target list includes some information the source should be matched with (as in variable comparison with multiple factors), where do the chosen source items land? What happens with the chosen variables when the factor number and/or factor level numbers change?
 * Dialogs should be resizable, tab order should be set, shortcut keys should be assigned to buttons (and maybe everything except the variable lists).
  
