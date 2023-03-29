@@ -73,6 +73,7 @@ Note that some of the strings that are new in the next release might not be visi
 ### Translators
 See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ).
 
+* Arabic: Rahmeh Albursan (رحمه البرصان)
 * Bulgarian: Petia Kojouharova (Петя Кожухарова)
 * Chinese: Xiaomeng Zhu (朱晓萌)
 * Croatian: Sandra Stojić
