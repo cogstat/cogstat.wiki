@@ -13,11 +13,11 @@ How does outlier-based filtering work in CogStat?
 
 ## Information about the MAD method
 
-[Median absolute deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation) is a robust measure of variability. While the often used mean ± 2 × SD is sensitive to the outliers (yes, the method with which we filter the outlier is sensitive to those outliers), the median based solution is not.
+[Median absolute deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation) is a robust measure of variability. While the often used mean ± 2 × SD method is sensitive to the outliers (yes, the method with which we filter the outlier is sensitive to those outliers), the median based solution is not. For this reason, CogStat uses the MAD method.
 
 In CogStat, MAD is calculated as `median(abs(values - median(sample))) / 0.6744897501960817`. (In some other descriptions, the median is not divided by 0.6745, but it is multiplied by 1.4826. Note that the two solutions are mathematically equivalent.) (Also note that some descriptions define MAD without the division or the multiplication, i.e., only the median distance of the values from the sample median is considered.)
 
-Rejection criterion value of 2.5 was chosen after the recommendation of Leys et al. (2013).
+Rejection criterion value of 2.5 was chosen following the recommendation of Leys et al. (2013).
 
 See more details in the [MAD Wikipedia article](https://en.wikipedia.org/wiki/Median_absolute_deviation) and in [Leys et al. (2013)](https://doi.org/10.1016/j.jesp.2013.03.013).
 
