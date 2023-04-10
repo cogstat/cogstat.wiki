@@ -17,11 +17,12 @@ Specifically:
 * Axes
     * The axis [styles should reflect the measurement level](Displaying-ordinal-and-nominal-data) of the variable
     * Left and bottom axis are displayed, right and top axes are not displayed
-    * Optionally the range of the axis values can be set. This is useful when different variables/analyses/charts should be displayed and compared visually.
+    * Optionally, the range of the axis values can be set. This is useful when different variables/analyses/charts should be displayed and compared visually.
 * [Individual values](Displaying-individual-data)
     * Raw data and sample properties charts should include the individual values. Population properties shouldn't include the individual values.
     * When displaying individual cases, size of the signs should be proportional with the number of cases with that values
-        * The value the largest sign represent should be displayed (unless it is 1)
+        * Unless all signs denote a single case, the number of cases denoting the largest sign should be displayed
+        * For closely related charts (such as in a correlational matrix, or panels of the same comparison), then we want the charts to be comparable; therefore, the chart should use the same sign size scaling. The size of the signs should be calculated based on all charts. However, the label should refer to the individual chart. For example, in one chart the largest sign is 2, while in the other chart it is 4; here, the scaling (size of the signs) should be based on 4, but the label says 2 and 4 as the largest sign, respectively.
     * With repeated measure data [the neighboring condition values should be connected](Displaying-individual-data-in-repeated-measures-variables)
 * Ordinal variables
     * For all ordinal data [display the rank of the values](Displaying-ordinal-scales), [see issue #24](https://github.com/cogstat/cogstat/issues/24)
