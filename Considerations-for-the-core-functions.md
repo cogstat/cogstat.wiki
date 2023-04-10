@@ -1,8 +1,15 @@
 ### Main analysis pipelines
 
-The analysis pipelines are methods for the CogStatData objects.
+The analysis pipelines are methods for the CogStatData objects in the cogstat.py module.
 
-The returned result is a list of items, that can be displayed as an html document: html strings, images and pandas dataframes that will be converted to html. (Note that the qt based GUI may not display all html tags or formatting.) (The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72))
+#### Returned results ####
+The returned result is a list of items, that can be displayed as an html document: 
+* html strings
+* images
+* pandas dataframes
+In the GUI version, they will be converted to html test or png/svg images. (Note that the qt based GUI may not display all html tags or formatting.)
+
+The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72) There are CogStat-specific "tags" that are translated to html tags. See the list of those tags in the cogstat_config.py module.
 
 ### Variable names
 
