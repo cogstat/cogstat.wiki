@@ -2,6 +2,8 @@
 
 The analysis pipelines are methods for the CogStatData objects in the cogstat.py module.
 
+Preconditions of the analyses should be placed here. Check these preconditions at the beginning of the method. If the preconditions are not met, then return a localizable message to the user as a regular html text, and do not raise an exception. (But exceptions can be raised in other functions.)
+
 #### Returned results ####
 The returned result is a list of items, that can be displayed as an html document: 
 * html strings
