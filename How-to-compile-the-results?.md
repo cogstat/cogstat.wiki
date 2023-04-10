@@ -1,8 +1,12 @@
 ## Main parts of the output
-For most analysis preferably the following components should be compiled:
 
-* Name of the analysis
-    * The variables involved in the analysis
+For most analyses, preferably the following components should be compiled:
+
+* General information
+    * Name of the analysis
+    * The variables and their measurement levels involved in the analysis
+    * Preconditions of the analysis, if any of them are violated
+    * CogStat should handle all variables with any measurement levels. When this is not possible, then add a message that the analysis is not available. If the analysis does not make sense with the chosen variable with the given measurement type, then that should be mentioned in the Preconditions above (in the GUI version, in longer term, these settings should disable the OK button in the dialog). If the analysis makes sense, but is unavailable in CogStat, add an explicit message that the analysis is not implemented in CogStat yet.
 * Raw data
     * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
     * (Display the group levels alphabetically)
