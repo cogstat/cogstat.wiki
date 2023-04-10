@@ -9,14 +9,19 @@ For most analysis preferably the following components should be compiled:
     * Number of valid and missing cases. Missing cases are dropped here, and only valid cases are used in the rest of the analysis.
     * Graphically display raw data without any additional information
 * Sample properties
-    * (See the order related viewpoints in the Raw data section)
+    * (See the variable/value order related viewpoints in the Raw data section)
     * Descriptives numerically
         * Add standardized effect sizes here
     * Graph displaying the descriptives
         * Add raw data - Graph with individual data
 * Population properties
-    * (See the order related viewpoints in the Raw data section)
-    * Point and interval estimations (confidence interval or credible interval,  [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
+    * (See the variable/value order related viewpoints in the Raw data section)
+    * Assumptions
+        * Interval estimates and hypothesis tests may require assumptions to be met. One possibility is to include those assumptions checks here, or they could be included in the specific estimation or test part. If the assumptions are common, then it may be more parsimonious to include only once in this subsection.
+        * When the assumptions are violated, but an alternative solution is not available (either in CogStat or, more generally, in the literature), add a warning message that the inferential statistics may be biased.
+        * In fact, all assumptions can be properties of the sample/population that may be of interest in themselves. For example, differences in the standard deviation of the groups, or normality of variables can be essential in themselves in some cases. From that viewpoint, it wouldn't make sense to have an assumption subsection, but different properties should be listed, where some properties may be assumptions for some other properties' calculation methods. On the other hand, most research/researchers are interested only in the common properties, e.g., difference of the means. To reflect these latter viewpoints and make the output similar to what can be seen in papers, textbooks, etc., assumptions are handled in a separate subsection of the CogStat output at the moment (but we may change this in later releases).
+        * (Assumptions are not relevant for the properties of the sample, since those indexes can be interpreted in a more flexible way.)
+    * Point and interval estimations (confidence interval or credible interval, [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
         * Display them in a table: point and interval estimations are the columns, and parameters are the rows.
         * Add standardized effect sizes here
     * Graphs displaying the population estimations
