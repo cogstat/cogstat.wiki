@@ -7,11 +7,16 @@ Preconditions of the analyses should be placed here. Check these preconditions a
 #### Returned results ####
 The returned result is a list of items, that can be displayed as an html document: 
 * html strings
+    * The html document should be formatted with html tags and css. [#72](https://github.com/cogstat/cogstat/issues/72)
+    * There are CogStat-specific "tags" starting with cs_ (e.g., <cs_h1>). These tags are translated to html tags. See the list of those tags in the cogstat_config.py module.
+    * Do not use \n for formatting, unless text should be separated within a block.
+    * Note that the qt based GUI may not display all html tags or formatting.
 * images
+    * In the GUI version, they will be converted to png/svg images.
 * pandas dataframes
-In the GUI version, they will be converted to html test or png/svg images. (Note that the qt based GUI may not display all html tags or formatting.)
+    * In the GUI version, they will be converted to html.
+    * Note that the qt based GUI may not display all html tags or formatting.
 
-The html document should be formatted with css. [#72](https://github.com/cogstat/cogstat/issues/72) There are CogStat-specific "tags" starting with cs_ (e.g., <cs_h1>). These tags are translated to html tags. See the list of those tags in the cogstat_config.py module.
 
 ### Variable names
 
