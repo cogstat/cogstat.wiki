@@ -14,7 +14,7 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
 ### Adding a new language to CogStat
 * POEditor
   * Add the language to POEditor
-  * After the .po and .mo files are in the code (see below), connect the POEditor and the GitHub files
+  * After the .po and .mo files are in the code (see below), connect the POEditor and the GitHub files (master branch)
 * In the code
   * Create the new [language code](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html) directory in locale directory, add the .po and .mo files from poeditor export
   * Extend the language list for Preferences dialog in cogstat_dialogs.py
