@@ -16,9 +16,10 @@ There are other software packages with advanced features that can recover diffus
 ### How are the parameters recovered?
 Based on the reaction time and error data, drift rate, threshold, and nondecision time parameters are calculated.
 
-* In CogStat, first, mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates, the edge correction is applied (see Wagenmakers et al. (2007), p. 11).
-* Then, drift rate, threshold and nondecision time parameters are calculated as described in Wagenmakers et al. (2007).
-  * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value is used.
+* In CogStat, (new in v2.4) first, trials with slower than 2.5 sec re removed. 
+* Then, the number of trials (new in v2.4), the mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates, the edge correction is applied (see Wagenmakers et al. (2007), p. 11).
+* Finally, the drift rate, threshold and nondecision time parameters are calculated as described in Wagenmakers et al. (2007).
+  * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value or (new in v2.4) value 1 is used.
 
 
 ## How to run a diffusion analysis in CogStat?
@@ -41,10 +42,10 @@ All rows should include the following variables:
 - Optionally, ID of the participant
 - Optionally, one or more condition variables
 - Error
-  - Erroneous trials should be coded as 1, and correct trials should be coded as 0.
+  - Either erroneous trials should be coded as 1, and correct trials should be coded as 0, or (new in v2.4) erroneous trials should be coded as 0, and correct trials should be coded as 1.
 - Reaction time
-  - It is critical that the time should be measured in seconds, and not in milliseconds or in other units, otherwise the recovered parameters will be incorrect.
-  - It is recommended to remove trials with outliers. 
+  - It is critical that the time should be measured in seconds, or (new in v2.4) in milliseconds, but not in other units, otherwise the recovered parameters will be incorrect.
+  - (Up to v2.3) It is recommended to remove trials with outliers. (New in v2.4) Trials with longer than 2.5 sec responses are removed before the analysis.
 
 For example, the data should look like this:
 
@@ -60,8 +61,11 @@ p01|	nonword|	0| 0.712
 ### Running the analysis
 * Choose `Analysis > Behavioral data diffusion analysis`
 * Set the variables that include the error, reaction time, participant and condition(s).
-  * One or more condition variables can be set. For each other input parameter a single variable should be chosen.
-  * Reaction time and error rate variables are mandatory, participant and condition(s) are optional.
-* Find the intermediate descriptive statistics (mean error, mean RT of correct responses, variance of RT of correct responses - first three tables) and the recovered parameters (drift rate, threshold and nondecision time - next three tables) for all participants (rows) and conditions (columns) in the output.
-  * You will find NaN values in cells where there are no data in that condition. You may check the missing data with [pivot table](Pivot-table).
+  * One or more condition variables can be set. For each other input parameter, a single variable should be chosen.
+  * Reaction time and response correctness variables are mandatory, participant and condition(s) are optional.
+  * (New in v2.4) Make sure that response coding and reaction time units are set correctly.
+  * (New in v2.4) Optionally, you may change the default scaling parameter from 0.1 to 1.
+* Find the intermediate descriptive statistics (number of trials (new in v2.4), mean error, mean RT of correct responses, variance of RT of correct responses - first three tables) and the recovered parameters (drift rate, threshold and nondecision time - next three tables) for all participants (rows) and conditions (columns) in the output.
+  * (New in v2.4) You'll find the number of trials in each cell. Note that if the cell sizes differ considerably, then the recovered parameters may be biased because the edge correction uses different size of corrections with different cell size; therefore, the recovered parameters will partly correlate with your cell sizes.
+  * You will find NaN values in cells where there are no data in that condition.
   * Note that when the results are copied to a spreadsheet, it may depend on the spreadsheet software whether the table headers are handled correctly. For example, Google Spreadsheet (as of 2020 January) handles the headers correctly, ONLYOFFICE (version 5.4) may miss some condition name rows, and LibreOffice (version 6.3) may mess up the table if the headers are also included.
