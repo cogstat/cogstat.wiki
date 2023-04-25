@@ -29,7 +29,7 @@ If you're not satisfied with the given themes, and want to modify the charts, th
 
 (New in v2.4)
 
-File format to be used for charts.
+Choose an image format to be used for charts.
 
 The charts can be displayed in png and svg format. The svg format is always sharp, no matter what zooming one uses, while the png format may require less memory when there are many details in the images (mostly for large sample sizes when the individual data are displayed). The svg format later can be reformatted (e.g., changing the colors) in other image manipulation software - see above.
 
