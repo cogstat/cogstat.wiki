@@ -12,7 +12,7 @@ The following values and graphs will be displayed (see also the [common elements
 ## Raw data
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
-|Sample size|Number of valid cases | Number of valid cases | Number of valid cases
+|Sample size|Number of observed cases | Number of observed cases | Number of observed cases
 |Raw data|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw data|[Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot) of the raw [order](Displaying-ordinal-and-nominal-data) data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
 On scatter plots the size of a dot is proportional with the number of cases with that value pair.
