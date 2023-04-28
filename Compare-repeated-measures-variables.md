@@ -12,10 +12,10 @@ The following results will be calculated (see also the [common elements of the r
 ## Raw data
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
-|Sample size | Number of valid cases | Number of valid cases | Number of valid cases
+|Sample size | Number of observed cases | Number of observed cases | Number of observed cases
 |Graphs of the raw data|Plot with individual data|Plot with individual data|[Mosaic plot](https://en.wikipedia.org/wiki/Mosaic_plot)
 
-For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
+For individual data plots, [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
 ## Sample properties
 
@@ -25,18 +25,18 @@ For individual data plots [values of a single case are connected](Displaying-ind
 |[Standardized effect size](Standardized-effect-sizes)|For two groups Cohen's d and eta-squared
 |Graphs of the data|[Box plot](Box-plots) with individual data|[Box plot](Box-plots) with individual data |
 
-For individual data plots [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
+For individual data plots, [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
 ## Population properties
 
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
 |Population parameters numerically|Mean with 95% CI|Median and its confidence interval|Contingency table (confidence interval, multinomial proportions with Goodman method)
-|[Standardized effect size](Standardized-effect-sizes)|For two groups Hedges' g and its confidence interval
+|[Standardized effect size](Standardized-effect-sizes)|For two groups, Hedges' g and its confidence interval
 |Graphs of the population parameters|Graph with mean and 95% CI of the mean| | 
-|[Hypothesis test](Hypothesis-tests) for two variables and [sensitivity power analyses](Power-analysis)|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)), then [paired t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and (new in v2.3) Bayesian paired t-test<br><br>Otherwise [paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)<br><br>For paired t-test [sensitivity power analyses](Power-analysis)|[Paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|If the variables are dichotomous, then [McNemar's test](https://en.wikipedia.org/wiki/McNemar%27s_test)<br><br>Otherwise no test is provided by CogStat
-|[Hypothesis test](Hypothesis-tests) for more than two variables|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)<br>For ANOVA, sphericity is checked with [Mauchly's sphericity test](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test). If sphericity is violated, [Greenhouse-Geisser correction](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test#Violations_of_sphericity) is applied.<br>If ANOVA is significant, [Holm-Bonferroni corrected](https://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method) post-hoc tests are run.<br><br>For non-normal variables [Friedman test](https://en.wikipedia.org/wiki/Friedman_test)<br>(New in v2.3) If the Friedman test is significant, post hoc Durbin-Conover test|[Friedman test](https://en.wikipedia.org/wiki/Friedman_test)<br>(New in v2.3) If the Friedman test is significant, post hoc Durbin-Conover test|If the variables are dichotomous, then [Cochran Q-test](https://en.wikipedia.org/wiki/Cochran%27s_Q_test)<br><br>Otherwise no test is provided by CogStat
+|[Hypothesis test](Hypothesis-tests) for two variables and [sensitivity power analyses](Power-analysis)|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)), then [paired t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and (new in v2.3) Bayesian paired t-test<br><br>Otherwise, [paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)<br><br>For paired t-test [sensitivity power analyses](Power-analysis)|[Paired Wilcoxon test](https://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) (see [CogStat specific](Differences-in-calculations-between-CogStat-and-other-programs#wilcoxon-signed-rank-test) details)|If the variables are dichotomous, then [McNemar's test](https://en.wikipedia.org/wiki/McNemar%27s_test)<br><br>Otherwise, no test is provided by CogStat
+|[Hypothesis test](Hypothesis-tests) for more than two variables|If the data are normal (measured with [Shapiro-Wilk test](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)) [repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)<br>For ANOVA, sphericity is checked with [Mauchly's sphericity test](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test). If sphericity is violated, [Greenhouse-Geisser correction](https://en.wikipedia.org/wiki/Mauchly%27s_sphericity_test#Violations_of_sphericity) is applied.<br>If ANOVA is significant, [Holm-Bonferroni corrected](https://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method) post-hoc tests are run.<br><br>For non-normal variables [Friedman test](https://en.wikipedia.org/wiki/Friedman_test)<br>(New in v2.3) If the Friedman test is significant, post hoc Durbin-Conover test|[Friedman test](https://en.wikipedia.org/wiki/Friedman_test)<br>(New in v2.3) If the Friedman test is significant, post hoc Durbin-Conover test|If the variables are dichotomous, then [Cochran Q-test](https://en.wikipedia.org/wiki/Cochran%27s_Q_test)<br><br>Otherwise, no test is provided by CogStat
 |[Hypothesis test](Hypothesis-tests) for two factors|[Repeated measures ANOVA](https://en.wikipedia.org/wiki/Repeated_measures_design#Repeated_measures_ANOVA)||
 
 ## Limitations
-* Hypothesis test for non dichotomous nominal variable comparison is missing.
+* Hypothesis test for non-dichotomous nominal variable comparison is missing.
