@@ -1,9 +1,9 @@
 # Raw data, sample properties and population properties
 
-In most analyses the results are divided into three main sections and further subsections:
+In most analyses, the results are divided into three main sections and further subsections:
 
 1. **Raw data.** 
-    1. You'll find the number of **valid and missing cases** here. In all analyses (new in v2.2), missing cases are removed and analyses are run only on valid cases.
+    1. You'll find the number of **observed and missing cases** here. In all analyses (new in v2.2), missing cases are removed and analyses are run only on observed cases.
     2. This part displays the **individual values graphically** without any further information. This is useful to get an impression of your data without any statistical aid, and check if the data have some [unexpected properties](Displaying-individual-data) (e.g., unexpected distribution, outliers, etc.).
 
 2. **Sample properties.** Strictly speaking, these are [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics), and in very rare cases, when you measure the whole population, these results show the population properties as well.
@@ -15,7 +15,7 @@ In most analyses the results are divided into three main sections and further su
     2. Point and interval estimation of **[standardized effect sizes](Standardized-effect-sizes)**.
     3. Population parameters in **graphical form**.
     4. **[Hypothesis tests](Hypothesis-tests)** with automatic assumption checks.
-    5. (New in version 2.0) In some cases before a hypothesis test is run, **[sensitivity power analysis](Power-analysis)** is given.
+    5. (New in version 2.0) In some cases, before a hypothesis test is run, **[sensitivity power analysis](Power-analysis)** is given.
 
 Find some more (technical) information about these parts in the [development documentation](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F#results-to-compile).
 
@@ -23,6 +23,6 @@ Find some more (technical) information about these parts in the [development doc
 
 In CogStat in most cases the [axes style](Displaying-ordinal-and-nominal-data) reflects the measurement level of that variable:
 
-* For interval variables the axes are solid.
-* For ordinal variables the axes are dashed.
-* For nominal variables the axes are dotted.
+* For interval variables, the axes are solid.
+* For ordinal variables, the axes are dashed.
+* For nominal variables, the axes are dotted.
