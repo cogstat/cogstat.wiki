@@ -10,7 +10,7 @@ For most analyses, preferably the following components should be compiled:
 * Raw data
     * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
     * (Display the group levels alphabetically)
-    * Number of valid and missing cases. Missing cases are dropped here, and only valid cases are used in the rest of the analysis.
+    * Number of observed and missing cases. Missing cases are dropped here, and only observed cases are used in the rest of the analysis.
     * Graphically display raw data without any additional information
 * Sample properties
     * (See the variable/value order related viewpoints in the Raw data section)
