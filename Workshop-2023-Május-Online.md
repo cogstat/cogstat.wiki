@@ -13,7 +13,7 @@ A workshopon áttekintjük a CogStat-ot, kitérünk arra, hogy milyen megfontol�
 
 A workshopot [Szűcs Tamás](https://tomiszucs.github.io/) vezeti.
 
-**Előkészületek** A workshop előtt kérjük, töltsd le és telepítsd a [CogStat](https://www.cogstat.org/)-ot, hogy rögtön kezdhessünk. Ha problémád adódna a telepítéssel, keresd [Szűcs Tamást](mailto:sz06tomi@gmail.com).
+**Előkészületek** A workshop előtt kérjük, töltsd le és telepítsd a [CogStat 2.4 preview](https://github.com/cogstat/cogstat/releases/tag/2.4beta) változatát (egyelőre Mac változat nem érhető el), hogy rögtön kezdhessünk. Ha problémád adódna a telepítéssel, segítséget találsz a telepítéshez [itt](https://github.com/cogstat/cogstat/wiki/Installation), vagy keresd [Szűcs Tamást](mailto:sz06tomi@gmail.com).
 
 **Hasznos linkek**
 * [CogStat](https://www.cogstat.org/)
