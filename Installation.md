@@ -63,9 +63,7 @@ After installing CogStat, you'll be able to use it in [Jupyter Notebook](Jupyter
         * On Linux, use root/admin access to install it system-wise.
     * Or Anaconda users should use the Anaconda prompt for the installation.
 3. Run CogStat with the graphical user interface:
-    * (New in v2.3) Type in your console: `cogstat`
-    * (New in v2.3) Or type in your console: `python3 -m cogstat`
-    * (Up to v2.2) Type in your console: `python3 -c 'from cogstat import cogstat_gui; cogstat_gui.main()'`
+    * (New in v2.3) Type in your console: `cogstat` or type `python3 -m cogstat`
 4. Or use [CogStat in Jupyter Notebook](Jupyter-Notebook).
     * After installation, CogStat is available to use in Jupyter Notebook
 
