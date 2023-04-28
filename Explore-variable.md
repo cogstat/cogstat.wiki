@@ -9,7 +9,7 @@ The following values and graphs will be displayed (see also the [common elements
 
 |Results|For interval data|For ordinal data|For nominal data
 |-----|-----|------|-----
-|Sample size|Number of valid and missing cases | Number of valid and missing cases | Number of valid and missing cases
+|Sample size|Number of observed and missing cases | Number of observed and missing cases | Number of observed and missing cases
 |Raw data|[Dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics))|[Dot plot](https://en.wikipedia.org/wiki/Dot_plot_(statistics)) of [the order of the values](Displaying-ordinal-and-nominal-data)|[Histogram](https://en.wikipedia.org/wiki/Histogram)
 
 ## Sample properties
