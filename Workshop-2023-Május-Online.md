@@ -19,7 +19,8 @@ A workshopot [Szűcs Tamás](https://tomiszucs.github.io/) vezeti.
 * [CogStat](https://www.cogstat.org/)
 * Diasor (később tesszük elérhetővé)
 * [Dokumentáció felhasználóknak](Documentation-for-users) (angol nyelven)
-    * [A regressziós elemzés súgó oldala](Explore-relation-of-variable-pair) (angol nyelven)
+    * [Két változó kapcsolatának súgó oldala](Explore-relation-of-variable-pair) (angol nyelven)
+    * A regressziós elemzés súgó oldala (hamarosan)
 
 **A workshop után** Kérünk, hogy küldj egy rövid visszajelzést a workshopról az alábbi [nagyon rövid kérdőív](https://forms.gle/AkaZdA4WHyQfhUU67) kitöltésével.
 
