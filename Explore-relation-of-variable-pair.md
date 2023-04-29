@@ -1,8 +1,9 @@
 Choose the `Analysis > Explore relation of variable pair` menu or the `Analysis > Explore relation of variables` menu, and choose the variables you want to analyze, then hit OK.
 
+Differences between the `relation of variable pair` and the `relation of variables` menus:
 * In the `relation of variable pair` menu, if you choose more than two variables, all possible pairs will be explored. In a variable pair, the first one will be the predictor and the second one is the predicted variable. If you want to have more than one predictor variables, use the `relation of variables menu`.
-    * If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. E.g., for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
-* In the `relation of variables` menu, you can choose one or more predictor variables. If you want to see the relation of the variable pairs from the chosen variables, choose the `relation of variable pair` menu.
+    * If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. For example, for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
+* In the `relation of variables` menu, you can choose one or more predictor variables. If you want to see the relation of the variable pairs of the chosen set of variables, use the `relation of variable pair` menu.
 
 In the `Options...` dialog, the minimum and maximum of the x and y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges, which would make the comparison of the charts more difficult.
 
