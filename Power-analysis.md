@@ -2,7 +2,7 @@ CogStat supports **sensitivity power analysis**. In a sensitivity power analysis
 
 CogStat will calculate the effect size given 95% power, 5% alpha, and the actual sample size.
 
-(New in v2.2) Note that, in some cases, the modules that CogStat uses to get the power analysis done are occasionally unable to calculate the results. In those cases, CogStat informs the user that the power analysis could not be calculated.
+Note that, in some cases, the modules that CogStat uses to get the power analysis done are occasionally unable to calculate the results. In those cases, CogStat informs the user that the power analysis could not be calculated.
 
 Sensitivity power analysis is available for the following hypothesis tests (see also [here](https://github.com/cogstat/cogstat/issues/120#issuecomment-602016775)):
 
