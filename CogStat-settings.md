@@ -39,4 +39,4 @@ The charts can be displayed in png and svg format. The svg format is always shar
 
 A detailed error message can be turned on or off, which is displayed when CogStat cannot perform a task.
 
-For error reporting, with the detailed error messages you can send more detailed information to the developers when CogStat does not work the way it is supposed to be.
+For [error reporting](Report-a-bug), with the detailed error messages you can send more detailed information to the developers when CogStat does not work the way it is supposed to be.
