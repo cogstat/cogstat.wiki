@@ -1,13 +1,16 @@
 How to set outlier-based filtering? 
-* To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, then hit OK.
-     * CogStat will select the outliers per variable. It displays the threshold values for being outliers, list the cases that are excluded, and (new in v2.3) displays graphically the excluded and included cases together with the thresholds. (New in v2.4) The filtered cases are displayed with gray text in the Data view.
+* To filter outliers, from the `Data` menu choose `Filter outliers...`, and choose the variable(s) you want to use to remove outliers, (new v2.4) choose whether you want to use univariate or multivariate method, then hit OK.
+     * CogStat will display the threshold values for being outliers, list the cases that are excluded, and (new in v2.3) displays graphically the excluded and included cases together with the thresholds. (New in v2.4) The filtered cases are displayed with gray text in the Data view.
 * To remove filtering, choose `Filter outliers...`, remove all variables from the `Selected variables` list, and hit OK.
 
 How does outlier-based filtering work in CogStat?
-* Outliers will be detected in each selected variables, independent of other variables.
-* All cases that are identified as outlier in any of the selected variables will be removed from the following analyses.
-* A value is an outlier if it is more extreme than the median ± 2.5 × MAD. ([See details below.](#information-about-the-mad-method))
-    * Before CogStat version 2.2, a value was an outlier if it was more extreme than the mean ± 2 × SD.
+* In the univariate method,
+    * Outliers will be detected in each selected variables, independent of other variables.
+    * All cases that are identified as outlier in any of the selected variables will be removed from the following analyses.
+    * A value is an outlier if it is more extreme than the median ± 2.5 × MAD. ([See details below.](#information-about-the-mad-method))
+        * Before CogStat version 2.2, a value was an outlier if it was more extreme than the mean ± 2 × SD.
+* (New in v2.4) In the multivariate method,
+    * [MMCD Mahalanobis](https://en.wikipedia.org/wiki/Mahalanobis_distance) distance will be calculated, and cases beyond the .05 chi squared cut-off will be excluded.
 * In addition, the cases that have missing value in the selected variables will be excluded too.
 * In the following analyses, the filtered cases will be ignored, unless a new filtering criterion is set. When the outlier filtering is active, there is a short message about the variables the filtering is based on at the top of the output of all analyses.
 
