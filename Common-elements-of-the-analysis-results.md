@@ -26,3 +26,9 @@ In CogStat in most cases the [axes style](Displaying-ordinal-and-nominal-data) r
 * For interval variables, the axes are solid.
 * For ordinal variables, the axes are dashed.
 * For nominal variables, the axes are dotted.
+
+# Rerun the analyses
+
+New in v2.4.
+
+You can rerun all analyses in the current Results pane with the `Analysis > Rerun all analyses...` menu. This is useful after you [reload your active data file](Handling-data#how-to-import-your-data).
