@@ -83,6 +83,7 @@ There are two possibilities to import your data to CogStat:
 * Open your file
     * by using the `Data > Open data file...` (or the `Data > Open demo data file...`) menu, 
     * or by dragging and dropping your file to the CogStat window.
+    * (New in v2.4) If you change your source file and save it, you can simply reload your active data file with the `Data > Reload actual data file` command.
 * If you use a spreadsheet software, you can copy and paste your data.
     * Precision of the copied data depend on how the numbers were displayed in the spreadsheet, so change it according to your need. CogStat handles precision automatically after importing the data, e.g., means are displayed with the precision of the raw data.
     * The decimal separator should be dot (i.e., [not comma, or other signs](https://en.wikipedia.org/wiki/Decimal_separator#/media/File:DecimalSeparator.svg)). If your spreadsheet software uses other separator than dot, change your settings to modify the separator (see how to do it in [MicroSoft Office Excel](https://support.office.com/en-us/article/change-the-character-used-to-separate-thousands-or-decimals-c093b545-71cb-4903-b205-aebb9837bd1e) or in [LibreOffice Calc](https://help.libreoffice.org/Common/Languages)).
