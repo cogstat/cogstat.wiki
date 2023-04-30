@@ -3,8 +3,7 @@ When relevant, CogStat displays the results in [APA style](APA-style).
 ## Delete output
 `Results > Clear results` deletes the content of the output.
 
-## Find text 
-New in version 2.0.
+## Find text
 
 `Results > Find text` finds the next or previous occurrences of the text relative to the current cursor position.
 
@@ -16,7 +15,6 @@ Alternatively, hold down the `Ctrl` key and roll the mouse wheel to change the t
 Note that the size of the plots will not be changed.
 
 ## Edit text
-New in version 1.9.
 
 Enable `Results > Text is editable`, and modify the text to add comments to the results.
 
