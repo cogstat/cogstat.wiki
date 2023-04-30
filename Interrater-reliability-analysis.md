@@ -1,4 +1,4 @@
-New in v 2.4.
+New in v2.4.
 # How to run the analysis?
 
 In the `Analysis` menu, choose `Interrater reliability analysis...`, select the variables that include the raters' scores, and choose if the mean of the raters' scores/measurements will be used (`Ratings are averaged`).
