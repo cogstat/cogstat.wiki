@@ -16,13 +16,16 @@ There are other software packages with advanced features that can recover diffus
 ### How are the parameters recovered?
 Based on the reaction time and error data, drift rate, threshold, and nondecision time parameters are calculated.
 
-* In CogStat, (new in v2.4) first, trials with slower than 2.5 sec re removed. 
-* Then, the number of trials (new in v2.4), the mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates, the edge correction is applied (see Wagenmakers et al. (2007), p. 11).
+* In CogStat, (new in v2.4) first, trials with slower than 2.5 sec are removed. 
+* Then, the mean error rates, mean of correct RTs and variance of the correct RTs are calculated. For the mean error rates, the edge correction is applied (see Wagenmakers et al. (2007), p. 11).
 * Finally, the drift rate, threshold and nondecision time parameters are calculated as described in Wagenmakers et al. (2007).
   * For the parameter _s_ (noise within the trial as evidence is accumulated; a scaling parameter) 0.1 value or (new in v2.4) value 1 is used.
 
 
 ## How to run a diffusion analysis in CogStat?
+
+You can try these steps with the [demo data](Demo-data) in the `diffusion model` folder.
+
 ### Preconditions of running a diffusion analysis
 
 Run the analysis only if these preconditions apply:
