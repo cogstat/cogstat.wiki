@@ -19,6 +19,6 @@ Note that the size of the plots will not be changed.
 Enable `Results > Text is editable`, and modify the text to add comments to the results.
 
 ## Save output
-The output can be saved as pdf files.
+The output can be saved as html files. (New in v2.4) Results are saved in html format; previous versions saved the results in pdf format.
 
 `Results > Save results` or `Results > Save results as` saves the current content of the output. It overwrites the file with the same name.
