@@ -88,4 +88,6 @@ There are two possibilities to import your data to CogStat:
     * The decimal separator should be dot (i.e., [not comma, or other signs](https://en.wikipedia.org/wiki/Decimal_separator#/media/File:DecimalSeparator.svg)). If your spreadsheet software uses other separator than dot, change your settings to modify the separator (see how to do it in [MicroSoft Office Excel](https://support.office.com/en-us/article/change-the-character-used-to-separate-thousands-or-decimals-c093b545-71cb-4903-b205-aebb9837bd1e) or in [LibreOffice Calc](https://help.libreoffice.org/Common/Languages)).
     * Note that other statistical software will copy only the selected data, but not the variable names and measurement levels, so copy-and-paste method is usable only with spreadsheet software.
 
-CogStat can store only a single datasheet: When you import a new data, the previous one will not be available anymore (until you import the previous one again).
+After the data is opened, you'll see the first few cases in the Results pane, and (new in v2.4) the Data view on the left side will display all cases.
+
+CogStat can store only a single datasheet: When you import a new data, the previous one will not be available anymore (until you import the previous one again). If you want to work on several datasets at the same time, open CogStat several times, and different datasets can be used.
