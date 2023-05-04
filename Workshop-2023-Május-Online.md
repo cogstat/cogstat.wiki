@@ -23,4 +23,4 @@ A workshopot [Szűcs Tamás](https://tomiszucs.github.io/) vezeti.
 
 **A workshop után** Kérünk, hogy küldj egy rövid visszajelzést a workshopról az alábbi [nagyon rövid kérdőív](https://forms.gle/AkaZdA4WHyQfhUU67) kitöltésével.
 
-**Jelentkezés** A workshop megtelt. Hirdettünk egy új workshopot a következő napra, amelyre [itt tudsz jelentkezni](Workshop-2023-Május-9-Online). <!-- A részvétel ingyenes, de a korlátozott férőhely miatt regisztrációhoz kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.) -->
+**Jelentkezés** A workshop megtelt. Egy azonos tematikájú workshop érhető el a következő napon, amelyre [itt tudsz jelentkezni](Workshop-2023-Május-9-Online). <!-- A részvétel ingyenes, de a korlátozott férőhely miatt regisztrációhoz kötött. Regisztrálni az alábbi [kérdőíven](https://forms.gle/DjUFGCTi3VxtscCM6) lehet. (A kérdőív angol nyelvű, de a workshop magyar nyelven zajlik majd.) -->
