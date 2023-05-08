@@ -17,7 +17,7 @@ A workshopot [Szűcs Tamás](https://tomiszucs.github.io/) vezeti.
 
 **Hasznos linkek**
 * [CogStat](https://www.cogstat.org/)
-* Diasor (később tesszük elérhetővé)
+* [Diasor](https://docs.google.com/presentation/d/1yMVcolIt0zy-yneEgnwjNWJlOpyCTCsczsGFxkiakzY/edit?usp=sharing)
 * [Dokumentáció felhasználóknak](Documentation-for-users) (angol nyelven)
     * [Két változó kapcsolatának, illetve változók kapcsolatának súgó oldala](Explore-relation-of-variable-pair) (angol nyelven)
 
