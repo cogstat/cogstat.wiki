@@ -5,6 +5,7 @@ In the `Options...` dialog, the minimum and maximum of the y-axis can be set. Th
 The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
 ## Raw data
+
 |Result|For interval variables|For ordinal variables|For nominal variables
 |---|---|---|---|
 |Sample size | Number of observed cases | Number of observed cases | Number of observed cases
