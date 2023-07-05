@@ -9,7 +9,7 @@
 * Understanding the redesigned output for easier interpretation
 
 **Useful links**
-* https://www.cogstat.org
+* <https://www.cogstat.org>
 * [Using CogStat - slideshow](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
 * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
 * [Documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
