@@ -33,7 +33,6 @@ A robust way to calculate the Mahalanobis distance is the Minimum Covariance Det
 See more details in the [Mahalanobis distance Wikipedia article](https://en.wikipedia.org/wiki/Mahalanobis_distance) and in [Leys et al. (2018)](https://doi.org/10.1016/j.jesp.2017.09.011).
 
 ## References
-Leys, C., Ley, C., Klein, O., Bernard, P., & Licata, L. (2013). Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median. Journal of Experimental Social Psychology, 49(4), 764–766. [https://doi.org/10.1016/j.jesp.2013.03.013](https://doi.org/10.1016/j.jesp.2013.03.013)
+Leys, C., Ley, C., Klein, O., Bernard, P., & Licata, L. (2013). Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median. Journal of Experimental Social Psychology, 49(4), 764–766. <https://doi.org/10.1016/j.jesp.2013.03.013>
 
-Leys, C., Klein, O., Dominicy, Y., & Ley, C. (2018). Detecting multivariate outliers: Use a robust variant of the Mahalanobis distance. Journal of Experimental Social Psychology, 74, 150–156. [https://doi.org/10.1016/j.jesp.2017.09.011](https://doi.org/10.1016/j.jesp.2017.09.011)
-
+Leys, C., Klein, O., Dominicy, Y., & Ley, C. (2018). Detecting multivariate outliers: Use a robust variant of the Mahalanobis distance. Journal of Experimental Social Psychology, 74, 150–156. <https://doi.org/10.1016/j.jesp.2017.09.011>
