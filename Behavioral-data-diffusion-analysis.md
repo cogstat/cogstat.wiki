@@ -3,13 +3,13 @@
 Diffusion models of behavioral data assume that evidence is accumulated within a trial until a specific threshold is reached, and then the response is chosen. Diffusion models assume several parameters in the background influencing the responses, and these parameters can be recovered analyzing the behavioral data.
 
 Find more more details about the diffusion models, for example, in 
-- Voss, A., Nagler, M., & Lerche, V. (2013). Diffusion Models in Experimental Psychology. Experimental Psychology, 60(6), 385–402. https://doi.org/10.1027/1618-3169/a000218
-- Smith, P. L., & Ratcliff, R. (2004). Psychology and neurobiology of simple decisions. Trends in Neurosciences, 27(3), 161–168. https://doi.org/10.1016/j.tins.2004.01.006
-- Alexandrowicz, R. W. (2020). The diffusion model visualizer: An interactive tool to understand the diffusion model parameters. Psychological Research, 84(4), 1157–1165. https://doi.org/10.1007/s00426-018-1112-6
+- Voss, A., Nagler, M., & Lerche, V. (2013). Diffusion Models in Experimental Psychology. Experimental Psychology, 60(6), 385–402. <https://doi.org/10.1027/1618-3169/a000218>
+- Smith, P. L., & Ratcliff, R. (2004). Psychology and neurobiology of simple decisions. Trends in Neurosciences, 27(3), 161–168. <https://doi.org/10.1016/j.tins.2004.01.006>
+- Alexandrowicz, R. W. (2020). The diffusion model visualizer: An interactive tool to understand the diffusion model parameters. Psychological Research, 84(4), 1157–1165. <https://doi.org/10.1007/s00426-018-1112-6>
 
 ## Diffusion analysis in CogStat
 
-Currently, CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. https://doi.org/10.3758/BF03194023.
+Currently, CogStat implements the EZ-diffusion model recovery method. See more details in Wagenmakers, E.-J., van der Maas, H. L. J., & Grasman, R. P. P. P. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22. <https://doi.org/10.3758/BF03194023>.
 
 There are other software packages with advanced features that can recover diffusion model parameters, although they require more conceptual knowledge about the diffusion models and more technical knowledge to perform the analysis compared to the easy-to-run solution provided in CogStat. Find alternative analysis methods in [fast-dm](https://www.psychologie.uni-heidelberg.de/ae/meth/fast-dm/), [DMAT](https://ppw.kuleuven.be/okp/software/dmat/), [HDDM](http://ski.clps.brown.edu/hddm_docs/), [PyDDM](https://pyddm.readthedocs.io/), [EZ2](http://purl.oclc.org/net/rgrasman/jscript/ez2) (alternative [R version of EZ2](https://rdrr.io/rforge/EZ2/man/EZ2-package.html), [Excel version of EZ2](http://purl.oclc.org/net/rgrasman/excel/ez2)).
 
