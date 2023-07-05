@@ -25,7 +25,7 @@ Specifically:
         * For closely related charts (such as in a correlational matrix, or panels of the same comparison), then we want the charts to be comparable; therefore, the chart should use the same sign size scaling. The size of the signs should be calculated based on all charts. However, the label should refer to the individual chart. For example, in one chart the largest sign is 2, while in the other chart it is 4; here, the scaling (size of the signs) should be based on 4, but the label says 2 and 4 as the largest sign, respectively.
     * With repeated measure data [the neighboring condition values should be connected](Displaying-individual-data-in-repeated-measures-variables)
 * Ordinal variables
-    * For all ordinal data [display the rank of the values](Displaying-ordinal-scales), [see issue #24](https://github.com/cogstat/cogstat/issues/24)
+    * For all ordinal data [display the rank of the values](Displaying-ordinal-and-nominl-data), [see issue #24](https://github.com/cogstat/cogstat/issues/24)
     * See also the measurement level dependent axes
 
 See also the [chart related issues](https://github.com/cogstat/cogstat/labels/chart) in the issue tracker.
