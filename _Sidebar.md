@@ -63,7 +63,6 @@
 ## [Documentation for contributors](Documentation-for-contributors)
 
 **Statistical and methodological documentation**
-
 * [How to contribute?](Contribute-to-the-methods-applied-in-CogStat)
 * General topics
   * [Automatic analysis pipeline](Automatic-analysis-pipeline)
@@ -85,7 +84,6 @@
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 
 **Documentation for developers**
-
 * [How to contribute?](Contribute-as-developer)
 * [Translate CogStat](Translation)
 * Coding
