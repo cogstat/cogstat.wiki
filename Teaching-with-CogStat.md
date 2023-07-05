@@ -4,7 +4,7 @@ CogStat is designed to support statistics education:
 
 * The output is optimized in many ways to present relevant information, so students will **understand the appropriate concepts more quickly**, and you can concentrate on explaining the key concepts instead of explaining the unnecessary technical details.
 
-* CogStat can import data from many popular [file formats](Handling-data#various-file-formats), so you can **use your data without additional preparations**. Also, you can easily use the demo data of many tutorials or textbooks, and [some of those data](Demo-data) are already included in the CogStat package.
+* CogStat can import data from many popular [file formats](Handling-data#available-file-formats), so you can **use your data without additional preparations**. Also, you can easily use the demo data of many tutorials or textbooks, and [some of those data](Demo-data) are already included in the CogStat package.
     * We tested various textbooks that were made with other software in mind, and we found that most part of them could be used easily with CogStat. Usually, it needs less time to teach the technical details of the software, and the only detail a teacher should pay attention to is to be clear where the specific analyses (e.g., two-sample t-test) are available (e.g., in the `Analysis > Compare groups` menu).
 
 * You may attend CogStat **[workshops](workshops)** that are dedicated to statistics teachers.
