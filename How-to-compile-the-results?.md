@@ -62,4 +62,4 @@ These viewpoints apply to both figures and relevant tables.
 [How to create figures?](How-to-create-figures%3F)
 
 ## References
-Wilkinson, L. (1999). Statistical methods in psychology journals: Guidelines and explanations. American Psychologist, 54(8), 594–604. https://doi.org/10.1037/0003-066X.54.8.594
+Wilkinson, L. (1999). Statistical methods in psychology journals: Guidelines and explanations. American Psychologist, 54(8), 594–604. <https://doi.org/10.1037/0003-066X.54.8.594>
