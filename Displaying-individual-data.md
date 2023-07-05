@@ -19,8 +19,8 @@ For this reason, CogStat usually displays the raw data at the beginning of the a
 
 ## References
 
-Anscombe, F. J. (1973). Graphs in Statistical Analysis. The American Statistician, 27(1), 17–21. https://doi.org/10.1080/00031305.1973.10478966
+Anscombe, F. J. (1973). Graphs in Statistical Analysis. The American Statistician, 27(1), 17–21. <https://doi.org/10.1080/00031305.1973.10478966>
 
-Matejka, J., & Fitzmaurice, G. (2017). Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing. Presented at the ACM SIGCHI Conference on Human Factors in Computing Systems. https://doi.org/10.1145/3025453.3025912
+Matejka, J., & Fitzmaurice, G. (2017). Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing. Presented at the ACM SIGCHI Conference on Human Factors in Computing Systems. <https://doi.org/10.1145/3025453.3025912>
 
-Weissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm. PLOS Biology, 13(4), e1002128. https://doi.org/10.1371/journal.pbio.1002128
+Weissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm. PLOS Biology, 13(4), e1002128. <https://doi.org/10.1371/journal.pbio.1002128>
