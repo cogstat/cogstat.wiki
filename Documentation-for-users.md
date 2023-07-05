@@ -10,6 +10,7 @@
     * [Slideshow about the advantages of CogStat](https://docs.google.com/presentation/d/1dIb6f3yPvr8stMLS7b7qcBsgloqbcQj2b55NUT4D9vc/edit?usp=sharing)
     * [Slideshow about the use of CogStat](https://docs.google.com/presentation/d/1_rnHhyD3pF9BZuqCkcFLWKhAbX1DfS8T5q-TxogqpZA/edit?usp=sharing)
     * [CogStat website](https://www.cogstat.org/)
+
 ### Using CogStat
 * [Download and install CogStat](Installation)
 * [Handling data](Handling-data)
