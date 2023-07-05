@@ -33,129 +33,90 @@ This is not a virtual environment-based solution yet. Python installation should
 
 ## Building the Mac Installer
 
-### Prerequisites
 
-0. Open **Terminal** on Mac.
-
-1. Install **Xcode command line tools**
-
+1. Open **Terminal** and install Xcode command line tools (see code below) or install full Xcode from the App Store.
 `xcode-select --install`
 
-OR Install full **Xcode**.
+2. Install **universal2** **python** from python’s website (not conda or brew). This will make sure you have both an x86_64 and arm64 version (as we can't compile a universal2 app only Intel due to pyqt5 just yet, but this might change, and if you run an M1/M2... mac, you'll likely only have the arm64 version).
 
-2. Install **Homebrew** as package manager for Mac (necessary for create-dmg):
+3. Install **qt@5** with brew
+`brew install qt@5`
 
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+4. **Install requirements** through this python’s pip3. Make sure configobj and chardet packages are also installed through pip3 and are added to setup-mac.py if they’re not present. Also, add p2app.
+`pip3 install -r requirements.txt`
 
-3. Install **Python 3.8** with Homebrew
+5. Since pyqt5 still cannot be compiled as universal2 (fat) binary, **create an Intel-only app with py2app**.
+`arch -x86_64 /usr/local/bin/python3 setup-mac.py py2app --arch x86_64 -C`
 
-`brew install python@3.8`
+    5+1: Check the compiled app for broken symlinks. You can create a text file containing symlinks. Make sure you look for links that point outside the app (should not be the case if py2app made a self-contained app) or ones that point nowhere.
+`ls -lR dist/CogStat.app/Contents | grep '^l' > cogstatsymlinks.txt`
+In 2.4beta release we found site.pyo pointing nowhere, this had to be deleted. While broken symlinks are not a security concern to Apple when they notarise the app, the Gatekeeper will still flag your perfectly notarized and stapled app as broken if you have any.
 
-4. Create a new folder (e.g. _cogstatroot_) in your root folder.
+6. Make sure you have a **paid Apple Developer account** and you have a **Developer ID Application type certificate private key** in your Keychain. 
+7. Then **check if you have notarytool**
+`xcrun --find notarytool`
 
-5. Create a virtual environment (e.g. called _'venv'_) with either **virtualenv**, **conda** or python’s own **venv** tool in the _cogstatroot_ folder.
+8. Check if you have **valid identities**
+`security find-identity -p basic -v`
 
-6. Download the cogstat source code zip file from Github and extract its contents into the _cogstatroot_ folder.
+9. **Create an app-specific password for you Apple account** which will be used for store credentials. Note down the app password.
 
-7. Activate the virtual environment.
-    * If you used venv or virtualenv: `source cogstatroot/venv/bin/activate`
-    * If you used conda: `conda activate ~/cogstatroot/venv`
+10. **Prepare store credentials.** The ABCD123456 signifies the unique code of your apple dev id in parentheses
+You’ll be asked to create a profile name for the keychain notary profile. Here we use: `cogstat-sign-devidapp`
+Then you’ll need to provide the app-specific password you created.
+`xcrun notarytool store-credentials --apple-id "name@example.com" --team-id "ABCD123456"`
 
-8. Install dependencies within the virtual environment as described in the requirements.txt file either with pip3 or conda.
+11. Now go and **adjust codesign bash sh file** and provide a valid identity in the IDENTITY= section.
 
-9. Also install py2app.
+12. **Sign the app and verify**
+`bash codesign-cogstat-intel-python3_11.sh`
 
-### Create a Mac app bundle with py2app
+    If the last 2 output lines are these, you’re fine. Otherwise, debug and adjust the .sh file.
+    ```
+    dist/CogStat.app: valid on disk
+    dist/CogStat.app: statisfies its Designated Requirement
+    ```
 
-0. Edit setup-mac.py with a text editor and change CFBundleVersion and CFBundleShortVersionString to the version you’re preparing (e.g. 2.1.1RC).
+13. **Prepare for the App to be notarised by Apple** 
 
-1. Still within your virtual environment while in your cogstatroot folder, run the following command:
+    A. If you’ll **distribute the app packaged as zip** (for dmg, you’ll have to prepare dmg first, and you’ll upload that to Apple, but as of 2023, we’re going with zip)
+`/usr/bin/ditto -c -k -rsrc --sequesterRsrc --keepParent dist/CogStat.app dist/zipped/CogStat.zip`
 
-`python3 setup-mac.py py2app -C`
+    B. If you want to **distribute a dmg**:
+    Prepare a dmg file whichever way you like (we used brew formula create-dmg):
+    (You have to pack the SIGNED app you created)
+    `create-dmg --background "cogstat_dmg.png" --volname "CogStat" --volicon cogstat/resources/cogstat.icns --window-pos 200 120 --window-size 500 500 --icon "CogStat.app" 150 250 --app-drop-link 350 250 "CogStat-2_4beta.dmg" dist/Cogstat.app`
+Then you have to sign and timestamp the dmg as well with the same Developer ID Application.
+`codesign -s "Developer ID Application: Your Name (ABCD123456)" --timestamp -i com.cogstat.org.cogstat /Users/robert/cogstat/CogStat-2_4beta.dmg`
 
-Two new folders are created: build and dist. Dist will contain the compiled app: CogStat.app
+14. **Notarise the app** (either zip or dmg) with Apple and the notary profile you created earlier. With --wait, the terminal will keep reconnecting to check the status.
+`xcrun notarytool submit dist/zipped/CogStat.zip --keychain-profile "cogstat-sign-devidapp" --verbose --progress --wait`
 
-Unfortunately, py2app doesn’t package all dependencies even if properly set up in the setup.py, you will need to explore the CogStat.app bundle with right click and selecting „Show Package Contents” and correct missing dependencies. 
+15. **Wait**. The zip or dmg will be uploaded to Apple and now wait patiently for minutes or a few hours… If you closed the Terminal or didn’t put the --wait command, you can still check the status like this:
+`xcrun notarytool history --keychain-profile "cogstat-sign-devidapp"`
+If it returns with error, checking error log based on error log number, and good luck for you…
+`% xcrun notarytool log 1aba2345-asdfa-3535-96dc-43ntskdngadsf --keychain-profile "cogstat-sign-devdiapp" ~/Desktop/notarization_log.json`
 
-1. Change python executable path
-Open Cogstat.app/Contents Info.plist in a text editor and find PythonExecutable. Make sure to change the string of PythonExecutable to “@executable_path/../Resources/lib”
+16. **Stapling**: If there are no errors and Apple notarises the app, you must staple the notarisation to your package  if you have .pkg or .dmg and you’ll have to distribute this stapled version, which will tell MacOSes of whoever installs the app that this is not a security concern and should be run normally.
+    If successful, this is what you’ll see:
+    ```
+    Info [API] Submission in terminal status: Accepted
+    Processing complete
+      id: d829f3b1-96e8-4049-81c9-[…]
+      status: Accepted
+    ```
 
-`    <dict>`
+    Now, if you submitted .zip, you cannot staple the zip itself. You’ll have to staple the SIGNED app you zipped up in the previous step. If they try to run an app you distributed in a zip file and the mac has internet connection, it will check with apple for this notarisation. If all is well, gatekeeper won’t throw a security fit, it will simply ask, are you sure you want to run something you downloaded from the internet. However, if it doesn’t have an internet connection, it will have security issues. If this is a concern, prepare, notarise and staple a dmg instead.
 
-`        <key>PythonExecutable</key>`
+    A. **Stapling** the app (for the **zip** route):
+    `xcrun stapler staple dist/Cogstat.app`
 
-`        <string>@executable_path/../Resources/lib</string>`
+    The result should be: “The staple and validate action worked!”
 
-2. Move some dependent packages around
-From within CogStat.app/Contents/Resources/lib/python3.8/ move the following folders to CogStat.app/Contents/Resources folder:
-- matplotlib
-- mpl-data
-- PyQt5
-- scipy
+     B. **Stapling** the signed and timestamped **dmg** (if you uploaded a dmg):
+    `xcrun stapler staple CogStat-2_4beta.dmg`
 
-3. Copy from cogstat/venv/lib/site-packages to CogStat.app/Contents/Resources the following:
-* _version.py
-* certifi
-* chardet
-* configobj.py
-* cycler.py
-* dateutil
-* idna
-* kiwisolver.cpython-38-darwin.so
-* littleutils
-* mpl_toolkits
-* outdated
-* pandas
-* pandas_flavor
-* patsy
-* PIL
-* pingouin
-* pyparsing.py
-* pytz
-* requests
-* scikit_posthocs
-* seaborn
-* six.py
-* statsmodels
-* tabulate.py
-* urllib3
-* xarray
-* zmq
-
-4. If you run Cogstat.app now, it should start without an error.
-
-5. Exit the virtual environment
-    * venv or virtualenv: `source deactivate`
-    * conda: `conda deactivate`
-
-### Sign the app (if you have an Apple Developer paid account)
-
-1. Create an Apple Development certificate with the organisation “com.cogstat.org.cogstat” in Xcode (if you opted for full Xcode install)
-OR create the certificate in the browser (developer.apple.com) and download and add to Keychain, and edit trust settings (if you opted for Xcode command line tools only).
-
-2. Create a copy of the Cogstat.app in a new folder within cogstatroot (e.g. cogstatroot/signedapp/), then navigate to that within the Terminal.
-
-3. Run the following command in the new folder with the Cogstat.app copy:
-
-`codesign --force --deep --sign "Apple Development: John Doe (SXXXXXXXXB)" CogStat.app`
-
-4. Validate whether the signing of the app was successful:
-
-`codesign -v --verbose=4 CogStat.app`
-
-Expected results:
-
-`CogStat.app: valid on disk`
-`CogStat.app: satisfies its Designated Requirement`
-
-### Package the signed app for distribution (DMG file)
-
-1. Install create-dmg with Homebrew:
-
-`brew install create-dmg`
-
-2. Create a dmg file with a certain fixed window size and a dmg background image (cogstat_dmg.png) with a link to the Applications folder.
-
-`create-dmg --background "~/cogstatroot/cogstat_dmg.png" --volname "CogStat 2.1.1RC" --volicon "~/cogstatroot/cogstat/resources/cogstat.icns" --window-pos 200 120 --window-size 600 400 --icon "CogStat.app" 200 250 --app-drop-link 400 250 "CogStat-2_1_1RC.dmg" "~/cogstatroot/signedapp/Cogstat.app"`
-
-The resulting DMG file is a virtual disk file ready for distribution.
+17. **Check**. Validate if all worked well by uploading the file to the internet to a temporary file hosting site, and re-download. Then run:
+`spctl -a -t open --context context:primary-signature -v ~/Downloads/CogStat-2_4beta.dmg`
+It should work as expected if you get:
+`accepted source=Notarized Developer ID`
