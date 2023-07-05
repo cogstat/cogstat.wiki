@@ -45,8 +45,8 @@ While, in some other software packages, the user chooses the assumed variances o
 See also the similar analysis of [Internal consistency reliability analysis](Internal-consistency-reliability-analysis) and all the [reliability analyses](Reliability) that are supported by CogStat.
 
 # References
-Liljequist, D., Elfving, B., & Roaldsen, K. S. (2019). Intraclass correlation – A discussion and demonstration of basic features. PLOS ONE, 14(7), e0219854. https://doi.org/10.1371/journal.pone.0219854
+Liljequist, D., Elfving, B., & Roaldsen, K. S. (2019). Intraclass correlation – A discussion and demonstration of basic features. PLOS ONE, 14(7), e0219854. <https://doi.org/10.1371/journal.pone.0219854>
 
-McGraw, K. O., & Wong, S. P. (1996). Forming inferences about some intraclass correlation coefficients. Psychological Methods, 1, 30–46. https://doi.org/10.1037/1082-989X.1.1.30
+McGraw, K. O., & Wong, S. P. (1996). Forming inferences about some intraclass correlation coefficients. Psychological Methods, 1, 30–46. <https://doi.org/10.1037/1082-989X.1.1.30>
 
-Shrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86, 420–428. https://doi.org/10.1037/0033-2909.86.2.420
+Shrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86, 420–428. <https://doi.org/10.1037/0033-2909.86.2.420>
