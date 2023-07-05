@@ -12,6 +12,7 @@ The analyses can be used for test-retest reliability analysis. See all the other
 The following values and graphs will be displayed (see also the [common elements of the results](Common-elements-of-the-analysis-results) for more details):
 
 ## Raw data
+
 |Results|For interval data - one predictor|For interval data - several predictors (New in v2.4)|For ordinal data|For nominal data
 |-----|-----|------|-----|-----
 |Sample size|Number of observed and missing cases | Number of observed and missing cases | Number of observed and missing cases | Number of observed and missing cases
@@ -20,6 +21,7 @@ The following values and graphs will be displayed (see also the [common elements
 On scatter plots, the size of a dot is proportional with the number of cases with that value pair.
 
 ## Sample properties
+
 |Results|For interval data - one predictor|For interval data - several predictors (New in v2.4)|For ordinal data|For nominal data
 |-----|-----|------|-----|-----
 |Descriptive data|Equation of the linear regression line|Equation of the linear regression line| |[Contingency table](https://en.wikipedia.org/wiki/Contingency_table) (case count)<br>Contingency table (percentage)
