@@ -8,4 +8,4 @@ Always **specify which version you have used (and use the publication year accor
 
 Alternatively, you can cite the manuscript describing the considerations behind CogStat:
 
-* Krajcsi, A. (2021, February 16). Advancing best practices in data analysis with automatic and optimized output data analysis software. https://doi.org/10.31234/osf.io/hnmsq
+* Krajcsi, A. (2021, February 16). Advancing best practices in data analysis with automatic and optimized output data analysis software. <https://doi.org/10.31234/osf.io/hnmsq>
