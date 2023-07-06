@@ -1,13 +1,10 @@
 It is important to look at the graphs of the individual data.
 
 There could be cases where two different data show two different patterns, but the numerical descriptives are the same, as demonstrated in the following spectacular animation taken from [this website](https://www.research.autodesk.com/publications/same-stats-different-graphs/).
-
 ![](https://www.research.autodesk.com/app/uploads/2023/03/DinoSequential-1.gif)
 
 While probably one will never see these extreme examples, there could be some more realistic cases, like bimodal data. See a similar simulation when the distribution of the data are changed, while the box plot of the data remains the same ([taken from the same website](https://www.research.autodesk.com/publications/same-stats-different-graphs/)).
 ![](https://www.research.autodesk.com/app/uploads/2023/03/boxplots-1.gif)
-
-![](https://www.research.autodesk.com/app/uploads/2023/03/DinoSequential-1.gif)
 
 Another, even more realistic example is shown in Weissgerber et al. (2015):
 ![](https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002128.g001)
