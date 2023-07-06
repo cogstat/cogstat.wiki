@@ -22,6 +22,7 @@
         * [Choosing effect sizes](Choosing-effect-sizes)
     * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
+        * [Testing normality](Testing-normality)
     * Displaying data
         * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
         * [Displaying individual data](Displaying-individual-data)
@@ -29,7 +30,6 @@
         * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
         * [Box plots](Box-plots)
     * [Missing data](Missing-data)
-    * [Testing normality](Testing-normality)
     * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
     * [Other specific considerations](Other-specific-considerations)
 * Analysis - Menus
