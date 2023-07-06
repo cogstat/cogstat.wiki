@@ -19,19 +19,19 @@
 * Analysis - Common elements
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
     * [Standardized effect sizes](Standardized-effect-sizes)
+        * [Choosing effect sizes](Choosing-effect-sizes)
     * [Hypothesis tests](Hypothesis-tests)
-    * [Power analysis](Power-analysis)
-    * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
-    * Additional common elements
-        * [Missing data](Missing-data)
-        * [Testing normality](Testing-normality)
+        * [Power analysis](Power-analysis)
+    * Displaying data
+        * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
         * [Displaying individual data](Displaying-individual-data)
         * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
         * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
         * [Box plots](Box-plots)
-        * [Choosing effect sizes](Choosing-effect-sizes)
-        * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
-        * [Other specific considerations](Other-specific-considerations)
+    * [Missing data](Missing-data)
+    * [Testing normality](Testing-normality)
+    * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+    * [Other specific considerations](Other-specific-considerations)
 * Analysis - Menus
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
