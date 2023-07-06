@@ -57,7 +57,7 @@
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 * [Supporters](Supporters)
-* [Documentation for contributors](Documentation-for-contributors)
+* [Documentation for contributors](https://github.com/cogstat/cogstat/wiki/Documentation-for-contributors)
 
 **Get help**
 * [Workshops](Workshops)
