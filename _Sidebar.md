@@ -18,12 +18,21 @@
 * [Handling data](Handling-data)
     * [Demo data](Demo-data)
     * [Filter outliers](Filter-outliers)
-* Analysis
+* Analysis - Common elements
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
-        * [Standardized effect sizes](Standardized-effect-sizes)
-        * [Hypothesis tests](Hypothesis-tests)
+    * [Standardized effect sizes](Standardized-effect-sizes)
+    * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
+        * [Testing normality](Testing-normality)
+    * Displaying data
+        * [Displaying individual data](Displaying-individual-data)
+        * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
+        * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
+        * [Box plots](Box-plots)
         * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
+    * [Missing data](Missing-data)
+    * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
+* Analysis - Menus
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
     * [Explore relation of variables](Explore-relation-of-variables)
@@ -41,16 +50,17 @@
     * Follow CogStat on [Mastodon](https://fosstodon.org/@cogstat), [Facebook](https://www.facebook.com/cogstat/), or [Twitter](https://twitter.com/CogStat) or on the [Discussions forum](https://github.com/cogstat/cogstat/discussions/154) to see what's new
 
 **Advanced topics**
-* [Short presentation about CogStat](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
-* [Reducing the replication crisis](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
+* [Short presentation about CogStat - slideshow](https://docs.google.com/presentation/d/1dHXCUDNFn7iZQ4jqexLo_o30uK56GdllPOqaJl2kPnU/edit?usp=sharing)
+* [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
 * [Teaching with CogStat](Teaching-with-CogStat)
 * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
 * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
 * [Use CogStat in Jupyter Notebook](Jupyter-Notebook)
 * [Supporters](Supporters)
+* [Documentation for contributors](Documentation-for-contributors)
 
 **Get help**
-* [Workshops](workshops)
+* [Workshops](Workshops)
 * Discuss CogStat on [Mastodon](https://fosstodon.org/@cogstat), [Facebook](https://www.facebook.com/cogstat/) or [Twitter](https://twitter.com/CogStat)
 * [Request a video call](https://docs.google.com/forms/d/e/1FAIpQLSecoa8GEt-huN9BSTswUWcIxZWrSycOnZVovl-vKNUeuXLHhg/viewform?usp=sf_link) (at the moment, only in Hungarian)
 * Ask any questions about CogStat on our [Discussions forum](https://github.com/cogstat/cogstat/discussions)
@@ -64,23 +74,13 @@
 
 **Statistical and methodological documentation**
 * [How to contribute?](Contribute-to-the-methods-applied-in-CogStat)
-* General topics
-  * [Automatic analysis pipeline](Automatic-analysis-pipeline)
-    * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
-  * [How to compile the results?](How-to-compile-the-results%3F)
-    * [How to create figures?](How-to-create-figures%3F)
-  * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
-  * [Other general considerations](Other-general-considerations)
-* Specific topics
-  * [Missing data](Missing-data)
-  * [Testing normality](Testing-normality)
-  * [Displaying individual data](Displaying-individual-data)
-  * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
-  * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
-  * [Box plots](Box-plots)
-  * [Choosing effect sizes](Choosing-effect-sizes)
-  * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
-  * [Other specific considerations](Other-specific-considerations)
+* [Automatic analysis pipeline](Automatic-analysis-pipeline)
+  * [Reducing the replication crisis - slideshow](https://docs.google.com/presentation/d/1HmSTPnTxDzW8hYZG7ujHaeHc0mRqqYeY95yKh56z61c/edit?usp=sharing)
+* [How to compile the results?](How-to-compile-the-results%3F)
+  * [How to create figures?](How-to-create-figures%3F)
+* [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
+* [Other general considerations](Other-general-considerations)
+* [Other specific considerations](Other-specific-considerations)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 
 **Documentation for developers**
