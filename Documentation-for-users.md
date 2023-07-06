@@ -23,11 +23,11 @@
         * [Power analysis](Power-analysis)
         * [Testing normality](Testing-normality)
     * Displaying data
-        * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
         * [Displaying individual data](Displaying-individual-data)
         * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
         * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
         * [Box plots](Box-plots)
+        * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
     * [Missing data](Missing-data)
     * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
     * [Other specific considerations](Other-specific-considerations)
