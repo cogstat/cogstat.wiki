@@ -7,6 +7,7 @@
   * [How to create figures?](How-to-create-figures%3F)
 * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
 * [Other general considerations](Other-general-considerations)
+* [Other specific considerations](Other-specific-considerations)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 
 ## Documentation for developers
