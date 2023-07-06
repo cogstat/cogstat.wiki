@@ -19,7 +19,6 @@
 * Analysis - Common elements
     * [Common elements of the analysis results](Common-elements-of-the-analysis-results)
     * [Standardized effect sizes](Standardized-effect-sizes)
-        * [Choosing effect sizes](Choosing-effect-sizes)
     * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
         * [Testing normality](Testing-normality)
