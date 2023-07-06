@@ -6,12 +6,12 @@ There could be cases where two different data show two different patterns, but t
 
 While probably one will never see these extreme examples, there could be some more realistic cases, like bimodal data. See a similar simulation when the distribution of the data are changed, while the box plot of the data remains the same ([taken from the same website](https://www.research.autodesk.com/publications/same-stats-different-graphs/)).
 
-![](https://d2f99xq7vri1nk.cloudfront.net/boxplots.gif)
+![](https://www.research.autodesk.com/app/uploads/2023/03/boxplots-1.gif)
 
-Another even more realistic example is shown in Weissgerber et al. (2015):
+Another, even more realistic example is shown in Weissgerber et al. (2015):
 ![](https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002128.g001)
 
-This problem was described by Anscombe (1973). See a [summary of the problem](https://en.wikipedia.org/wiki/Anscombe%27s_quartet) on Wikipedia. More examples with an algorithm generating demonstration data are presented in Matejka & Fitzmaurice (2017). (More information about their project with downloadable code on their [website](https://www.autodeskresearch.com/publications/samestats).) (The famous dino data is coming from [here](http://www.thefunctionalart.com/2016/08/download-datasaurus-never-trust-summary.html).) See also the [the tyranny of averages](https://en.wikipedia.org/wiki/Tyranny_of_averages).
+This problem was described by Anscombe (1973). See a [summary of the problem](https://en.wikipedia.org/wiki/Anscombe%27s_quartet) on Wikipedia. More examples with an algorithm generating demonstration data are presented in Matejka & Fitzmaurice (2017). (More information about their project with downloadable code on their [website](https://www.autodeskresearch.com/publications/samestats).) (The famous dino data is coming from [here](http://www.thefunctionalart.com/2016/08/download-datasaurus-never-trust-summary.html).) See also the [tyranny of averages](https://en.wikipedia.org/wiki/Tyranny_of_averages).
 
 ## Chosen methods for CogStat
 
