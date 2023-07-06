@@ -30,7 +30,6 @@
         * [Displaying within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables)
     * [Missing data](Missing-data)
     * [Differences in calculations between CogStat and other programs](Differences-in-calculations-between-CogStat-and-other-programs)
-    * [Other specific considerations](Other-specific-considerations)
 * Analysis - Menus
     * [Explore variable](Explore-variable)
     * [Explore relation of variable pair](Explore-relation-of-variable-pair)
