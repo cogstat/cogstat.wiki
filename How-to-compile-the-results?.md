@@ -51,6 +51,14 @@ For most analyses, preferably the following components should be compiled:
     * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
+## Choosing effect sizes for sensitivity power analysis
+
+* We should prefer effect sizes that are in line with our effect size results. If several effect sizes are calculated elsewhere in CogStat, sensitivity analysis may include several effect sizes too.
+* Effect sizes that are used in other popular packages (e.g., in G*Power) could also be added.
+* Note that statsmodels may not always find the effect size.
+* For sensitivity power analyses, Python modules offer various solutions.
+* Missing power analyses: [#120](https://github.com/cogstat/cogstat/issues/120)
+
 ## Order of the categories
 
 These viewpoints apply to both figures and relevant tables.
