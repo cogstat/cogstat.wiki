@@ -22,7 +22,7 @@
     * [Hypothesis tests](Hypothesis-tests)
         * [Power analysis](Power-analysis)
         * [Testing normality](Testing-normality)
-    * Displaying data
+    * [Displaying the data and results graphically](Displaying-the-data-and-results-graphically)
         * [Displaying individual data](Displaying-individual-data)
         * [Displaying individual data in repeated measures variables](Displaying-individual-data-in-repeated-measures-variables)
         * [Displaying ordinal and nominal data](Displaying-ordinal-and-nominal-data)
