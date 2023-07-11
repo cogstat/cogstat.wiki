@@ -24,7 +24,7 @@ For individual data plots, [values of a single case are connected](Displaying-in
 |---|---|---|---|
 |Descriptive data|Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Descriptive statistics:<br>[Variation ratio](https://en.wikipedia.org/wiki/Variation_ratio), [Contingency table](https://en.wikipedia.org/wiki/Contingency_table) (case count), Contingency table (percentage)
 |[Standardized effect size](Standardized-effect-sizes)|For two groups Cohen's d and eta-squared
-|Graphs of the data|[Box plot](Box-plots) with individual data|[Box plot](Box-plots) with individual data |
+|Graphs of the data|Box plot with individual data|Box plot with individual data |
 
 For individual data plots, [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
 
