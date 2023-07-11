@@ -3,8 +3,9 @@ CogStat creates charts for various aspects of the data and results automatically
 * [Individual data](Displaying-individual-data) are displayed in the raw data charts and the sample charts
 * For [repeated measures data]()Displaying-individual-data-in-repeated-measures-variables, the connection between the same case's values are also displayed
 * [Ordinal and nominal variables](Displaying-ordinal-and-nominal-data) are handled distinctively
-* [Box plots](Box-plots) display the minimum and maximum values too
 * [Within-subject and between-subject information](Display-within-subject-and-between-subject-information-when-comparing-variables) can be displayed flexibly
+* Box plots display the minimum and maximum values too
+    * In CogStat, whiskers of [box plots](https://en.wikipedia.org/wiki/Box_plot) represent the minimum and maximum values. Up to v1.7, in line with some other analysis software, CogStat used the [Tukey boxplot](https://en.wikipedia.org/wiki/Box_plot#Variations) where the whiskers cannot be larger than the than 1.5 times the [interquartile range](https://en.wikipedia.org/wiki/Interquartile_range). The minimum-maximum solution is more in line with the idea that the charts should show the information the analysis relies on.
 
 ## Chart theme
 
