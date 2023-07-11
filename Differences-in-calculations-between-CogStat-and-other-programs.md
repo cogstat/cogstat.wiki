@@ -35,3 +35,5 @@ JASP relies on a bootstrapping-based solution, while CogStat [calculates CI with
 
 ## Additional differences
 There could be other differences between some implementations of the same tests, because different versions of the same tests could be used. See some background about [Wilcoxon signed-rank test](https://github.com/cogstat/cogstat/issues/31) and [McNemar test](https://github.com/cogstat/cogstat/issues/55).
+
+CogStat also uses special solutions to display the data and results graphically. See more details in the [chart help page](Displaying-the-data-and-results-graphically).
