@@ -33,6 +33,7 @@ This is not a virtual environment-based solution yet. Python installation should
 
 ## Building the Mac Installer
 
+### Prerequisites for compiling
 
 1. Open **Terminal** and install Xcode command line tools (see code below) or install full Xcode from the App Store.
 `xcode-select --install`
@@ -45,12 +46,16 @@ This is not a virtual environment-based solution yet. Python installation should
 4. **Install requirements** through this python’s pip3. Make sure configobj and chardet packages are also installed through pip3 and are added to setup-mac.py if they’re not present. Also, add p2app.
 `pip3 install -r requirements.txt`
 
+### Compiling with py2app
+
 5. Since pyqt5 still cannot be compiled as universal2 (fat) binary, **create an Intel-only app with py2app**.
 `arch -x86_64 /usr/local/bin/python3 setup-mac.py py2app --arch x86_64 -C`
 
     5+1: Check the compiled app for broken symlinks. You can create a text file containing symlinks. Make sure you look for links that point outside the app (should not be the case if py2app made a self-contained app) or ones that point nowhere.
 `ls -lR dist/CogStat.app/Contents | grep '^l' > cogstatsymlinks.txt`
 In 2.4beta release we found site.pyo pointing nowhere, this had to be deleted. While broken symlinks are not a security concern to Apple when they notarise the app, the Gatekeeper will still flag your perfectly notarized and stapled app as broken if you have any.
+
+### Prerequisites for code signing
 
 6. Make sure you have a **paid Apple Developer account** and you have a **Developer ID Application type certificate private key** in your Keychain. 
 7. Then **check if you have notarytool**
@@ -76,6 +81,8 @@ Then you’ll need to provide the app-specific password you created.
     dist/CogStat.app: valid on disk
     dist/CogStat.app: statisfies its Designated Requirement
     ```
+
+### Code signing and Apple notarization
 
 13. **Prepare for the App to be notarised by Apple** 
 
