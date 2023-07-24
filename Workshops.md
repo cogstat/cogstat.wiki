@@ -1,5 +1,6 @@
 ## 2023
 
+- [Workshop for diffusion analysis users](Workshop-2023-September-Pécs) September 2023, Pécs, Hungary
 - [Workshop for psychology BA students about regression analysis](Workshop-2023-Május-9-Online) May 2023, Online (in Hungarian)
 - [Workshop for psychology BA students about regression analysis](Workshop-2023-Május-Online) May 2023, Online (in Hungarian)
 
