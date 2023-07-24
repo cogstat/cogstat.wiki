@@ -17,7 +17,7 @@
 
 **Useful links**
 * [Slideshow](https://docs.google.com/presentation/d/1QYMjPLz1APbyurjUOk7OQy8Sd8rCYxGYDRgMl4geHBo/edit?usp=sharing)
-* [Diffusion Model Visualizer](http://www.dmvis.at/)
+* [Diffusion Model Visualizer](https://osf.io/4en3b/)
 * [CogStat documentation for users](https://github.com/cogstat/cogstat/wiki/Documentation-for-users)
 * [CogStat help page about the parameter recovery function](Behavioral-data-diffusion-analysis)
 
