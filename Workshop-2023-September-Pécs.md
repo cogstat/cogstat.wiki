@@ -2,7 +2,7 @@
 
 **Venue** Pécs, Hungary TBA
 
-**About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery. The workshop is recommended for researchers and students in cognitive science areas who are not familiar with the diffusion models yet, but want to make their first steps and plan to apply these methods in their work. The workshop is lead by Attila Krajcsi.
+**About the workshop** The workshop introduces the main ideas behind the diffusion model, and its practical use in parameter recovery. The workshop is recommended for researchers and students in behavioral sciences who are not familiar with the diffusion models yet, but want to make their first steps and plan to apply these methods in their work. The workshop is lead by Attila Krajcsi.
 
 **Schedule of the workshop**
 * The main ideas behind the diffusion (and related) models
