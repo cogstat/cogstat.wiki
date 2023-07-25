@@ -21,6 +21,10 @@ In CogStat in most cases the [axes style](Displaying-ordinal-and-nominal-data) r
 
 In some analyses, some fundamental parts of the charts can be changes (e.g., click the `Display options...` button in several analysis dialogs).
 
+#### Range of the axes
+
+In some analyses, in the `Display options...` dialog, the minimum and maximum of the x and/or y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges, which would make the comparison of the charts more difficult.
+
 ### Chart theme
 
 The look of the charts can be changed: color themes, font sizes, etc. You can choose from preset themes.
