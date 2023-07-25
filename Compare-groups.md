@@ -1,6 +1,6 @@
 From the `Analysis` menu choose `Compare groups`, and choose the dependent variable(s) you want to analyze, choose the `Grouping variable`, then hit OK.
 
-In the `Options...` dialog, the minimum and maximum of the y-axis can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges, which would make the comparison of the charts more difficult.
+In the `Display options...` dialog, [the minimum and maximum of the y-axis](Displaying-the-data-and-results-graphically#range-of-the-axes) can be set.
 
 The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
 
