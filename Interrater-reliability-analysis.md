@@ -25,9 +25,9 @@ In the `Analysis` menu, choose `Interrater reliability analysis...`, select the 
 
 In CogStat, ICC terms follow the suggestion McGraw and Wong (1996). See the meaning of these indexes in the table below.
 
-In some other packages, and in many papers, the terms Shrout and Fleiss (1979) are used. It is recommended to use the McGraw and Wong (1996). Still, for having CogStat results comparable with other packages, the table below displays the related Shrout and Fleiss (1979) terms.
+In some other packages, and in many papers, the terms of Shrout and Fleiss (1979) are used. It is recommended to use the McGraw and Wong (1996) terms. Still, for having CogStat results comparable with other packages, the table below displays the related Shrout and Fleiss (1979) terms.
 
-McGraw and Wong (1996) term|Description of the index|Shrout and Fleiss (1979) term
+McGraw and Wong (1996) terms|Description of the index|Shrout and Fleiss (1979) terms
 ----|----|----
 ICC(1)|No role for the raters/measurements.<br>Single rater/measurement.|ICC(1,1)
 ICC(A,1)|Absolute agreement between raters/measurements.<br>Single rater/measurement.|ICC(2,1)
@@ -42,7 +42,7 @@ While, in some other software packages, the user chooses the assumed variances o
 
 # See also
 
-See also the similar analysis of [Internal consistency reliability analysis](Internal-consistency-reliability-analysis) and all the [reliability analyses](Reliability) that are supported by CogStat.
+See also the similar analysis of the [internal consistency reliability analysis](Internal-consistency-reliability-analysis) and all the [reliability analyses](Reliability) that are supported by CogStat.
 
 # References
 Liljequist, D., Elfving, B., & Roaldsen, K. S. (2019). Intraclass correlation – A discussion and demonstration of basic features. PLOS ONE, 14(7), e0219854. <https://doi.org/10.1371/journal.pone.0219854>
