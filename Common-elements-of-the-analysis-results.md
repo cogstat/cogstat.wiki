@@ -19,14 +19,6 @@ In most analyses, the results are divided into three main sections and further s
 
 Find some more (technical) information about these parts in the [development documentation](https://github.com/cogstat/cogstat/wiki/How-to-compile-the-results%3F#results-to-compile).
 
-# Axes of the charts
-
-In CogStat in most cases the [axes style](Displaying-ordinal-and-nominal-data) reflects the measurement level of that variable:
-
-* For interval variables, the axes are solid.
-* For ordinal variables, the axes are dashed.
-* For nominal variables, the axes are dotted.
-
 # Rerun the analyses
 
 New in v2.4.
