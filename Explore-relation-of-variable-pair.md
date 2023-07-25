@@ -5,7 +5,7 @@ Differences between the `relation of variable pair` and the `relation of variabl
     * If the two variables in a pair have different measurement level, then lower measurement level will be used for both variables. For example, for an interval-ordinal pair, CogStat handles them if both variables were ordinal.
 * In the `relation of variables` menu, you can choose one or more predictor variables. If you want to see the relation of the variable pairs of the chosen set of variables, use the `relation of variable pair` menu.
 
-In the `Options...` dialog, the minimum and maximum of the x and y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges, which would make the comparison of the charts more difficult.
+In the `Display options...` dialog, the [minimum and maximum of the x and y axes](Displaying-the-data-and-results-graphically#range-of-the-axes) can be set.
 
 The analyses can be used for test-retest reliability analysis. See all the other [reliability analyses](Reliability) that are supported by CogStat.
 
