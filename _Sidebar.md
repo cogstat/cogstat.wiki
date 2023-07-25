@@ -37,6 +37,7 @@
     * [Explore relation of variables](Explore-relation-of-variables)
     * [Compare repeated measures variables](Compare-repeated-measures-variables)
     * [Compare groups](Compare-groups)
+    * [Compare repeated measures variables and groups](Compare-repeated-measures-variables-and-groups)
     * [Reliability](Reliability)
         * [Internal consistency reliability analysis](Internal-consistency-reliability-analysis)
         * [Interrater reliability analysis](Interrater-reliability-analysis)
