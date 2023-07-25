@@ -25,6 +25,19 @@ In some analyses, some fundamental parts of the charts can be changes (e.g., cli
 
 In some analyses, in the `Display options...` dialog, the minimum and maximum of the x and/or y axes can be set. This is useful if the results of several analyses should be presented together, but the independent analyses would produce different axis ranges, which would make the comparison of the charts more difficult.
 
+#### Displaying factors and groups in x-axis, colors, and panels
+
+(New in v2.4)
+
+In some analyses, in the `Display options...` dialog, the (between-subject) groups and (within-subject or repeated measures) factors can be set flexibly, whether they are displayed on separate panels, on x-axis, or with different colors.
+
+* By default, all factors and groups are displayed on the x-axis.
+* Move the appropriate factors and groups to the x-axis, color, or panel list.
+    * Only groups (but not factors) can be used in panels.
+* You can use several factors/groups in the display categories.
+    * The order of the factors/groups within a display category matters: lower factors/groups change the "fastest".
+* Related tables (e.g., descriptives or parameter estimations) follow the order of the factors/groups, with a panel – x-axis – color order.
+
 ### Chart theme
 
 The look of the charts can be changed: color themes, font sizes, etc. You can choose from preset themes.
