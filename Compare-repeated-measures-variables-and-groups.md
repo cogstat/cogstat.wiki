@@ -13,3 +13,31 @@ In the `Display options...` dialog, [the minimum and maximum of the y-axis](Disp
 * If there is only a single `Dependent variable(s)`, then the results mostly show the same results as in [Compare groups](Compare-groups). (Depending on the specific implementation in the background, some results may be missing.)
 
 The following results will be calculated (see also the [common elements of the results](Common-elements-of-the-analysis-results)):
+
+## Raw data
+
+|Result|For interval variables|For ordinal variables|For nominal variables
+|---|---|---|---|
+|Sample size | Number of observed cases | Number of observed cases | 
+|Graphs of the raw data|Plot with individual data|Plot with individual data|
+
+For repeated measures individual data plots, [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
+
+## Sample properties
+
+|Result|For interval variables|For ordinal variables|For nominal variables
+|---|---|---|---|
+|Descriptive data|Means, [Standard deviations](https://en.wikipedia.org/wiki/Standard_deviation), Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|Maximums, [Upper quartiles](https://en.wikipedia.org/wiki/Quartile), [Medians](https://en.wikipedia.org/wiki/Median), Lower quartiles, Minimums|
+|[Standardized effect size](Standardized-effect-sizes)|
+|Graphs of the data|Box plot with individual data|Box plot with individual data |
+
+For individual data plots, [values of a single case are connected](Displaying-individual-data-in-repeated-measures-variables).
+
+## Population properties
+
+|Result|For interval variables|For ordinal variables|For nominal variables
+|---|---|---|---|
+|Population parameters numerically|Mean with 95% CI|Median and its confidence interval|
+|[Standardized effect size](Standardized-effect-sizes)|
+|Graphs of the population parameters|Graph with mean and 95% CI of the mean| | 
+|[Hypothesis test](Hypothesis-tests) and [sensitivity power analyses](Power-analysis)|||
