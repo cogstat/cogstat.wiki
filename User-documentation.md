@@ -1,4 +1,4 @@
-The user documentation is displayed at https://doc.cogstat.org/, the source is stored at https://github.com/cogstat/cogstat_user_documentation. The developer documentation is stored and displayed at https://github.com/cogstat/cogstat/wiki/.
+The user documentation is displayed at https://doc.cogstat.org/, the source is stored at https://github.com/cogstat/cogstat_user_documentation/. The developer documentation is stored and displayed at https://github.com/cogstat/cogstat/wiki/.
 
 The user documentation should preferably include:
 - separate documentation for various releases
