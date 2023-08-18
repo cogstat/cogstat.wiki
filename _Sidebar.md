@@ -1,4 +1,4 @@
-## Documentation for contributors
+## [Documentation for contributors](Home)
 
 **Statistical and methodological documentation**
 * [How to contribute?](Contribute-to-the-methods-applied-in-CogStat)
