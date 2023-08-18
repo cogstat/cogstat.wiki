@@ -1,5 +1,7 @@
 # Documentation for contributors
 
+The documentation for users moved to [doc.cogstat.org](https://doc.cogstat.org).
+
 ## Statistical and methodological documentation
 
 * [How to contribute?](Contribute-to-the-methods-applied-in-CogStat)
