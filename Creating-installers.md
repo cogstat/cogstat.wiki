@@ -11,7 +11,6 @@ This is not a virtual environment-based solution yet. Python installation should
     - Check "Add Python to environment variables"
 - CogStat
   - Copy CogStat source
-- Create virtual environment
 - Install required Python modules
   - `pip install -r path_to_cogstat_source\requirements.txt`
 - InnoSetup
