@@ -21,7 +21,7 @@ This is not a virtual environment-based solution yet. Python installation should
 - Test if CogStat can be run from source:
   - `python path_to_cogStat_source\run_cogstat_gui.py`
 - Run automatic tests:
-  - `python path_to_cogStat_source\test_stat.py`
+  - `python path_to_cogStat_source\validate_calculations.py`
 
 ### Installer
 - Make installer
