@@ -41,7 +41,7 @@ For most analyses, preferably the following components should be compiled:
             * Sixth, if post-hoc test is needed/available, print the post-hoc test name and the results.
 
 ## Numerical results
-* **APA format** When relevant, results should be in [APA format](APA-style)
+* **APA format** When relevant, results should be in [APA format](https://doc.cogstat.org/APA-style)
 * **Tables** When possible, and when it gives denser presentation, tables should be used
 * **Precision**
   * **Descriptive data and parameter estimations** The precision defined as the decimal places (number of digits to the right of the decimal point) of the results depend on the precision of the imported data. Usually, the decimal places of the results are the decimal places of the source data plus one. This is in line with the recommendation "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
