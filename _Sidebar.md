@@ -9,6 +9,7 @@
 * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
 * [Other general considerations](Other-general-considerations)
 * [Other specific considerations](Other-specific-considerations)
+* [Creating instructional materials](Creating-instructional-materials)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 
 **Documentation for developers**
