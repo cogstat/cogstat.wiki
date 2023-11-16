@@ -1,6 +1,6 @@
 # Choosing a textbook to adapt
 
-You may consider the following viewpoints when you choose a textbook or other teaching material to adapt it for CogStat use:
+You may consider the following viewpoints when you choose a textbook or other teaching material (e.g., see the [book collections in our list](Data-analysis-and-statistics-resources)) to adapt it for CogStat use:
 
 * Has an appropriate copyright that allows making adaptations
 * Between all or nothing to adapt
