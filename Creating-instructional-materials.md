@@ -28,3 +28,15 @@ You may consider the following viewpoints when you choose a textbook or other te
   * To the point
   * Understandable for non-mathematicians
   * Focusing on the conceptual background, and formulas are important only when conceptual background or justifications are given
+
+# Considerations and suggestions for making the adaptation
+
+* CogStat version
+  * Specify in the text the CogStat version, the text relies on.
+  * When writing the text, consider whether the text can be updated easily when a new CogStat version is released.
+* Demo data
+  * Make the data available in a csv format that includes the measurement level.
+  * The data will be added to the [demo data](https://doc.cogstat.org/Demo-data) set.
+* Refer to our [documentation site](https://doc.cogstat.org/) when additional information could be relevant.
+* Use the default chart theme versions because that is what users (or new users) usually see.
+* Use the user interface language with the language of the text if that language is available in CogStat.
