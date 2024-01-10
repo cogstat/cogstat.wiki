@@ -35,9 +35,10 @@ You may consider the following viewpoints when you choose a textbook or other te
   * Specify in the text the CogStat version the text relies on.
   * When writing the text, consider whether the text can be updated easily when a new CogStat version is released.
 * Demo data
-  * Make the data available in a csv format that includes the measurement level.
+  * Make the data available in a .csv format that includes the measurement level.
+    * However, some .csv files cannot be read with automatic format detection (see [#277](https://github.com/cogstat/cogstat/issues/277)). Alternatively, we may use .xlsx file (which is not a truly open file format), or .ods file (which is not a widely used and appropriately supported format). Currently, all possible solutions have their drawback.
   * The data will be added to the [demo data](https://doc.cogstat.org/Demo-data) set.
-* Consider changing the sections' order to better fit the CogStat design principles.
+* Consider changing the sections' order to fit the CogStat design principles better.
 * Refer to our [documentation site](https://doc.cogstat.org/) when additional information could be relevant.
 * Use the default chart theme versions because that is what users (or new users) usually see.
 * Use the user interface language with the language of the text if that language is available in CogStat.
