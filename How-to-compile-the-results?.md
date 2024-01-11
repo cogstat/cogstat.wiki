@@ -5,7 +5,7 @@ For most analyses, preferably the following components should be compiled:
 * General information
     * Name of the analysis
     * The variables and their measurement levels involved in the analysis
-    * Preconditions of the analysis, if any of them are violated
+    * Preconditions of the analysis, if any of them are violated (see the additional docstring in cogstat.py)
     * CogStat should handle all variables with any measurement levels. When this is not possible, then add a message that the analysis is not available. If the analysis does not make sense with the chosen variable with the given measurement type, then that should be mentioned in the Preconditions above (in the GUI version, in longer term, these settings should disable the OK button in the dialog). If the analysis makes sense, but is unavailable in CogStat, add an explicit message that the analysis is not implemented in CogStat yet.
 * Raw data
     * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
@@ -51,7 +51,7 @@ For most analyses, preferably the following components should be compiled:
     * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
-## Choosing effect sizes for sensitivity power analysis
+## Choosing effect size indices for sensitivity power analysis
 
 * We should prefer effect sizes that are in line with our effect size results. If several effect sizes are calculated elsewhere in CogStat, sensitivity analysis may include several effect sizes too.
 * Effect sizes that are used in other popular packages (e.g., in G*Power) could also be added.
@@ -59,7 +59,7 @@ For most analyses, preferably the following components should be compiled:
 * For sensitivity power analyses, Python modules offer various solutions.
 * Missing power analyses: [#120](https://github.com/cogstat/cogstat/issues/120)
 
-## Order of the categories
+## Order of the categories/conditions in an analysis
 
 These viewpoints apply to both figures and relevant tables.
 
