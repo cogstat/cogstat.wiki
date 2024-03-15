@@ -32,6 +32,13 @@ Many part of the code needs refactoring, partly because, in former phases of the
   * cogstat_util.py - various functions used in several modules
   * test/test_stat.py - tests for the statistical functions
 
+## R language
+From version 2.5, CS code can use R functions as well to run the analyses.
+* Use R functions only when a Python solution is not available.
+* When a new Python solution is made, R version can be removed.
+* The analyses should check if R is available (csc.versions).
+* Required R components are listed in setup.py and requirements.txt as comments
+
 ## Adding new features
 
 When adding new features it should include:
