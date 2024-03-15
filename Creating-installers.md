@@ -9,6 +9,9 @@ This is not a virtual environment-based solution yet. Python installation should
     - Use the 64 bit version. As of CS 2.1, pyreader runs only on the 64 bit version. Otherwise the 32 bit version could have been fine.
   - Install Python
     - Check "Add Python to environment variables"
+- R (new in v2.5)
+  - 64 bit R
+  - base distribution, and packages listed in setup.py
 - CogStat
   - Copy CogStat source
 - Install required Python modules
