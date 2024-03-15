@@ -30,7 +30,7 @@ Localization related bugs [are here](https://github.com/cogstat/cogstat/issues?u
   * In POEditor: Project page, Import, choose the pot file, click Import file
      * If some strings are not used anymore, they can be selected to be removed (the ones that have changed only slightly could stay until the next release to help the translators to see the previous translations)
 * Sync translations from POEditor to GitHub
-  * Project Settings > GitHub, choose the languages to export, Export to GitHub
+  * Project Settings > GitHub, choose the languages to export, Export to GitHub (check which branch this goes; currently to master)
 
 ***
 
