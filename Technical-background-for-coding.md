@@ -39,6 +39,7 @@ From version 2.5, CS code can use R functions as well to run the analyses.
 * The analyses should check if R is available (csc.versions).
 * Required R components are listed in setup.py and requirements.txt as comments
 * When several R solutions are available for the same task, use the one that (1) works correctly and possibly maintained, (2) requires minimal additional installation size (considering the dependencies and the packages that are already available for other analyses), (3) uses simpler code. (This order is also the priority order of the viewpoints.)
+* R should do only the core calculations. Data preparation and output formatting should be done in Python.
 
 ## Adding new features
 
