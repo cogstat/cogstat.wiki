@@ -9,6 +9,7 @@
 * [Methodological considerations behind CogStat - preprint paper](https://psyarxiv.com/hnmsq)
 * [Other general considerations](Other-general-considerations)
 * [Other specific considerations](Other-specific-considerations)
+* [CogStat function plan template](https://docs.google.com/document/d/1qHsPSGMco6FhLnLckzi7bbRJ2TdCyJzCH5HAv9rHL1M/edit?usp=sharing) (limited access)
 * [Creating instructional materials](Creating-instructional-materials)
 * [Data analysis and statistics resources](Data-analysis-and-statistics-resources)
 
