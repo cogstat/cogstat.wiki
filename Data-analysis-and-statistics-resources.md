@@ -7,6 +7,7 @@ There are books, journals, or other resources that could give inspiration or emp
 **Statistics teaching**
 - [Journal of Statistics and Data Science Education](https://www.tandfonline.com/journals/ujse21)
 - [Journal of Statistics Education](https://ww2.amstat.org/publications/jse/)
+- [American Statistical Association](https://www.amstat.org/)
 - [Statistics Education Research Journal](http://iase-web.org/Publications.php?p=SERJ)
 - [Teaching Statistics](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-9639)
 - [Technology Innovations in Statistics Education](https://escholarship.org/uc/uclastat_cts_tise)
