@@ -60,7 +60,7 @@ In 2.4beta release we found site.pyo pointing nowhere, this had to be deleted. W
 
 ### Prerequisites for code signing
 
-6. Make sure you have a **paid Apple Developer account** (you can request an [Apple Developer Program fee waiver](https://developer.apple.com/support/fee-waiver/)) and you have a **Developer ID Application type certificate private key** in your Keychain. 
+6. Make sure you have a **[paid Apple Developer account](https://developer.apple.com/support/compare-memberships/)** (you can request an [Apple Developer Program fee waiver](https://developer.apple.com/support/fee-waiver/)) and you have a **Developer ID Application type certificate private key** in your Keychain. 
 7. Then **check if you have notarytool**
 `xcrun --find notarytool`
 
