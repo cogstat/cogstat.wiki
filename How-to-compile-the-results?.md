@@ -6,7 +6,7 @@ For most analyses, preferably the following components should be compiled:
     * Name of the analysis
     * The variables and their measurement levels involved in the analysis
     * Preconditions of the analysis, if any of them are violated (see the additional docstring in cogstat.py)
-    * CogStat should handle all variables with any measurement levels. When this is not possible, then add a message that the analysis is not available. If the analysis does not make sense with the chosen variable with the given measurement type, then that should be mentioned in the Preconditions above (in the GUI version, in the longer term, these settings should disable the OK button in the dialog). If the analysis makes sense, but is unavailable in CogStat, add an explicit message that the analysis is not implemented in CogStat yet.
+    * CogStat should handle all variables with any measurement levels. When this is not possible, then add a message that the analysis is not available. If the analysis does not make sense with the chosen variable with the given measurement type, then that should be mentioned in the Preconditions above (in the GUI version, in the longer term, these settings should disable the OK button in the dialog). If the analysis makes sense but is unavailable in CogStat, add an explicit message that the analysis is not implemented in CogStat yet.
 * Raw data
     * (If several variables are given (e.g., several grouping variables, repeated measures variables), keep the order of those variables in the output)
     * (Display the group levels alphabetically)
@@ -24,13 +24,13 @@ For most analyses, preferably the following components should be compiled:
         * Interval estimates and hypothesis tests may require assumptions to be met. One possibility is to include those assumption checks here, or they could be included in the specific estimation or test part. If the assumptions are common, then it may be more parsimonious to include only once in this subsection.
         * When the assumptions are violated, but an alternative solution is not available (either in CogStat or, more generally, in the literature), add a warning message that the inferential statistics may be biased.
         * In fact, all assumptions can be properties of the sample/population that may be of interest in themselves. For example, differences in the standard deviation of the groups or normality of variables can be essential in themselves in some cases. From that viewpoint, it wouldn't make sense to have an assumption subsection, but different properties should be listed, where some properties may be assumptions for some other properties' calculation methods. On the other hand, most research/researchers are interested only in the common properties, e.g., difference of the means. To reflect these latter viewpoints and make the output similar to what can be seen in papers, textbooks, etc., assumptions are handled in a separate subsection of the CogStat output at the moment (but we may change this in later releases).
-        * (Assumptions are not relevant for the properties of the sample, since those indexes can be interpreted in a more flexible way.)
+        * (Assumptions are not relevant to the properties of the sample since those indexes can be interpreted in a more flexible way.)
     * Point and interval estimations (confidence interval or credible interval, [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
         * Display them in a table: point and interval estimations are the columns, and parameters are the rows.
         * Add standardized effect sizes here
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
-        * Hypothesis test should follow interval estimations because most probably, interval estimations can be interpreted more easily
+        * Hypothesis test should follow interval estimations because, most probably, interval estimations can be interpreted more easily
         * Sensitivity power analysis: what is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
         * Use the following steps:
             * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms
@@ -73,7 +73,7 @@ These viewpoints apply to both figures and relevant tables.
 
 ### Fast, preliminary results vs. slow, precise results.
 
-Some analyses might be slow to run (bootstrapping, some of the diffusion analyses, etc.). Some descriptions note that faster solutions might be preferred. From the viewpoint of published results, the most precise available solution should be preferred. (A research project takes weeks or, more frequently, months or even years to be completed and then published. In this time frame, even the relatively slow data processing solutions are rather fast (usually taking minutes or occasionally hours to run). So after spending some months with a work, a researcher probably wouldn't want to lose quality to save a few minutes.) Still, in some exploratory phases of the research, faster but less precise solutions might be reasonable options to choose from. But these faster and more imprecise results should be used only for a first fast check and not for publications.
+Some analyses might be slow to run (bootstrapping, some of the diffusion analyses, etc.). Some descriptions note that faster solutions might be preferred. From the viewpoint of published results, the most precise available solution should be preferred. (A research project takes weeks or, more frequently, months or even years to be completed and then published. In this time frame, even the relatively slow data processing solutions are rather fast (usually taking minutes or occasionally hours to run). So after spending some months with work, a researcher probably wouldn't want to lose quality to save a few minutes.) Still, in some exploratory phases of the research, faster but less precise solutions might be reasonable options to choose from. But these faster and more imprecise results should be used only for a first fast check and not for publications.
 
 * For this reason, CogStat may provide two solutions. A "fast preliminary" version and a "slow precise" version
 * The user might choose between them on the appropriate dialog with a checkbox (or with another simple solution).
@@ -82,11 +82,11 @@ Some analyses might be slow to run (bootstrapping, some of the diffusion analyse
 
 ### Present the results of suboptimal procedures
 
-Usually, best practice solutions are preferred for the CogStat pipeline. However, in some cases, it might make sense to use less ideal solutions when those solutions are widespread and can help readers compare the actual results with former findings. In those cases, the output should warn the user that these suboptimal solutions should be used only for comparing the present result with the former results.
+Usually, best practice solutions are preferred for the CogStat pipeline. However, in some cases, it might make sense to use less ideal solutions when those solutions are widespread and/or a transition to a better solution may not be smooth. In those cases, both the recommended and the widespread methods could be used. In those cases, the output should warn the user that these suboptimal solutions should be used only for comparing the present result with the former results.
 
 ### What not to include
 
-There are several indices that can be calculated, in fact, calculated in other packages but are less useful in the sense that alternative indices are easier to interpret or use. For example, skewness and kurtosis are mostly not interesting for themselves but are used to estimate whether a variable is normally distributed, but for the latter aim, there are better tools (e.g., hypothesis tests that may also consider the variation of the relevant statistics depending on the sample size). As another example, the standard error is usually not interesting in itself but is, for example, a tool to find an interval estimate; for the latter aim, it is better to check the interval estimate directly. In those cases, these indices shouldn't be displayed because there are better alternatives to reach the relevant information.
+There are several indices, details, etc., that can be calculated and, in fact, are calculated in other packages but are less useful in the sense that alternative indices are easier to interpret or use. For example, skewness and kurtosis are mostly not interesting for themselves but are used to estimate whether a variable is normally distributed, but for the latter aim, there are better tools (e.g., hypothesis tests that may also consider the variation of the relevant statistics depending on the sample size). As another example, the standard error is usually not interesting in itself but is, for example, a tool to find an interval estimate; for the latter aim, it is better to check the interval estimate directly. In those cases, these indices shouldn't be displayed because there are better alternatives to reach the relevant information.
 
 ## Other specific considerations
 
@@ -95,7 +95,7 @@ There are several indices that can be calculated, in fact, calculated in other p
 Usually, **nominal** and **ordinal** terms are used for these two measurement levels.
 
 However, for a third level, _interval_, _scale_ (e.g., in SPSS), or _continuous_ (e.g., in jamovi) terms are also used. CogStat uses the **interval** term.
-* Scale is not recommended, because it might be ambiguous, also noting the meaning of [measurement tools](https://en.wikipedia.org/wiki/Scale_(social_sciences)).
+* Scale is not recommended because it might be ambiguous, also meaning [measurement tools](https://en.wikipedia.org/wiki/Scale_(social_sciences)).
 * Continuous is imprecise because there could be interval scales that are discrete. In fact, the term is orthogonal to the measurement level, even if the two dimensions correlate.
 * There are _ratio_ level variables, but in practice, they are usually handled as interval variables, and CogStat (similar to other statistical software packages) does not offer ratio-specific statistical calculations.
 
