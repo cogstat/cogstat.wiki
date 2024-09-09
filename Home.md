@@ -1,6 +1,6 @@
 # Documentation for contributors
 
-The documentation for users moved to [doc.cogstat.org](https://doc.cogstat.org).
+The user documentation is available at [doc.cogstat.org](https://doc.cogstat.org).
 
 ## Statistical and methodological documentation
 
