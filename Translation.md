@@ -95,7 +95,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
 * Romanian: Orsolya Kiss, Borbála Tölgyesi
 * Russian: Nikolay Kuzmenko (Николай Кузьменко), Danagul Duisekenova (Данагуль Дуйсекенова)
-* Slovakian: Katarína Sümegiová
+* Slovak: Katarína Sümegiová
 * Spanish: Borbála Zulauf, Mabel Galai
 * Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
 * Turkish: Belma Feride Bumin
