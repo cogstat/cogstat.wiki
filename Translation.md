@@ -82,7 +82,7 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Chinese: Xiaomeng Zhu (朱晓萌)
 * Croatian: Sandra Stojić
 * Estonian: Deniss Kovaljov
-* French: Minka Petánszki
+* French: Minka Petánszki, Csenge Magyar
 * German: László Veller, Roman Ricardo Pota
 * Greek: Zoé Vulgarasz (Ζωή Βουλγάρα)
 * Hebrew: Tzipi Buchman
