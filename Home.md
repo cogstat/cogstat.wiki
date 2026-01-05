@@ -19,6 +19,7 @@ The user documentation is available at [doc.cogstat.org](https://doc.cogstat.org
 * [How to contribute?](Contribute-as-developer)
 * [Translate CogStat](Translation)
 * Coding
+  * [Setting up the environment](Setting-up-the-environment)
   * [Technical background](Technical-background-for-coding)
   * [Considerations for the core functions](Considerations-for-the-core-functions)
   * [Considerations for the GUI](Considerations-for-the-GUI)
