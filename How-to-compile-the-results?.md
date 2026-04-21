@@ -23,32 +23,32 @@ For most analyses, preferably the following components should be compiled:
     * Assumptions
         * Interval estimates and hypothesis tests may require assumptions to be met. One possibility is to include those assumption checks here, or they could be included in the specific estimation or test part. If the assumptions are common, then it may be more parsimonious to include only once in this subsection.
         * When the assumptions are violated, but an alternative solution is not available (either in CogStat or, more generally, in the literature), add a warning message that the inferential statistics may be biased.
-        * In fact, all assumptions can be properties of the sample/population that may be of interest in themselves. For example, differences in the standard deviation of the groups or normality of variables can be essential in themselves in some cases. From that viewpoint, it wouldn't make sense to have an assumption subsection, but different properties should be listed, where some properties may be assumptions for some other properties' calculation methods. On the other hand, most research/researchers are interested only in the common properties, e.g., difference of the means. To reflect these latter viewpoints and make the output similar to what can be seen in papers, textbooks, etc., assumptions are handled in a separate subsection of the CogStat output at the moment (but we may change this in later releases).
-        * (Assumptions are not relevant to the properties of the sample since those indexes can be interpreted in a more flexible way.)
+        * In fact, all assumptions can be properties of the sample/population that may be of interest in themselves. For example, differences in the standard deviation of the groups or normality of variables can be essential in themselves in some cases. From that viewpoint, it wouldn't make sense to have an assumption subsection, but different properties should be listed, where some properties may be assumptions for some other properties' calculation methods. On the other hand, most research/researchers are interested only in the common properties, e.g., the difference of the means. To reflect these latter viewpoints and make the output similar to what can be seen in papers, textbooks, etc., assumptions are handled in a separate subsection of the CogStat output at the moment (but we may change this in later releases).
+        * (Assumptions are not relevant to the properties of the sample since those indices can be interpreted in a more flexible way.)
     * Point and interval estimations (confidence interval or credible interval, [issue #20]( https://github.com/cogstat/cogstat/issues/20), [issue #28]( https://github.com/cogstat/cogstat/issues/28))
         * Display them in a table: point and interval estimations are the columns, and parameters are the rows.
         * Add standardized effect sizes here
     * Graphs displaying the population estimations
     * Hypothesis test results with checking the appropriate assumptions
         * Hypothesis test should follow interval estimations because, most probably, interval estimations can be interpreted more easily
-        * Sensitivity power analysis: what is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
-        * Use the following steps:
-            * First, explicitly state what property/situation is tested, forming the null hypothesis possibly in everyday terms
-            * Second, specify what test will be used or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test was chosen
-            * Third, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
-            * Fourth, if an assumption check was applied, summarize the assumptions and print the test name.
-            * Fifth, print the test result.
-            * Sixth, if a post-hoc test is needed/available, print the post-hoc test name and the results.
+        * Sensitivity power analysis: What is the effect size that has appropriate power with the current sample size? ([issue #120]( https://github.com/cogstat/cogstat/issues/120))
+        * Use the following steps (the numbered points should be separated, e.g., with an extra paragraph):
+            * First, explicitly state what property/situation is tested, forming the null hypothesis, possibly in everyday terms.
+            * Also, specify what test will be used or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test may/was chosen.
+            * Second, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
+            * Third, if an assumption check was applied, summarize the assumptions and print the chosen test name.
+            * Also, print the test result.
+            * Fourth, if a post-hoc test is needed/available, print the post-hoc test name and the results.
 
 ## Numerical results
-* **APA format** When relevant, results should be in [APA format](https://doc.cogstat.org/APA-style)
+* **APA format** When relevant, results should be in [APA format](https://doc.cogstat.org/APA-style) (onless set otherwise in Preferences)
 * **Tables** When possible, and when it gives a denser presentation, tables should be used
 * **Precision**
-  * **Descriptive data and parameter estimations** The precision defined as the decimal places (number of digits to the right of the decimal point) of the results depends on the precision of the imported data. Usually, the decimal places of the results are the decimal places of the source data plus one. This is in line with the recommendation, "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
+  * **Descriptive data and parameter estimations** The precision, defined as the decimal places (number of digits to the right of the decimal point) of the results, depends on the precision of the imported data. Usually, the decimal places of the results are the decimal places of the source data plus one. This is in line with the recommendation, "Do not report statistics to a greater precision than is supported by your data simply because they are printed that way by the program." (Wilkinson, 1999, para. 47.) because CogStat does not display precision that is not supported by the data.
   * When the nature of the variable is known, specific precision could be used independent of the data.
-    * For **p-values**, in line with the APA style, if the value >= 0.001, then the value is displayed with three decimal places without leading zero, otherwise, p < .001.
+    * For **p-values**, in line with the APA style, if the value >= 0.001, then the value is displayed with three decimal places without a leading zero; otherwise, p < .001. (Alternatively, scientific notation can be used. This can be set in the Preferences.)
     - **Test values of hypothesis test**, **correlations** with two decimal places. TBA standardized effect sizes in general, reliability indexes, etc.
-    * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time and diffusion parameter values.
+    * In **behavioral data diffusion analysis**, three decimals are used in error rate, reaction time, and diffusion parameter values.
 * **Table row name sorting** In pivot tables (including behavioral data diffusion analysis), row names should be ordered in a case-insensitive way to be consistent with spreadsheet software packages.
 
 ## Choosing effect size indices for sensitivity power analysis
@@ -86,7 +86,7 @@ Usually, best practice solutions are preferred for the CogStat pipeline. However
 
 ### What not to include
 
-There are several indices, details, etc., that can be calculated and, in fact, are calculated in other packages but are less useful in the sense that alternative indices are easier to interpret or use. For example, skewness and kurtosis are mostly not interesting for themselves but are used to estimate whether a variable is normally distributed, but for the latter aim, there are better tools (e.g., hypothesis tests that may also consider the variation of the relevant statistics depending on the sample size). As another example, the standard error is usually not interesting in itself but is, for example, a tool to find an interval estimate; for the latter aim, it is better to check the interval estimate directly. In those cases, these indices shouldn't be displayed because there are better alternatives to reach the relevant information.
+There are several indices, details, etc., that can be calculated and, in fact, are calculated in other packages, but are less useful in the sense that alternative indices are easier to interpret or use. For example, skewness and kurtosis are mostly not interesting for themselves but are used to estimate whether a variable is normally distributed, but for the latter aim, there are better tools (e.g., hypothesis tests that may also consider the variation of the relevant statistics depending on the sample size). As another example, the standard error is usually not interesting in itself but is, for example, a tool to find an interval estimate; for the latter aim, it is better to check the interval estimate directly. In those cases, these indices shouldn't be displayed because there are better alternatives to reach the relevant information.
 
 ## Other specific considerations
 
@@ -101,7 +101,7 @@ However, for a third level, _interval_, _scale_ (e.g., in SPSS), or _continuous_
 
 ### Using "ordinal" information for interval variables
 
-CogStat calculates some statistics for interval variables that are seemingly ordinal statistics, e.g., median or Spearman correlation coefficient. This is appropriate because first, a variable can be handled as a lower measurement level variable, e.g., an interval variable can be handled as an ordinal or nominal variable, although in those cases, we drop some part of the information the data includes. Second, ordinal statistics have some attractive features, such as not being sensitive to outliers, not being sensitive to violation of normality, etc.
+CogStat calculates some statistics for interval variables that are seemingly ordinal statistics, e.g., median or Spearman correlation coefficient. This is appropriate because first, a variable can be handled as a lower measurement level variable, e.g., an interval variable can be handled as an ordinal or nominal variable, although in those cases, we drop some part of the information the data includes. Second, ordinal statistics have some attractive features, such as not being sensitive to outliers, not being sensitive to the violation of normality, etc.
 
 
 ## References
