@@ -37,6 +37,7 @@ For most analyses, preferably the following components should be compiled:
             * Also, specify what test will be used or what tests could be used, depending on the assumptions. Print the main steps and reasons (variable type, assumptions, etc.) why the specific test may/was chosen.
             * Second, if needed, run the assumption check(s). Be explicit about what belongs to the assumption check ([issue #75]( https://github.com/cogstat/cogstat/issues/75)).
             * Third, if an assumption check was applied, summarize the assumptions and print the chosen test name.
+            * When available, print the power analysis result.
             * Also, print the test result.
             * Fourth, if a post-hoc test is needed/available, print the post-hoc test name and the results.
 
