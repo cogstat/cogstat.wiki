@@ -18,4 +18,4 @@ You may run CogStat (from the CogStat source root directory):
 
 If you want to add CogStat Python package to your existing Python environment, see the [installation instructions](https://doc.cogstat.org/Installation) in the User documentation.
 
-For creating CogStat installers, see [relevant description](Creating_installers) in the Developer documentation.
+For creating CogStat installers, see [relevant description](Creating-installers) in the Developer documentation.
