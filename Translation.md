@@ -86,11 +86,12 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * French: Minka Petánszki, Csenge Magyar
 * German: László Veller, Roman Ricardo Pota
 * Greek: Zoé Vulgarasz (Ζωή Βουλγάρα)
-* Hebrew: Tzipi Buchman
+* Hebrew: Tzipi Buchman, Adi Sahar
 * Hungarian: Attila Krajcsi
 * Italian: Eszter Temesvári, Roland Kasza, Andrea Bortoletti
 * Kazakh: Danagul Duisekenova (Данагуль Дуйсекенова)
 * Korean: Katalin Wild
+* Macedonian: Bisera Varoshlija
 * Malay: Nur Hidayati Miza binti Junaidi
 * Norwegian Bokmål: Irmelin Hovland-Hegg
 * Persian: Sara Hosseini-Nezhad (سارا حسینی نژاد)
@@ -99,5 +100,8 @@ See the current contributors [here](https://poeditor.com/join/project/lgpFkIh0FZ
 * Slovak: Katarína Sümegiová
 * Slovenian: Tia Križan
 * Spanish: Borbála Zulauf, Mabel Galai
+* Swedish: Raya Ramzi Al Nashef
 * Thai: Jinshana Praemcheun (จิณชณา  เปรมชื่น)
-* Turkish: Belma Feride Bumin
+* Turkish: Belma Feride Bumin, Sude Demirer
+* Ukrainian: Olena Kosiukhno
+* Urdu: Maryam Shah
